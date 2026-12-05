@@ -1,148 +1,6 @@
 {
-  "updated": "2026-12-05T05:20:05.166Z",
+  "updated": "2026-12-05T14:55:58.434Z",
   "categories": {
-    "all": [
-      {
-        "title": "Chhattisgarh labourers held hostage in Himachal brick kiln to return home after government intervention - The Hindu",
-        "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPX0xnQk9DM0RKVHdOOGN6MjFMYU1UQUFVZThYLXJFNVh3RENsd3lJQ0wwaFRQRm5IOUJrUi1fTEtjQjNSZ0Q1aENKU0FZNHpLbno4SmhDaXROLTc5NUZDYVlRTEhZc0NwX0NJVDR2LVpadlJnTlpRZEt2dEFZWFJnYzg4UERGYV9nNlQ3UlNLLWlEeUM0eWY5YUpXMDZqT3p1QUdrVUlkeDhQenMwVUNLRW5rUEtqZ0ppaERlMHJ2cF9VRXl0LXd0REswbDJYWnUxVS04U1RWUjdqMXRMRVdzdWR0M2h3dHZCc0NFa19EOUVURXI3VVRMQ2FKUnk5QmI2aHlJWVlR0gGMAkFVX3lxTFBHUXRDTkh2Nl9KeExmclpjREdUbWQxbjBzNUJ6NUZ6emc1NFhCNXdpdEV0RWRNMGp2UUpsLThxR3ZSMFB6VUdKSkdqU21aaHcwa093bm5GR05XWVAtakppWDBHRDBIZ3JXSXJjSGJ1OHV5OXAzSHBuNTdOOXBBMXNabzBZYWtqdVVoMk9odTYydEhUamJ5czZuem9KcTJyNGNNazJGSG9LYnVXNHl1Wkswb3ljM0tNNnRvX3VlQVo2bVNjSmR3Nm9kZy1sN3pfV3Z2OHVUVXdJUENOZmJtM0paOGdHdTk0c2ZMakkyZnp1VmNzUFpYeHRYYXVGQTFOdHVFSzVqTjVtTXNsSEc?oc=5",
-        "pubDate": "Fri, 04 Dec 2026 03:30:48 GMT",
-        "source": "The Hindu",
-        "description": "Chhattisgarh labourers held hostage in Himachal brick kiln to return home after government intervention &nbsp;&nbsp; The Hindu"
-      },
-      {
-        "title": "36 Chhattisgarh workers held captive at Himachal brick kiln - India Today",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNHdPVDItOWZZcUZGd2pHUzc2VXU4eUNSV0FnRC00RW14WF9JeFV6ZFpxSXRCelY0SnhkZE9Wa21zckJMbVFjeXlqLUQ0UlhyLWFCUzBnSkpaZ3VtSlVDWTNIT21oczJCYkxXZmFDOFQtNHJlczd5SFgxSjVyMjJnRXV3WU5MRVFTQXNUOWNYWFhpNHdoeUxtaVI4c3dlVWJwVlRXWm92SmF2aTVJSTc0MHNWdUt1SHhsd05DWTdWdjFFNHpsVnfSAcsBQVVfeXFMTUpmMER0TEozYnNPY1dEWDRoUFBRR0RIQXJVOElGOGY2Unp0WXVmUk54LWM1UjlETS1UWkJYZTZYdGNsTmVINUM3UjZDUzlnbGhRdTA2RTlWODBvd2JVbTYyLUd2ellmTk03dU4tU3l0Y3JMSlZOZm13eVk4X2RRTmF6akNsbVlBd0ViUWR1S09qdmRDM1FsVlJfX3ZtU2JmdkN6ak5TSTVKQUpZR1BGZTlWNWh0YzJ6VVpsTDV1c0I1YUdFSUxoWjNnV0E?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 12:17:03 GMT",
-        "source": "India Today",
-        "description": "36 Chhattisgarh workers held captive at Himachal brick kiln &nbsp;&nbsp; India Today"
-      },
-      {
-        "title": "36 labourers, family members from Chhattisgarh held against their will at Himachal brick kiln: Officials | India News - Hindustan Times",
-        "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNVG9CRlVGcVpVZHBZOHpKcHRSX3cxV0xCTzFJSjVRRTlEb3l4Vk5EWk5OaFptVk1qVDhwZ2VMQU5OdDN3WjdxUW9NdXVkN1Z4UDNRRnJqRnhLalIzTXNSck5UQllvMjUxdGpKcFFOOGNVVlA1akdaajYwZk0tTlhWNzhmM1Z2Zm5sbVQyYTdEbmREZnRuYjlZMFVwZUgyblR5YUNLS2ducVExbDE1OFd0VU04eUlhcEJPU2ZXckhmTWlFeFlOemwzdWtwRE1UcUJIZjNvR1FsOWdaSk9iY0kwWXY4WFRBWk5ubGRVUGxJOG1tVURWLTlDUtIB_gFBVV95cUxQa0VfbmtiWEdhcDJnbGpYRXRGZEVXWm5YekNnck13ZkE4eHJUYld6bzNEQWFwa0k3UTQ5RGE3WS1vdF9jOTdOOHAwRl9kTUd3eERKbTNLS3JtemlZc1hYNER5ejFpVXFobjNKeC1ieGhUWDlZTTlOblJ0QUtKTFFBQ1hZajZQa1h5MnRaTUY2MkhJdXQwd3pfaENOcHBzWGhtOUpGSEJ2NEhZSDY0NFFwaDdhc09xX0JMcHNjTHA3YkFKdURybjR6elM3WlloVlN0WlRyWDByN2lXVWNvakNDdEhkakZ0UU12MGpaVl9ZeHRnZXhla1VGQjZwN1NYdw?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 11:57:08 GMT",
-        "source": "Hindustan Times",
-        "description": "36 labourers, family members from Chhattisgarh held against their will at Himachal brick kiln: Officials | India News &nbsp;&nbsp; Hindustan Times"
-      },
-      {
-        "title": "IMD weather alert: Delhi-NCR, UP, Punjab brace for rain; snowfall likely in J&K, Himachal Pradesh - India TV News",
-        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQdGs2RVRtZWM0VXZ1Q29jTndqanAtRlUtSjhUb2l4SjJoVzFJLXdyMVFSMEtUWE5LNWVvSWEtU09XTEN6X0VFXzBlZXlZdnROV3BxcmlfVzh2TjdQcHlTM3UtWjY5RjdOUzhyWDVqZmxtUk9JcEhFNlFkNVRkU0xUbjQ4VU96LXVHZXAyblQ4eFNKb3FPV3B6bXVVTVR3QUprWTRCbWlNejNBVWQ0UGN6dkwwODVYLVRqblZZelpxNm4ySXN2NlJBZlI4N3BGY2RXNGJxd09HQ2xJRFl2Z3VveUd0aDLSAeoBQVVfeXFMUEZpdjZwNVRiSGlMUDdQZDRndmhpLTBQdlZ1VmtWbjVrU0V5OWFIOGJZejFISW5PdGwzUEotR0I3a05YWi03Z1p6d1FiZlZteFM2WDYtam5vYUNaSk1BZko5cU5ZblhaVlpJVnkyYWh5TldvZzBrVnlzYzZTeUFuRFhsM2N2QTdKMzFOR2tVY2N2ZGhFUGloRmFuc0FFSHhmTTNXdDR2VEVzOHA4YTRBQzg1TUJ0VHdsZDR4dnRmZXVRRi1Xal9NWGVNODRIQVA2bTdlR3dKbzg0V3dQSzluV08zUWJybFUyOExR?oc=5",
-        "pubDate": "Fri, 04 Dec 2026 06:26:04 GMT",
-        "source": "India TV News",
-        "description": "IMD weather alert: Delhi-NCR, UP, Punjab brace for rain; snowfall likely in J&K, Himachal Pradesh &nbsp;&nbsp; India TV News"
-      },
-      {
-        "title": "Himachal Pradesh snowfall shuts Rohtang Pass, triggers cold wave alert in five districts - Mathrubhumi English",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZGE2S200cXZoZC01TWNCdzFGNW51RXNjaGUwbW13d3ZfRDd1amdremJQTTN6WDByM1RUeE1ZdGF0X1p2cnJrTlJsMTBuY1FPN19XMTN0UHlsbVhMQ09aUDY4cDJrem9zU3JlSVpKaEpIR0ctbU5URUNxZnRFQWhHMExQTDlXMk1lMHE0SV81Rnhia1pXbWcxSUJJQUxYY2IxOHfSAacBQVVfeXFMT0dRQkNqRVFSeFdaXzdrZTlZeW04QngtT3NlNHluYmtfUk5JMUdENGo5Ul9ZS0ZndDVhZDdzOHRjWlVobURPZHZKSER1Q2hpdEE0UG9VWGZvZG9sdDVybWI4VldVVXl6Q3FpOWRYREJWX0FZTHFzLUFfaEtZOWlXVFdVaVJBUm5ETVl1MHgzeUMtSW13Sy1FZXZZS0Z1TFdSTkh1dVFTSlE?oc=5",
-        "pubDate": "Fri, 04 Dec 2026 15:32:40 GMT",
-        "source": "Mathrubhumi English",
-        "description": "Himachal Pradesh snowfall shuts Rohtang Pass, triggers cold wave alert in five districts &nbsp;&nbsp; Mathrubhumi English"
-      },
-      {
-        "title": "Western disturbance to trigger rain, snow in Himachal from today | Hindustan Times - Hindustan Times",
-        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeFNrSGtnZVl2SV9XcllEeERxNmlTVWdRcDZuTFdKOS1FQ1M1aTV1TFVVOEZ2SEpJbDRUc2cxVHVLaGtiUWxkdjlQM1FpYlIzYWRMR2hCUGFOSkZFQUFFLWhuOE1NUm1FR04yclJXVXMzdjZJQmtpYkpTNjNUalVfQWNsRjBQYWJLa292V0FCTzc3WFJ5NTE2ckFWUWhvNDFJTGJNVFlEWkZSeVFMRGk1OTg2dTNJRHZ6RUY1ZlozZEFIaHJsUnNjY1FiN2Izb3NEYmcxX9IB2gFBVV95cUxNaWpZWW16dkUtazg1WGZEX2NlMjR5SWU3MXJyMFZIOHpqRUhGdTdidk80N21LSDNnRXgydk4zLWlwMXMzdUVxVUxzVHk2MDRvTkpLSGpDYnRndWhfNjV4elBnWDV4NGl2ZzBoRE0tSFE4dloxME50WG96NTlncDgwcWdJLV9uanpOQVpSakZsX1JKQUo3b2ViZ3R6OHl5bkRxcXFoTFVVZjRLeXBjRkdUc3FRZ0F3N2ZTb1ZxaWJ6eW9SZmN5ajdya2tvamhkM3B5WnRtcU5DTjd6Zw?oc=5",
-        "pubDate": "Fri, 04 Dec 2026 02:23:00 GMT",
-        "source": "Hindustan Times",
-        "description": "Western disturbance to trigger rain, snow in Himachal from today | Hindustan Times &nbsp;&nbsp; Hindustan Times"
-      },
-      {
-        "title": "Triumph FC finish runners-up in Himachal Pradesh men’s futsal championship - The Tribune",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdDdrVnRBVHVISFR1czBVNVI5cWdVU2JpUlpEbFhHVDdpNXhhYnZPVUVuY2wxamp6QmhQeTBQN2JlX3BndDFqNDVtd0FLN1pVdkFUNnFfdm5nM0pkdnMwMHFKTnd1QzFKallzZFJNODVnQmUwQ3YzX3RGTm5iZXFHX0ZIUTlzR1R6WExuZlZsT3ZPVzdOOVRhQ29BMWJneDBPN1Y5RG41a2o5RmxmdkV3NGV4b2tKV1Y20gG8AUFVX3lxTE55OHhvb2lUcm5GbnVnRVZjMllZdHlzMzRQUUcteWZCZWNtYWkxTWhMVWhISUNxQ3p2UlNWcVdBSU9WOURBY0RIRk9LdGg0Z3ZPbWFJZ21xZm1hMnd0T2Zhc1I2SzNMNEJxS0xhYmNSN0lPdFZiRUxnSlpvLUhqMXkyVmRFZ3Z2djhraXYxai1qUnVMa3dRR25BMHkxSDFzcVVtOFJ6T1pITVhmT2RJeEt1dmZManlIRHRDd3BC?oc=5",
-        "pubDate": "Fri, 04 Dec 2026 20:13:07 GMT",
-        "source": "The Tribune",
-        "description": "Triumph FC finish runners-up in Himachal Pradesh men’s futsal championship &nbsp;&nbsp; The Tribune"
-      },
-      {
-        "title": "Assam Under-23s vs Himachal Pradesh U23 at Bhubaneswar, Men's U23 State A Trophy Elite T20, 3 Dec 2026 - BCCI",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSnFnZkxXeVJYenV3UW00WjlkUDFuQjRFc1Q4bXJJUUFYZmN2R3g3TmNOY1F1ZGM4c1ZzTU1XaE9RNWNXT2lDc0ZOenhraU9ScEZ0M2hSLS1HUTVpVWxZbHVjem9wOHJ2VVhDZVhoSFJOX0Q3aHhzNzc2Z200WS1BRDRLUHJSRzdHRldlbXM3aXJvbzBLWGNyWEpEVER2bkJIWjhYTGdKdTRhaEFDSWxv?oc=5",
-        "pubDate": "Wed, 02 Dec 2026 13:30:00 GMT",
-        "source": "BCCI",
-        "description": "Assam Under-23s vs Himachal Pradesh U23 at Bhubaneswar, Men's U23 State A Trophy Elite T20, 3 Dec 2026 &nbsp;&nbsp; BCCI"
-      },
-      {
-        "title": "Himachal Pradesh: Una set to host 3rd National Cultural Pythian Games 2027 from Jan 7 to 10 - The Tribune",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNc3ozeVdoUGdDblBGY1B6dEp2VEN2a1paYVA5ZXZDVlNxSDBsbzJWc1JVcDk1cHEzRUVqRGtMQ1QzbXRnanVyZDUwbzZFQ1hYM09aOV8yUEdpMFRUYzQzb3NkVnUwcGZUb09MSzBuN3hIOFFRV1pjT3dGTks1bnJMZkJoVHhObWM1YjhwRmR2S3pNZFJ0dEtMTGtyN3hzNzV0VmdoWHZJUXZ1a1YyNlZDWjNZT1ZuaklZd3V3azJZYXFOQWNpbUM3eHRmY3XSAdABQVVfeXFMTm90S3A2N2pUX1FmZ3pVMm1JU1A2SVp2VjZ4UGR1V1JfMjlUSDI0NWVPT0RyV1Z2R2xsc1RCY2V1dGpKU2VWNkF1T0RMc1hwVnI4ckJEUWp1My1IOEJyVTU2c0N1aE8wM2RlQzJSTk5XdGt6M25hVkVLWEJxUXE2Zjc0NlNleS1yRTg2WUxoNWd0TU9HS2s4UUF1R0tVWVBjZENSWEZvOEhOdXBydkdBbmJwZTZkOXpEQUREUVpOZGpMWjJMSVc4dXhRQWtpVHhVYw?oc=5",
-        "pubDate": "Fri, 04 Dec 2026 03:52:50 GMT",
-        "source": "The Tribune",
-        "description": "Himachal Pradesh: Una set to host 3rd National Cultural Pythian Games 2027 from Jan 7 to 10 &nbsp;&nbsp; The Tribune"
-      },
-      {
-        "title": "Himachal CM interacts with 'Children of State' on educational tour; enquires over experiences - ET Government",
-        "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPeXFQbDFKZFNlUDR1WHpKRXFOd0M3RnJLdy1tWHl2SUswZnNSVUxXX2dtWHNrdERZcnlXOFQ4QVM5dkg4UUNMbmJDSEdUczNjNkZTMWdoMDhoS3lpZ2p3Q3Y1c2RQR0ZfZnBvYVhPS2ZQVGNfdHZpWmhPNFk4X1BXSjNoYVZUMDRabDByZWRka0txWl9YSEVGOG8zRWM4U0N6dkdqamZnSy0yaFRCX0lGWHFhQUNDUF8tQlRPUXRNa2UwU2ZZSURhWnltWTdTUEVYcm5QQ2xOUEE3MGtpdjdyRVFPTWYyNnNMU2c0SGN4b3cyMGRMY2ZZ0gH8AUFVX3lxTFBVbGZmRUVzT2l3RkxDZXJ3ZldLLVRtb19wZDdxci10MG5URk1Bb21CaTgwRXFvT2dpOVlaUU5qSHc0R2k3em5kQms1Ti1WbVo3eHRLbE12dndSMlpwa1oxZ013bzN3dXEyb3dYQWtfMk5FdFZRQTJqckhMVmVEVi1aUXY4UDh4ZVhIc2s4Z0xFX2thT2QtdktxMDhQSHIyZ1dBajl3ZzZYTkl6czRYYU1pRzJnOVMtdVJLMmJVbENHY3lPT0VGbVhxQjdFY3hHcWt2aTN6MXRCNVZQcGZ5aFNNOTBSQk83RTRtQWw5SnBzVkZVWlpwOHhyVG1vUg?oc=5",
-        "pubDate": "Fri, 04 Dec 2026 16:11:52 GMT",
-        "source": "ET Government",
-        "description": "Himachal CM interacts with 'Children of State' on educational tour; enquires over experiences &nbsp;&nbsp; ET Government"
-      },
-      {
-        "title": "Cong failed to fulfil its poll promise to provide Rs 1500 per month to women in Himachal: BJP MP - ThePrint",
-        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZWdDWG1nZkZPdEpNWXhZMlJpdWVfMU9xb29DdUF3Q2NNTE0wZEFaNnZiNGNfWDc1aWc5MFZmLWFBMzc5cElxSFdCQThIUjc5YV9BUHdhamNaMkl1S05HaHN2cXJ6ZlhLZkhYVGI4eWplNXBzTHZXbzVHTFRHbTdjSmVMSFQ5cXNzQnA5YlFTNkc3M1ctUHNBdVVwVXJmdUhocUpranp0THpUWGZvanIzVmVzOVBBQnRPS3JRMzdoQURFSTBCcVA1dEVB0gHPAUFVX3lxTE1KYnNncTJ5dGJpWUFaY2t6VGtxQzRTTmNmdmZ6WEtsOXBucTlvM2FfOHU4NGp1QUE4VDJicWk5NnNGX05hRllmYXVMdmdlZlNpOU1ReS1RVm9vWEVwLUJIMnJPWnhOT0p0a3E1aWliYXprLXdITVFGVnRrekh6Z0NueFQ2ZVJlRU9VcWoxSS16dXc2SkVhX2JyeXFjWWczNEJaR2FUMzluVlg3WklmcTZuRDJiTUpXVEJ4V0p3TnBGa3JPTWk4YjZnYnZRUEg1VQ?oc=5",
-        "pubDate": "Fri, 04 Dec 2026 03:46:46 GMT",
-        "source": "ThePrint",
-        "description": "Cong failed to fulfil its poll promise to provide Rs 1500 per month to women in Himachal: BJP MP &nbsp;&nbsp; ThePrint"
-      },
-      {
-        "title": "Governor of Himachal Pradesh meets PM - PM India",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQzJ1QnhYWGItUkJBLTJ1X21yekw5eTFKZExjQ0Ftd0d1b3ZmdlJKTm53QUdkQ1JacUNCaHY1TUYtOUljOGc4Tkx2T0RNQlpmeUxISmd4TGQzQW5pbDNDSFFfTXhZanU4YWFuU3RISkd2VUZ2YW5zSHFpZ19QdmprNjRSa2p4bXR5RHVERS1RSE5hVF9CTUNiaGR5WldsYnZG?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 09:40:22 GMT",
-        "source": "PM India",
-        "description": "Governor of Himachal Pradesh meets PM &nbsp;&nbsp; PM India"
-      },
-      {
-        "title": "JBT union seeks regular recruitment to fill 4,000 posts in Himachal - The Tribune",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONWFyQXV5ZjVQdG1ESXRBNFIwazg4LTR5LXN3TEo4eW1rbExzaWVzS0sweXdUYWUzYW10bHhvcmlzT2FRNGwtc0k2UHM4OXlGUldmN1l5LUp6aGtwVHFRYk93ZndVQ1hhSzYwUWdiWHVCQVpKQjhRZG1KY1h6SlV1RGE5dUhJUlppRmRxclVYV0lybGd0clJyV3RUS0gxRWd5TVlyMld4bTlSUEdsd3BF0gGzAUFVX3lxTFB4Q1MwN19xQmtsWjlsaUpjc0NYazd1Y2x6bXNGLVJpaVJkdml5dnd2aEtiTFRTRm9oM05yVlkwVWNoODhNQ1pNX293UU9yOGJHSWRnUC1XUWZyQVVnX3BuNDJxczM3X1MtbThJQlBiOFVtVVZYaDBaSnNweVpHUU9zNTVNT2lRWWM4bndqOGd0blBDNWp1Z0lFNEJFdGY5bnpMLUtWQWY2SGFMX3FIM3Q1VkJV?oc=5",
-        "pubDate": "Fri, 04 Dec 2026 19:40:13 GMT",
-        "source": "The Tribune",
-        "description": "JBT union seeks regular recruitment to fill 4,000 posts in Himachal &nbsp;&nbsp; The Tribune"
-      },
-      {
-        "title": "HIMACHAL MEDICAL FACULTY HAILS PROMOTIONS, WARNS NIGHT DUTY AND POLICY FRICTION HURT CARE, SEEK EARLY RESOLUTION OF ISSUES - HimbuMail",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQa2w5U2t3djREeF8tZU9pR1RLUThyM3NtQlFYbTFZeGcwX3VvNkp3d2liaXVZdW82b0lwUG5KdktJbnloVllpaEFaTG1GVFdIZHB0Uk5YS0xrWHh6THhpLUNEcjFNaUFjTVM5WU5qVmdoZGNJYTVVRC1GM1NQYVc4SVNRcWhiOXlYd3o5VFp3RkRHTUNxRG5JN21aZGhRSWdfakE?oc=5",
-        "pubDate": "Fri, 04 Dec 2026 06:16:17 GMT",
-        "source": "HimbuMail",
-        "description": "HIMACHAL MEDICAL FACULTY HAILS PROMOTIONS, WARNS NIGHT DUTY AND POLICY FRICTION HURT CARE, SEEK EARLY RESOLUTION OF ISSUES &nbsp;&nbsp; HimbuMail"
-      },
-      {
-        "title": "Himachal Pradesh U19 vs Chandigarh Under-19s at Bengaluru, Cooch Behar Trophy Elite, 26-29 Dec 2026 - BCCI",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaWJpaWsxbG1uYnBvaHZtc1drdlRIZTBzaVpDaFA4RHFXRjBNOXRYQm8xNV9FdUJzYzdleDVyQmpacm04UjRiY1ctQ0NRNVJxTGJYam9UdjA1SmlreDBMa2NVelBSUFc1bFRrZmc5clRrTkRMX2JvRGE2Rk1Td0FQSy0xbUtfRDJyc3dlckZmYU5jdVFXWTBaV1IyWWFnaGc0VVN4WElzMXZoYm5FaWc?oc=5",
-        "pubDate": "Sat, 05 Dec 2026 03:19:14 GMT",
-        "source": "BCCI",
-        "description": "Himachal Pradesh U19 vs Chandigarh Under-19s at Bengaluru, Cooch Behar Trophy Elite, 26-29 Dec 2026 &nbsp;&nbsp; BCCI"
-      },
-      {
-        "title": "Newlywed man gets off bus to buy chips in Himachal, his wife goes missing - India Today",
-        "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOaHlEbWNtczB0QUJLX2F2ajl3aldUVGM4TmlmTFlIOGtiM2h6Rjdpb2lhZmREZm5ndmFvanpaSzN5VXBOa3NKaklSRGZDQ0tCUDlTZk8zc3dfTWFJcHQ2Ykk4Y1pIYjBJR0JqbGhNTzYyQm9RZGpXLU84elZTMkcxSjRRYnhmZ0s3WHNVLUhaaXc2VXltX1JzMHBrU1JYWTg4T1otM1N2U1BFZTFoNkNEX0kyZ2NhNkdUcDBkMXMxVkZHTU5rd25HUlFVRkMyTi1pZEZ6YkNCS1ZBV3kwSlJtNGVNUi01SkZsaWVlQ2Z6dGM4WGJ0Q2MyY9IB_gFBVV95cUxOb21wUHE1SC1YbkNBenhPSDBOaVY1WFFTSnROR3JwU0dUUFVhdUhiaS15ZXJYZVhTNFgzS2dQZERONWNvOTBEekRyZkhmeVJsT3QwWXFpaEhlaVdvZFRqeFpJSkRiNnRmUDZwb1RMVUF3c29PMWM0WFNkRnhYLW9HNUZZZ0ZFTC1RZWdhTTFxbF9vZ0RhcWtsS2V3c2g1S0ZaUEhtc19xLVF4UlB2YVVIOV8tYkFpb1hySXM2N0pJd3BKVEEycThaU3RmMW4tS3VpRVZOS1lWU3dwaGp3YWo5bzZlT1lIWkg3S0Jic3RIX0ZHdnZBbU5EMjVvbEhkQQ?oc=5",
-        "pubDate": "Sat, 05 Dec 2026 04:09:34 GMT",
-        "source": "India Today",
-        "description": "Newlywed man gets off bus to buy chips in Himachal, his wife goes missing &nbsp;&nbsp; India Today"
-      },
-      {
-        "title": "Breaking News Highlights Updates: Earthquake of magnitude 3.9 hits Shimla, Himachal Pradesh - The Economic Times",
-        "link": "https://news.google.com/rss/articles/CBMikgNBVV95cUxQM2VHRVBhZzg3bmQ1bVVjQ0dETGtHQk4xVXU0VmZIUnF2eUJWbVZaMnV2bk1ZM2JtT1hJQU1CQllqbndqWElXNUYyeUNpZ1o3WjJGWXlpMmtudFRUM1hQYWN4bC1ZOEk4cjBXNDM3ZjNscVZ0djl5bk9RX1JaUHFnTW1oWVMyQnI5STQtUElGbzZRa21MLVN1VWlkNWZLd0hUSTRJUFJVaGRGeGF1MHc1MzVLellTOGp0VV9xRU52cTNpLV8zZExTWC1qanBZLU1iZWZqaHh5SjBrLXFxcDgzb2o2d1NFbEhfdFpocEwxWG1LbnJRelNLRGgzV2htZ1hYX2hzQ3NVWk16aHp2bHlRdGJ6dk5YNHdjVWZTRHlQZVhPekNvamZiejczZWpUMkU5NDR5eVJTM0VmeWgzbVZYY1VydUEtX2k2OW55ZnVvM1dUbzROLXRuVUxiOUlWRV9fUlYzODIzb1I0Vm0wQnNMX1pYMlY4amIzRW04QkN5dmRabFAxcXd6R3ZhVk9TcXI0WHfSAZcDQVVfeXFMTXpWSEdaQi12T2w0TFkzYzlCZFJKNUQtbDdNN3l0M05SMHk1MlQwT3g0bHpEZ25uSjlER1JpT3NFM0ZVampQNDJIVmhETHd1dUJZUjE1QkcxbHNQbTBUOTl2UnZJckJBMWNQSlphOGppWjZucHdiZ0JETjVpNTEtUE5NSDBLeFVNTVdGalUzOVFyY1BObTZjcVpvYnRuSnY1cEJ6bjFvRTdNdEowODFmcG5NWTVpT3k5RWVwVHJVQ0lMd0Fvcm5JZzlWRHVZTVloc1UzZy1TaEhVN0NJanExajVFbnhWWFZGdU5TcElJREs2MklCaXhpNkhBNEt6NTNoVnNFUEZRamNQMm05QnpVZkFQSVVPbWdvdXp2by0tSF80M1ZLX0lyODlYNFRBM3Vyd2gzbWpXRjNhcl9HY1R3VXYtMlJtTFR3d0tfRHVHX1BYWWFHd1oyZVRrTlI0RVFQYlBQUU1IMW1jN2NvXzc1bm1TR08zT0pIX013aE54VVJCQVVPVUJaVVVrVmRIWlhVNkowUEZ1TE0?oc=5",
-        "pubDate": "Thu, 12 Nov 2026 08:00:00 GMT",
-        "source": "The Economic Times",
-        "description": "Breaking News Highlights Updates: Earthquake of magnitude 3.9 hits Shimla, Himachal Pradesh &nbsp;&nbsp; The Economic Times"
-      },
-      {
-        "title": "Himachal govt gets NGT notice over discharge of ‘untreated’ industrial waste into Swan river | Hindustan Times - Hindustan Times",
-        "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNZFNrd0lkcTk5cWFWUVRSX2FUUnVyb3NONl9mZnVOQVFrX21fZjIzUFl2X1J2cTBOQTBBLVc5YjdyQVRkWXEtb3AtZ0lTWHptSU43MWdaOEl1dzh6OFZ5cUVqaUNFOU02TTdibmFjbmZSbWtFS0NzdUp5UXFkbFA4NGJXUVRpc2xHZ25OU1dQeVhVWVhtaGVDckU2OXp0cFdobFRoZzBON1RMaXY2Y1VsRUdmVWtNclA4czUyNTc4RWF0MEpKTXZ5NjFXTjZUb19WeG9YXzZSVmFVLTBBSEZKZ0k3WDdxQUFMM21jeDV3dHFQSjR1WjYtMdIB_gFBVV95cUxPbkVjUU01WHFEQzJLMnRXVS1YY3FGNnlUSk9jTUlsRHptRlpqbmtWb09ldVRlWU1fUUNmbk9RSFk2LWJUa2FtbFdLcGpvdVZmR3lidndiUnEwczNhWkdNaXQ2dnl6eWlnWGExS0NTRXVRcS03Q0JFRVVuaERQVVVWQ2Q1ZFBhOFU5QnFTdV9IQ2syckxNVG83RnktRUEtbjhBMmZsdVRIR05hdFlNWXJNWndTSTg2OWVNYUxnU0VZZXRLcTdSZWszVnpTWlB5MFZZTlVkM0J1WHZVclFfZ0x1UC1paGl2Z0xMNGhJV1cwZXRmdkdTY25Fdl9Lb1JXQQ?oc=5",
-        "pubDate": "Fri, 04 Dec 2026 02:22:40 GMT",
-        "source": "Hindustan Times",
-        "description": "Himachal govt gets NGT notice over discharge of ‘untreated’ industrial waste into Swan river | Hindustan Times &nbsp;&nbsp; Hindustan Times"
-      },
-      {
-        "title": "Himachal HC orders power, path restoration in 3 GHNP villages - Inshorts",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONFRQNGo1dHVxa2twcjAta3BMMWlzSFRJQzFsWm5JM0RneGYxdzJMMnU0N2xNRElncU1sUldQWDg1WjFqbmROVHJRbUt3R1cydVJqZzdWV3dJUzc3TkVNT2FLWnA4THBWUk9iWXI5YVVLWmowYWxKTkpORk9PTUZBYlVwTW1iVEFYMF9HY1BZWlctMmcxd0VKTmFxS1lqNjA?oc=5",
-        "pubDate": "Fri, 04 Dec 2026 06:26:38 GMT",
-        "source": "Inshorts",
-        "description": "Himachal HC orders power, path restoration in 3 GHNP villages &nbsp;&nbsp; Inshorts"
-      },
-      {
-        "title": "NHAI AND ITS CONTRACTORS UNDER FIRE: SUPREME COURT PANEL EXPOSES RAMPANT SAFETY LAPSES IN HIMACHAL ROAD CONSTRUCTION - HimbuMail",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOT2FncUpUbUVyOUZDeEJwM2pWVlU3UHZrd29kajZNNXBoQkIySDE3M19JNmhTLUx6NnpFb3BFSlZxbXNmSUZtaEdlb0Z0T3RSTnVEeGZNZmprcnltV3hkZjdydVlTZkRQdmVsdDlKbG1RQlI1UG1vbWVKc0VwTV84VnhCcGRFMjVYQ0FnRmoyZXFnQ2htVDlfYUFZZFdhaGI3UHc?oc=5",
-        "pubDate": "Fri, 04 Dec 2026 05:08:17 GMT",
-        "source": "HimbuMail",
-        "description": "NHAI AND ITS CONTRACTORS UNDER FIRE: SUPREME COURT PANEL EXPOSES RAMPANT SAFETY LAPSES IN HIMACHAL ROAD CONSTRUCTION &nbsp;&nbsp; HimbuMail"
-      }
-    ],
     "jobs": [
       {
         "title": "HPPSC Medical Officer Recruitment 2026 Notification Out: Apply Online for 228 Vacancies; Check Eligibility & Other Details Here - Jagran Josh",
@@ -288,24 +146,24 @@
     "govt": [
       {
         "title": "Himachal Pradesh Government - himachalpr.gov.in",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYU1NBRUlUZmRJVmQtSHRZQWx3MEFZcGU1ZFZqdWQzT01iOWNNR1FFT3dFamVqd01TNE5FQXpPNEpZNjFwWmtIUzY2SDNTY3NnUWNWTW0zOXpGZmFxVkRXN3gwTUg5d3Fo?oc=5",
-        "pubDate": "Fri, 04 Dec 2026 11:07:48 GMT",
-        "source": "himachalpr.gov.in",
-        "description": "Himachal Pradesh Government &nbsp;&nbsp; himachalpr.gov.in"
-      },
-      {
-        "title": "Himachal Pradesh Government - himachalpr.gov.in",
         "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1vajNmLVp4b3pqeEg1TlNvYkYyNElueFZfMGxsbUVLTmJ4Qk9OQnVKelhZRWdzQ3Y5cHc0aFFCcEdPWVpydF9RblBnVDdfd2NsZ0tXSTFUUzhfNjdLNFdIX3AtSzNMRFhYZlBOM2NB?oc=5",
         "pubDate": "Thu, 03 Dec 2026 09:20:37 GMT",
         "source": "himachalpr.gov.in",
         "description": "Himachal Pradesh Government &nbsp;&nbsp; himachalpr.gov.in"
       },
       {
-        "title": "Himachal CM interacts with 'Children of State' on educational tour; enquires over experiences - ET Government",
-        "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPeXFQbDFKZFNlUDR1WHpKRXFOd0M3RnJLdy1tWHl2SUswZnNSVUxXX2dtWHNrdERZcnlXOFQ4QVM5dkg4UUNMbmJDSEdUczNjNkZTMWdoMDhoS3lpZ2p3Q3Y1c2RQR0ZfZnBvYVhPS2ZQVGNfdHZpWmhPNFk4X1BXSjNoYVZUMDRabDByZWRka0txWl9YSEVGOG8zRWM4U0N6dkdqamZnSy0yaFRCX0lGWHFhQUNDUF8tQlRPUXRNa2UwU2ZZSURhWnltWTdTUEVYcm5QQ2xOUEE3MGtpdjdyRVFPTWYyNnNMU2c0SGN4b3cyMGRMY2ZZ0gH8AUFVX3lxTFBVbGZmRUVzT2l3RkxDZXJ3ZldLLVRtb19wZDdxci10MG5URk1Bb21CaTgwRXFvT2dpOVlaUU5qSHc0R2k3em5kQms1Ti1WbVo3eHRLbE12dndSMlpwa1oxZ013bzN3dXEyb3dYQWtfMk5FdFZRQTJqckhMVmVEVi1aUXY4UDh4ZVhIc2s4Z0xFX2thT2QtdktxMDhQSHIyZ1dBajl3ZzZYTkl6czRYYU1pRzJnOVMtdVJLMmJVbENHY3lPT0VGbVhxQjdFY3hHcWt2aTN6MXRCNVZQcGZ5aFNNOTBSQk83RTRtQWw5SnBzVkZVWlpwOHhyVG1vUg?oc=5",
-        "pubDate": "Fri, 04 Dec 2026 16:11:52 GMT",
-        "source": "ET Government",
-        "description": "Himachal CM interacts with 'Children of State' on educational tour; enquires over experiences &nbsp;&nbsp; ET Government"
+        "title": "Himachal Pradesh Government - himachalpr.gov.in",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUMDdZckR0TDJ2VlZZZk5JYjZhcDUxQVRtMHduSXdrZ0V2NjI1NEZuRzhHX1ZBOVMxRUpBbEtzNUduMTVIdTJlWENCQWVGWnA2dHpJREhkNWltbHMxbmwtTEZYcWNHdTNu?oc=5",
+        "pubDate": "Fri, 13 Nov 2026 08:00:00 GMT",
+        "source": "himachalpr.gov.in",
+        "description": "Himachal Pradesh Government &nbsp;&nbsp; himachalpr.gov.in"
+      },
+      {
+        "title": "NABARD approves three road projects worth over ₹30 crore in Himachal Pradesh’s Sujanpur - ET Infra",
+        "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOaTFPT3F2NnpVNjdTTVRBcjJORFFxTmRMUWpwR3ZJMkZYYjFCelJEYlR0Nm5WMThfWVVic21SQUZlamhPX3BWX2lIYTlSTHlreXZ2R0tIS1NjeUZlVXMyRklCbWdZcU94STB6dnR6YUNkZWJpT2pjQUJjbmtod0M5Tm93QWgwWk1NMlJCT2E3QnJuMUN2YkxLWnFWTjRidHFWZ1BUTGdPeUJfTEZXdUdLdEVPdFBUZzQwZXlSaTNkVTZRZ2s4bEpvOXZDOGlXRUJTdzAzSlRUX0pkQXdhMUMxeVc3OGRKalFkYmY3OE83QdIB9AFBVV95cUxQS3lLZU5hRG51NDUxelh0NV9kdlBLczZKTnlpMVNRYXpmZnRzYy1NUVAyYkpqMGFYeEM2OTA2Zzhpelk2WkcxMENha2N3LVV1RGhHc05Vak92WWNCR2h1UnhHcnFJVHVqbGpFRGhmcEpCNU5ReWhITHhzcE1hOThsem9mVWZfeTBYRExhYVRqVDVMYVBuaXR3SlQtQklyZENBeGNFTlROTmJWZjJ2Q3Z2MUx0NVVvYVFGb2JHUi14bHZVNTctc3h5OE5oaWw3WGxQNE1YcC1JN0dpVGotcE10TVNkeExEdXVXYm1ZcnBPallvNHJi?oc=5",
+        "pubDate": "Sat, 05 Dec 2026 09:59:04 GMT",
+        "source": "ET Infra",
+        "description": "NABARD approves three road projects worth over ₹30 crore in Himachal Pradesh’s Sujanpur &nbsp;&nbsp; ET Infra"
       },
       {
         "title": "NGT seeks response from Himachal government on alleged industrial waste discharge into river - The New Indian Express",
@@ -323,31 +181,17 @@
       },
       {
         "title": "Himachal Pradesh Government - himachalpr.gov.in",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUMDdZckR0TDJ2VlZZZk5JYjZhcDUxQVRtMHduSXdrZ0V2NjI1NEZuRzhHX1ZBOVMxRUpBbEtzNUduMTVIdTJlWENCQWVGWnA2dHpJREhkNWltbHMxbmwtTEZYcWNHdTNu?oc=5",
-        "pubDate": "Fri, 13 Nov 2026 08:00:00 GMT",
-        "source": "himachalpr.gov.in",
-        "description": "Himachal Pradesh Government &nbsp;&nbsp; himachalpr.gov.in"
-      },
-      {
-        "title": "Himachal Pradesh Government - himachalpr.gov.in",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyWEJ1OWJqSUVmeXpnd0lDeXdmelFwci1IWk1Dd3g3OEpmaEl5cm50TDc2TFNpbTdCUEtULU50ZlRnWXpNaUN3bWlzbVpDMGRfWUVONktHUnJwREhMbUJHVUJMRWZ4NHdk?oc=5",
-        "pubDate": "Fri, 04 Dec 2026 11:07:58 GMT",
-        "source": "himachalpr.gov.in",
-        "description": "Himachal Pradesh Government &nbsp;&nbsp; himachalpr.gov.in"
-      },
-      {
-        "title": "Himachal Pradesh Government - himachalpr.gov.in",
         "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE41bkc3MElzRFhvbDVXV0NPbV8yeVB1amJaYUdWM2xlN0cxQ09wXzItaHYzNk5KUElnaFZXaE1xZUJpa3IySndBZ2NOSzlZbDh4aVhpWXdnOGJIOG1BanR2SEEtaThpZ2NycjJuSXBFSzA5aG8?oc=5",
         "pubDate": "Tue, 01 Dec 2026 11:13:01 GMT",
         "source": "himachalpr.gov.in",
         "description": "Himachal Pradesh Government &nbsp;&nbsp; himachalpr.gov.in"
       },
       {
-        "title": "Himachal Pradesh Government - himachalpr.gov.in",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Sb0pmMFpwZURiR2xaX1RxYkNCQWJiUHlqOEFpTElfNUlfNm51dnNCeVkyUWRkU1cwQjVqVkZCNnd6RF9rVmxhbzF1eS1udnNRbzZYeUJsLVdFdkZYNUNlMExmOEc3bXY2?oc=5",
-        "pubDate": "Fri, 04 Dec 2026 12:55:18 GMT",
-        "source": "himachalpr.gov.in",
-        "description": "Himachal Pradesh Government &nbsp;&nbsp; himachalpr.gov.in"
+        "title": "Himachal CM interacts with 'Children of State' on educational tour; enquires over experiences - ET Government",
+        "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPeXFQbDFKZFNlUDR1WHpKRXFOd0M3RnJLdy1tWHl2SUswZnNSVUxXX2dtWHNrdERZcnlXOFQ4QVM5dkg4UUNMbmJDSEdUczNjNkZTMWdoMDhoS3lpZ2p3Q3Y1c2RQR0ZfZnBvYVhPS2ZQVGNfdHZpWmhPNFk4X1BXSjNoYVZUMDRabDByZWRka0txWl9YSEVGOG8zRWM4U0N6dkdqamZnSy0yaFRCX0lGWHFhQUNDUF8tQlRPUXRNa2UwU2ZZSURhWnltWTdTUEVYcm5QQ2xOUEE3MGtpdjdyRVFPTWYyNnNMU2c0SGN4b3cyMGRMY2ZZ0gH8AUFVX3lxTFBVbGZmRUVzT2l3RkxDZXJ3ZldLLVRtb19wZDdxci10MG5URk1Bb21CaTgwRXFvT2dpOVlaUU5qSHc0R2k3em5kQms1Ti1WbVo3eHRLbE12dndSMlpwa1oxZ013bzN3dXEyb3dYQWtfMk5FdFZRQTJqckhMVmVEVi1aUXY4UDh4ZVhIc2s4Z0xFX2thT2QtdktxMDhQSHIyZ1dBajl3ZzZYTkl6czRYYU1pRzJnOVMtdVJLMmJVbENHY3lPT0VGbVhxQjdFY3hHcWt2aTN6MXRCNVZQcGZ5aFNNOTBSQk83RTRtQWw5SnBzVkZVWlpwOHhyVG1vUg?oc=5",
+        "pubDate": "Fri, 04 Dec 2026 16:11:52 GMT",
+        "source": "ET Government",
+        "description": "Himachal CM interacts with 'Children of State' on educational tour; enquires over experiences &nbsp;&nbsp; ET Government"
       },
       {
         "title": "Himachal Pradesh Government - himachalpr.gov.in",
@@ -357,9 +201,23 @@
         "description": "Himachal Pradesh Government &nbsp;&nbsp; himachalpr.gov.in"
       },
       {
+        "title": "Himachal to launch home-based healthcare scheme for elderly, patients on December 11: CM Sukhu - ET Government",
+        "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQazNhZ3FoUjBKVzdkQ0Vtc1ZGQWN2NVNFdXpCZFl3M2lhX1RvX0hXekJoMWNmYlFWV1BqOXZjMG1xaDl3S2M2dWhfeE0zMnYtYnlvcGszRnJ3Z1NVcUhBN0ZiYUxmeWVvZzBrTjRaMFhaa1lIM2xFdmdkNXc5eTVjZVN2bklranhLVnFpajJ3OFp0Q0RUTzNONTBsWFNMVnpqOUVMb044a2pVTXBjcHc4MWt4V0R4eTNKQTJvLTVWLU9sc0VSTzF2VG9Xd2FpZkJDbnktRWNqRUlNLS1LQWZfTW03S0xtVWIzbUtuQ2ZfNVdGYWRoWTBNbFJB0gH_AUFVX3lxTE5RRUEwSDVDcXNoM3VJWUpLVWpIMF9yeDdHU0psU2hDUDNKbFpiYkZlcmlUZWlyMUJvcDFkSHEzREZvc2E1QXdDaFVOTElZdDNwdTFGUlloMnFBTC1KM0N0N2ZSS2tWdS1ENFNFeE5qYlhaV0hMZERIRENFRGh2SnZHc0hvcUIwRDFHOUlqUEMtRHpCWkhSckVNaVFVX1RwRGVReG9ybzlwUU9ZLVl5ODlTeHJSeWF5MUJ1NS1aZzJwZnk0M3RLblM3dTRTLU40TW8wWFlsN2ladDY5WjQtNzRzR1RpdzJOdlBXR3JzNlphMEtoT3FBdUNlM2lnMmRlWQ?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 15:43:56 GMT",
+        "source": "ET Government",
+        "description": "Himachal to launch home-based healthcare scheme for elderly, patients on December 11: CM Sukhu &nbsp;&nbsp; ET Government"
+      },
+      {
+        "title": "Himachal Pradesh Government - himachalpr.gov.in",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9CZHBmek1nbEwyZTFpeTRSU2c0ODVjUVBnQTZTSmpzb2VZcmxaa0VHZV96eHBMaXR5Q1UzWC0wYzR5d25objhMSGprc1V2Z0hrOVFPNGxDemVxdnJ3THFtMUptUEFCVDdsQlZsZlVQU293dl9mRGVFbg?oc=5",
+        "pubDate": "Fri, 04 Dec 2026 11:11:18 GMT",
+        "source": "himachalpr.gov.in",
+        "description": "Himachal Pradesh Government &nbsp;&nbsp; himachalpr.gov.in"
+      },
+      {
         "title": "Himachal to become a leading natural farming state : Chief Minister - himachalpr.gov.in",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1nQi1iNFpzYzhNVVVQampOM1ZqYkFUcmR5U0JSRHBSVk1QbWNaYUgwdzhUdHBoN3BUUlRqaHJndEZNRURMZDlEbHZUeEg5a1BEb1U5SVhXVkFuYkkxMVBYX2RJUmNIZmhTbnVoN2x0V1Y0aG8?oc=5",
-        "pubDate": "Tue, 01 Dec 2026 12:58:31 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2dndocDFOeEZCa3IwWXFlZFNaWU5Wa19kdUJPMTliNzBTd01RNkFuMWxtZE0wRXlvOGx0Vm5CVG5RZUlTM1RUVEtxRHBIRDh1djhSWnV1SF9NNWJkdjZUTXpibmlWRzNF?oc=5",
+        "pubDate": "Tue, 01 Dec 2026 13:01:08 GMT",
         "source": "himachalpr.gov.in",
         "description": "Himachal to become a leading natural farming state : Chief Minister &nbsp;&nbsp; himachalpr.gov.in"
       },
@@ -373,7 +231,7 @@
       {
         "title": "at Himachal Pradesh Central University's 10 - himachalpr.gov.in",
         "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9TRGtZQ0VGcHdrTklPTmdHQTRScURPSjVOa1hIUmxyS3QxYlNOMGY3eGRxZE9jSlltanA3Mmt5OTZiWFpmdWN2MlZVblNnSHctMUJyNzl2YXdCTnFhSmlJUGk5TW5rV3h5MWFkaTU2eXIwWFFrTkVlSA?oc=5",
-        "pubDate": "Sun, 22 Nov 2026 12:16:40 GMT",
+        "pubDate": "Sun, 22 Nov 2026 08:00:00 GMT",
         "source": "himachalpr.gov.in",
         "description": "at Himachal Pradesh Central University's 10 &nbsp;&nbsp; himachalpr.gov.in"
       },
@@ -413,18 +271,18 @@
         "description": "Education and health top priorities of state government: CM &nbsp;&nbsp; himachalpr.gov.in"
       },
       {
-        "title": "32 PG Medical Seats at Nahan Medical College Rejected Over Infrastructure Gaps; BJP Blames Congress Government - The News Himachal",
-        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcmRRS2NDd2Z0NS1HRndIS2xQQ1NzWnQtcG5qUHpNUGR3bl84dFQ2ZjdORUJvZGtCSDRHekw0bjNERlBpQ0gzaW52TG0xeUJheUVqMS1UWFg5SFNGeGNodEdtZ3NhczAyczFXYnVSQWlCcktmVTVuTGZ4dmU0bUJVUHRUU0Nzb1R5cmVqazlSLUhtcHBBZGg5YlRLZFB0Qmg2a3Q0bXlsWE5xcnBCNTBXYjI3Y1N6YS13dE9nRV9Mb1RtTFlJS191Q1NRLUxpX0NsV01UVllZbjhLemUyQmVn?oc=5",
-        "pubDate": "Sat, 05 Dec 2026 04:04:56 GMT",
-        "source": "The News Himachal",
-        "description": "32 PG Medical Seats at Nahan Medical College Rejected Over Infrastructure Gaps; BJP Blames Congress Government &nbsp;&nbsp; The News Himachal"
-      },
-      {
         "title": "Himachal Pradesh Government - himachalpr.gov.in",
         "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBVUEdGU3ZhRVF2QldiQVRnMmtkbHl2UWFvYThlRXliVHEzM2JzVW9UZHJkeVlhNVk2aC1tN0F4aU8xc0RtekxrSi14aXBick1DNF9RTXgzWlFfQlF6UWJGUmMwRG5EUVpTLUVZYmpGa0lsRDQ?oc=5",
         "pubDate": "Mon, 20 Jul 2026 12:57:41 GMT",
         "source": "himachalpr.gov.in",
         "description": "Himachal Pradesh Government &nbsp;&nbsp; himachalpr.gov.in"
+      },
+      {
+        "title": "Government to build Kunzum tunnel; Survey to be conducted first: CM - himachalpr.gov.in",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1yMHN0eXdnVHd6Y3lBUE9JbktvNEVFci1ZZnFZQUdoVldLeVlNUE0yQlF0V3MxbVN3LVpnR2hSMGozNmlxUk92SklpSEoweGtWR1ZIbE1LMWl4TXAtOVVmam1VaUxCaVVWaERQdFJFVFJBUzg?oc=5",
+        "pubDate": "Wed, 14 Oct 2026 13:12:49 GMT",
+        "source": "himachalpr.gov.in",
+        "description": "Government to build Kunzum tunnel; Survey to be conducted first: CM &nbsp;&nbsp; himachalpr.gov.in"
       }
     ],
     "weather": [
@@ -436,25 +294,32 @@
         "description": "Himachal Pradesh braces for more rain, snowfall as IMD issues orange alert &nbsp;&nbsp; DD News"
       },
       {
-        "title": "Himachal Pradesh to receive rain and snow from December 4 to 6 - The News Mill",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUnJlSjNNMW9KUWduZzdXNVJ0dU9hS1FZdmNPSlVVOTZNYWE0RWhveHc5UXhtLXZmQVRaRG9KVW9KSW5jdnZ4WlhvV3dNUTVjaDF4QWpRMzhoU2xFdlNVdUZlWVlFY0x1OG1KZmR0blBmX0tJU21fUGdsdjNrLW5TMmQ3ZEJPcDliNmJqS1VVZ2JXRU9RZ2VvT19iYw?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 08:02:35 GMT",
-        "source": "The News Mill",
-        "description": "Himachal Pradesh to receive rain and snow from December 4 to 6 &nbsp;&nbsp; The News Mill"
+        "title": "Himachal Pradesh weather update: Roads remain slippery after snowfall, yellow alert for cold wave for THESE districts today - The Week",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSzIwNlhZRFgtbXpXRkRjUDlEWGFxWFBJMWJfa1FucVdLUldmWHg5WnQ0czRPTk9hdUVzZDgxRmRxUnlYcFFKVGJEUk1FZFUwU3d6b2NzRnM2NGZWQ2dMQ2tKVU8xSkhpTkNaRTR0Z3dpYVdTZkF6TnJCUUZiSnFnNHQtQnhacDdHYVpQbkZaTFVwakdoaENBWW9sdUMza2h1OXRUZGdmRUhxYUtNaDNFalZSNkwzbzRuYnZmUHlzbXh4dnpnMkHSAcsBQVVfeXFMTjBJcmRMdTJ3YXlwc3UtRnd2T0hJNTlRX25KODVmR1ZRNWxXVm9HQWZXNlJKWEZJeU9icEt0NHFhMWFZaHAxRC0tNktFZ2owRFl4eFBRS1loSUtRRWRfeWc5Vm8xYUFzcFRPTWZsMkJwNTNjdXBXYWRXTDFwZnBtcWFiOVNZejVYemFoVld5TTRCWlZqdV9FNU9sZzVkSV9PRnVoNU13M01OVHUyTVBtTDlXNTdzWTBJMjBIMHFqaXl5NzIzM29qTEJlMXM?oc=5",
+        "pubDate": "Sat, 05 Dec 2026 07:00:00 GMT",
+        "source": "The Week",
+        "description": "Himachal Pradesh weather update: Roads remain slippery after snowfall, yellow alert for cold wave for THESE districts today &nbsp;&nbsp; The Week"
       },
       {
-        "title": "IMD weather alert: Delhi-NCR, UP, Punjab brace for rain; snowfall likely in J&K, Himachal Pradesh - India TV News",
-        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQdGs2RVRtZWM0VXZ1Q29jTndqanAtRlUtSjhUb2l4SjJoVzFJLXdyMVFSMEtUWE5LNWVvSWEtU09XTEN6X0VFXzBlZXlZdnROV3BxcmlfVzh2TjdQcHlTM3UtWjY5RjdOUzhyWDVqZmxtUk9JcEhFNlFkNVRkU0xUbjQ4VU96LXVHZXAyblQ4eFNKb3FPV3B6bXVVTVR3QUprWTRCbWlNejNBVWQ0UGN6dkwwODVYLVRqblZZelpxNm4ySXN2NlJBZlI4N3BGY2RXNGJxd09HQ2xJRFl2Z3VveUd0aDLSAeoBQVVfeXFMUEZpdjZwNVRiSGlMUDdQZDRndmhpLTBQdlZ1VmtWbjVrU0V5OWFIOGJZejFISW5PdGwzUEotR0I3a05YWi03Z1p6d1FiZlZteFM2WDYtam5vYUNaSk1BZko5cU5ZblhaVlpJVnkyYWh5TldvZzBrVnlzYzZTeUFuRFhsM2N2QTdKMzFOR2tVY2N2ZGhFUGloRmFuc0FFSHhmTTNXdDR2VEVzOHA4YTRBQzg1TUJ0VHdsZDR4dnRmZXVRRi1Xal9NWGVNODRIQVA2bTdlR3dKbzg0V3dQSzluV08zUWJybFUyOExR?oc=5",
-        "pubDate": "Fri, 04 Dec 2026 06:26:04 GMT",
-        "source": "India TV News",
-        "description": "IMD weather alert: Delhi-NCR, UP, Punjab brace for rain; snowfall likely in J&K, Himachal Pradesh &nbsp;&nbsp; India TV News"
+        "title": "Himachal Pradesh: Police rescue over 200 stranded vehicles near Atal Tunnel due to snowfall - CNBC TV18",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNN0V1c0F6My1yYzBWMUtlR1Qwa1BxaHd2aXh0ZG1laXpuQU5kSjNtb3RTOEd4eTU4SGtYWjBaTVl5X0F4akdLdm41QnVqXzJCbGVFZUtBQjI3bWhmc2NPMTBGYUQ2T2NPRGNHUnVocEdWbWxqWUpXRHVQSTN4bnNxNW96VkxSOGdseTBvNWxHNGhMdWxFUjhzTEdCUkJDSEhLMi1oSmpTUTN5OWRjN1NQMGY0d0FUMFRDdGJiWlRuQ1ZDM21WQ0VjTUZ4SGw2ZEnSAdQBQVVfeXFMTmYzR3hjZVc3bHM0eGVBVm9nVE9JSk5fX2FFNzl0NzREOS1jYzMxMERfTWpza21JUkZ5dWwtM0J2X0s3eHNma0FQUmZSWWxYX282YWRPRThsQmlhckxrRzgxclQ2dWdxT2ZremZBNEp4ZVNFM3JiVWtHTWdVR3pJTWZIQ1lEUmtPRmhjM0JSOWlMUzUwWGhmRW0yTnJHVDBjcEVxbjk5UzVEXzBSVVlXam83R2lFbTN4SVdnU1doSGZjN2pISklWU1I4NlZPMnppdGFmalE?oc=5",
+        "pubDate": "Sat, 05 Dec 2026 07:51:49 GMT",
+        "source": "CNBC TV18",
+        "description": "Himachal Pradesh: Police rescue over 200 stranded vehicles near Atal Tunnel due to snowfall &nbsp;&nbsp; CNBC TV18"
       },
       {
-        "title": "Rain, snow to end dry spell in Himachal - The Avenue Mail",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5OanZPWGFlTmZKQWxyUS11ZEdjN0R1UmZBNFhWZkFxdjlkaGlVMEVVZlhUbzBkNHJZQ3l4OUZwSmJnUkpCa0hJcWJhYk1CNG5XUmlaRDdjM1JDQ0dmNUN1MDdCbzVYS0txUEFxVG5lVUZ2WnEyTDNZaU9jMA?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 08:28:29 GMT",
-        "source": "The Avenue Mail",
-        "description": "Rain, snow to end dry spell in Himachal &nbsp;&nbsp; The Avenue Mail"
+        "title": "Stuck near Himachal tunnel amid snowfall, tourists rescued after night-long operation - The Indian Express",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZ2xOZ3BlRkxlaXA5UTV1ZXNQSWs5ZW1FMkRrRHZ1VEJDMFpnWDlaQnJtX2RNTEwyYnRkeWtpd2pES29xVlgxWE1Ga3pMLWxfcTY4Z3hUTzNvWE5GN2pxN3FvYVMzUTNrV092R1FyZ1hCalZ2VTJyRmZIeDhEMHVWV0U0eENoTWhlcGJUbE4xV2M2eTlPVjBhVFJ1cUFIamxMNDZDRTFEcGpRMnBPV0p6c3pnazBNRlZIYWNYR1BfWWJNVGFhdzFVRtIBzwFBVV95cUxOTTd2QWloUE45UVJYWUVsc1F0bXljWGZndV81XzN4TGFYV2M4TEh1Sll0am9OX0RRRkEyX1VuNFRqUG5Hc2hDeEgyaHlUa0dPdHJQdTRfYko5OTNnSjhBb3BYSHhEdi12NUtWUlA1QmZtczR0ZFJ0UmFNYWZTMFJtcXAybmt4UXhHQWtuVGwybU1MMG9DY0pBaUt2YXV4bXp4QUFjT2FndGlRQjRVclgzd3BBQTZzQmJXRDJOMjBWM1NMZHJhWWUxUFI5bGNiQkU?oc=5",
+        "pubDate": "Sat, 05 Dec 2026 04:46:25 GMT",
+        "source": "The Indian Express",
+        "description": "Stuck near Himachal tunnel amid snowfall, tourists rescued after night-long operation &nbsp;&nbsp; The Indian Express"
+      },
+      {
+        "title": "Snowfall brings relief in HP facing prolonged dry spell - Himachal Scape",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUFlLUEtITVpzRE9BamJCZk9SbVVMbTMtVHIta2hUcVowbXhQOU80aktGdXFJMGk4TnQ4YktIUk9vS010ZDc1dm92YkNjejdObUtfNk5TM2FSRzZ3N0g2cjFzSEVoSzJVLVlZaF9xdVZQZ0U1Wmg3dEk5Qno2WkttS3NxUWIzYXZ1UkNyWXNTcTBmOHB6MHZEMA?oc=5",
+        "pubDate": "Sat, 05 Dec 2026 13:01:59 GMT",
+        "source": "Himachal Scape",
+        "description": "Snowfall brings relief in HP facing prolonged dry spell &nbsp;&nbsp; Himachal Scape"
       },
       {
         "title": "Snowfall begins in higher reaches of Himachal Pradesh, Cold wave intensifies in Spiti - Punjab Newsline",
@@ -464,25 +329,11 @@
         "description": "Snowfall begins in higher reaches of Himachal Pradesh, Cold wave intensifies in Spiti &nbsp;&nbsp; Punjab Newsline"
       },
       {
-        "title": "High reaches wraps fresh blanket of snow after prolonged dry spell - Himachal Scape",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdzFDRy1fUGRzRWFKemNpMGhYMlQxNHo2dWNVZ2Y3SHlCSGpjZ1NLVE9HM3pkMVpkQkdKNW5BTWY1X0JaRl9YSl9vRnhnVlctdEFuQnF3dDFLcVVWelFBQnVqdXJheDN5ZzhaUEo2d2kyZWhzZG1oRXVoTl9GaGVxZHFQV3hxOEE0T0tlU1ZfQnk0M01Nd1RkSnNCOEZfV2c3dDBxNlg3bw?oc=5",
-        "pubDate": "Sat, 05 Dec 2026 02:44:30 GMT",
-        "source": "Himachal Scape",
-        "description": "High reaches wraps fresh blanket of snow after prolonged dry spell &nbsp;&nbsp; Himachal Scape"
-      },
-      {
-        "title": "Rain, snow to end dry spell in Himachal - Cityairnews",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RQ2tuYzdtSmhVZk4ycXRvWHJlUW03a01kbWU0MThwa3pfUUkwNGRFRW9Zc2JiT0VRazFzaGpmd1laQWZjai1vNWpubG16T0JwQ08yb25rRGRXNVVBXy12MnJ0T0t4QXVKWjdJWUhDNjBpNWFqOHJHeEVVX0I0Z2M?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 10:17:48 GMT",
-        "source": "Cityairnews",
-        "description": "Rain, snow to end dry spell in Himachal &nbsp;&nbsp; Cityairnews"
-      },
-      {
-        "title": "Himachal braces for rain, snow as fresh western disturbance sets in - The Tribune",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZHhYUThVSTh2YWhhTjdGMHVvZklVb2xBVm5GNjVwMzRsM2JhR0V2M2R1TmdKWUpSSTlUVXJGcmR4VXJSMU9TSEFJQzdMZmNxU1R2ejEyeXI4cXdOTHNPR2ZnSHJmbER1Vk9fVjNlTnNraWFxcHg2QXlISDI0Q3pBOGdpclcwQ2IxakdGaFd3VkExNTFKdldxaVhnNmhnWWRVanlpQTUzNmFJWEtJb0M00gGzAUFVX3lxTFBGNHBFY2xEblRuSGVla19LWWViZTNGNUJNVjhna2JNQkUtMGtIVzFMdUc2amdTNFg1Zlp6UU81RHBoNnpseXpTa3F6QWhhOGdVRUQtNVNrczFaeTNOUk0xLXpZS1FyZzEzd1c0YWFaeWpVMUhYNEp4dExRSVFsa3JSVzlPMV9KZ0RoZ2VEUmlCOU9VX215eGZTN3lYN0Q3c3F4bnVJb09QZjZZSURXTG9GR093?oc=5",
-        "pubDate": "Fri, 04 Dec 2026 09:53:52 GMT",
-        "source": "The Tribune",
-        "description": "Himachal braces for rain, snow as fresh western disturbance sets in &nbsp;&nbsp; The Tribune"
+        "title": "Snowfall Triggers Cold Wave Across Himachal Pradesh and North India - Demokratis.co.id",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBSVzRBdS10em1tR251ak4zdU5EM09oc09BeUhwbWgtQXRnc0dPWTBBNmIwc2plazE1Vm40c210bGRXbjBXMVN1Y0JHbE9ZT1dQc2kyWVloYk9yVVRVRWJVOXpqMWF3a0VDQnN3YVlNbVZkSGU3ZVE?oc=5",
+        "pubDate": "Sat, 05 Dec 2026 06:07:49 GMT",
+        "source": "Demokratis.co.id",
+        "description": "Snowfall Triggers Cold Wave Across Himachal Pradesh and North India &nbsp;&nbsp; Demokratis.co.id"
       },
       {
         "title": "Himachal Pradesh Braces for Snowfall and Rain; Yellow Alerts Issued for Eight Districts - The Chenab Times",
@@ -492,18 +343,32 @@
         "description": "Himachal Pradesh Braces for Snowfall and Rain; Yellow Alerts Issued for Eight Districts &nbsp;&nbsp; The Chenab Times"
       },
       {
-        "title": "Rohtang, Shinku La Receive Fresh Snowfall; Temperatures Plunge Across Himachal - The News Himachal",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOM3I2RC1iZzR5bmR6N2tZVEdCNUdTZ2phQXF0Yno2cWVHaWNLaG5WU1BSSWlDekNlMzhnZXd2cGNOb1RZcGJMb2hCcTRPWHQ1NHFEM29hbWNPVy1QNGZURllhZzcwWUtFQUQyUEd6bnVUQ3RpOTZsOE0yNTRYMG9NWnI2ODFocUp3THFHWGNUNXYzYnpnMXBTOWpJdG54NldDRFF6Y0oxMzk4Ry1GZ3V5WHIwdw?oc=5",
-        "pubDate": "Fri, 04 Dec 2026 11:43:56 GMT",
-        "source": "The News Himachal",
-        "description": "Rohtang, Shinku La Receive Fresh Snowfall; Temperatures Plunge Across Himachal &nbsp;&nbsp; The News Himachal"
+        "title": "Himachal: Rohtang Pass closed after heavy snowfall, over 200 vehicles rescued near Atal Tunnel - Telegraph India",
+        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTXM5QUNrWW5RY3pjTW51ZkFkRVZnc2w1cVZ2czFyZWNCbW9JeTFxZUVHaDZDQ0tDUEVIWEVCUGhxZVhvUVQ4ek53NVkyZDRyeVZidDFJQXQ0am1kXy1SVkgwbVM4TjNJYkRwQ2tPVFNQLXlPSHNOYmVWSE1EUVJPXzdKTjRzRDZ1a0lIdl9uR21KdzFmQ3hMd08tT2J6cUFEbGRSVHhUb2xrU2RvNFIwZ2FFcVBVNWFXX1pYNENIRjV5V200eWU5blY4alA4X0R1OWMtSlFpVFpoSXpM0gHiAUFVX3lxTFB1eGZzdC1UWVhlbVcxX0dsUFlYd2ZkMy1meGU1VkQxX3ZkTjdMX0sxMUI0cGk2eFhDYV9nVXlIY2xPeHhkTEw1dmN3dTZ4Z0JYVnpUU01ibUo1ekJsZmN3V25lTHhtTTNwemtSOGN2c2JHUkstZ2lBd1dWX25kZHo4RDdtX0JDWEhNWjQ2eDNXaDFXYzFlTHdCWWoweGl5ejNoMld0cEVhMTJiRmJ2ZGhLN1FhYTQ2LW52c0lyYXZIN1Ywa0MyU1VCWlFCV2RqcW1ZNkJLTFhYRmczQ0xJc2d2dVE?oc=5",
+        "pubDate": "Sat, 05 Dec 2026 05:53:38 GMT",
+        "source": "Telegraph India",
+        "description": "Himachal: Rohtang Pass closed after heavy snowfall, over 200 vehicles rescued near Atal Tunnel &nbsp;&nbsp; Telegraph India"
       },
       {
-        "title": "Weather Tomorrow, December 5, 2026: Rain alert in Tamil Nadu, Kerala Jammu & Kashmir; fog likely in Delhi, - The Economic Times",
-        "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQUl8xRXVILWhzQ05vUHFGY2N3QXJFSmJpWHVMdE93al8yaWc4TFJ4Q1R5UEpCOThtZEJwaTJlVnFYYnFKeU9yRFFTT0NhM2JLS2ZLTWxDd2FvSnVGYnBFUWhyU19pSGJYSWVDV1VDY1d5TC11THlobjhHdncxWFdHbUhnaWZMaDVram85X09ZcHh1VHNKOC1FZ0FjeTE3SzZrQUFNVE5wUXJxLUE4WGRDVTcxSWNtNGhiVWtBQkt2ZTZUaUNWaEdzTWxBekYzclRxMHlCRWVrM0RGSklyRi13UENYaEtIdkE5WUMxZGY0RGhiZlRoVXBPZFlUMDRXN1A2Yl9Lell0S19odmxVeE0ybDFJZ1A3a2lu0gGeAkFVX3lxTE83TWFoYnVHc1dIWVVsVXNCV05VYWRFd1p2X2NzLUxUdzF1OGZ6eXZzQXBwU1N4cFgwWW1SWTRvQ3pMUGU0ZVhwY0N6TUNnVWx0UzQzSXotY1hfNUxiak9TTE9lRXhPaHppMjFac1A0Z0lQRWc2T1JfSmlRQVdSU2JZb3VBVXc1cExhbEUzVmFoSEZBOHRobFlwQ1AxVGlvalNVYmtUdWF2bUM2TGp0UllicVFLaUlXam1VSGVSYXFJUmRvZlI3ZGtiem5BNnBJR2dxZjQxTVg5MUxLZ1JXakh3eFN5eHNQeG40WllQWk9tMnRiQWlIdkxIVzh4SDU1U2M5LUxHWVBmZ25YVlVRUDFrTEh3eWs4cGp5akhKOUE?oc=5",
-        "pubDate": "Fri, 04 Dec 2026 11:48:32 GMT",
-        "source": "The Economic Times",
-        "description": "Weather Tomorrow, December 5, 2026: Rain alert in Tamil Nadu, Kerala Jammu & Kashmir; fog likely in Delhi, &nbsp;&nbsp; The Economic Times"
+        "title": "Over 200 Vehicles Stranded Near Atal Tunnel Rescued Overnight Amid Heavy Snowfall in Himachal - The News Himachal",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdWpYRGEwUTJCZmZ5aFc1WGRya0RNTXRvem13VUY5bHJXanR3MTBUMjNPWF9NZnZScm15aWJuZ2JQOUhpUHZmLWVLU2ZVWmZQeDNYelg0UzZRNURzdV9OUGZ4dVBtRmdIMWQ2cVFTc3p1aE1uT3loTmFvek5UTlNvY3V3dVZiSFhJNmRUTGZBbVJOSHFFWDVTWFJhbXRTeXZjQ0FHSHBGbWY2aHc5a0UxNnJoY01hZnAwQUN4QzA1cnR1VWRkSEdvaXNn?oc=5",
+        "pubDate": "Sat, 05 Dec 2026 11:16:29 GMT",
+        "source": "The News Himachal",
+        "description": "Over 200 Vehicles Stranded Near Atal Tunnel Rescued Overnight Amid Heavy Snowfall in Himachal &nbsp;&nbsp; The News Himachal"
+      },
+      {
+        "title": "Rain, snow to end dry spell in Himachal - Cityairnews",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RQ2tuYzdtSmhVZk4ycXRvWHJlUW03a01kbWU0MThwa3pfUUkwNGRFRW9Zc2JiT0VRazFzaGpmd1laQWZjai1vNWpubG16T0JwQ08yb25rRGRXNVVBXy12MnJ0T0t4QXVKWjdJWUhDNjBpNWFqOHJHeEVVX0I0Z2M?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 10:17:48 GMT",
+        "source": "Cityairnews",
+        "description": "Rain, snow to end dry spell in Himachal &nbsp;&nbsp; Cityairnews"
+      },
+      {
+        "title": "IMD issues Orange alert for heavy rainfall over East Rajasthan, Himachal Pradesh, Uttarakhand & West MP - News On AIR",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSWJvRktBU3pNVFpMczBJT05ISFJ6R1h4Qzl2NWVHUEhVOXBfa1I2QUNLYlZuaFFlVWlTMXNBRXV4MlFtb24tUDJ3ZTVTVFJEeVo5ZHZmbGl5aVVUSWNtU1pib2hqeS15U08zOXhqZFFIdXRSbmdqRVdfeXVoWWFwQ3ZjT1FGU1FCVmRIdHF3Z1RTbzNNNWJuRjBuVWJ5N25qOUZYVHZ0M29kOE5VSkVpY1gwNS1lSENCYm15SE1jUHRxeE0?oc=5",
+        "pubDate": "Mon, 10 Aug 2026 07:00:00 GMT",
+        "source": "News On AIR",
+        "description": "IMD issues Orange alert for heavy rainfall over East Rajasthan, Himachal Pradesh, Uttarakhand & West MP &nbsp;&nbsp; News On AIR"
       },
       {
         "title": "Daily weather tracker: Dense fog across northern India; low-pressure system brings heavy rain alert in south - Down To Earth",
@@ -513,25 +378,46 @@
         "description": "Daily weather tracker: Dense fog across northern India; low-pressure system brings heavy rain alert in south &nbsp;&nbsp; Down To Earth"
       },
       {
-        "title": "Western disturbance to trigger rain, snow in Himachal from today | Hindustan Times - Hindustan Times",
-        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeFNrSGtnZVl2SV9XcllEeERxNmlTVWdRcDZuTFdKOS1FQ1M1aTV1TFVVOEZ2SEpJbDRUc2cxVHVLaGtiUWxkdjlQM1FpYlIzYWRMR2hCUGFOSkZFQUFFLWhuOE1NUm1FR04yclJXVXMzdjZJQmtpYkpTNjNUalVfQWNsRjBQYWJLa292V0FCTzc3WFJ5NTE2ckFWUWhvNDFJTGJNVFlEWkZSeVFMRGk1OTg2dTNJRHZ6RUY1ZlozZEFIaHJsUnNjY1FiN2Izb3NEYmcxX9IB2gFBVV95cUxNaWpZWW16dkUtazg1WGZEX2NlMjR5SWU3MXJyMFZIOHpqRUhGdTdidk80N21LSDNnRXgydk4zLWlwMXMzdUVxVUxzVHk2MDRvTkpLSGpDYnRndWhfNjV4elBnWDV4NGl2ZzBoRE0tSFE4dloxME50WG96NTlncDgwcWdJLV9uanpOQVpSakZsX1JKQUo3b2ViZ3R6OHl5bkRxcXFoTFVVZjRLeXBjRkdUc3FRZ0F3N2ZTb1ZxaWJ6eW9SZmN5ajdya2tvamhkM3B5WnRtcU5DTjd6Zw?oc=5",
-        "pubDate": "Fri, 04 Dec 2026 02:23:00 GMT",
-        "source": "Hindustan Times",
-        "description": "Western disturbance to trigger rain, snow in Himachal from today | Hindustan Times &nbsp;&nbsp; Hindustan Times"
+        "title": "Fresh spells of rain disrupt normal life across Himachal Pradesh; yellow alert issued for next five days - DD India",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNLXltUnZIaVI3MHZsdlNYUEszaDByVHZnVG9ralVwLUlMSEdTQ0l2dmNCbWpnSmpuTEJnUnBtUV8tLWMxZF9EWGFkMVdKLVZtTURndUxFZDYzWHR5V051dHZHeEJMVUc0SkMzSzEtcEZiU285MnUwTE1VcG4wT0I4Xy16MjRYd21WSXNqVDcxQlhkVHRTeGpQcEFubF81ejl6ZGNfRHBORzU3U3BFSnlnaWJrVlJIamNGeUxDYWZzaU0zTTFlUFduN3NpeVF4M0E?oc=5",
+        "pubDate": "Fri, 10 Jul 2026 07:00:00 GMT",
+        "source": "DD India",
+        "description": "Fresh spells of rain disrupt normal life across Himachal Pradesh; yellow alert issued for next five days &nbsp;&nbsp; DD India"
       },
       {
-        "title": "Fresh western disturbance to bring snowfall in Himalayas, dense fog likely in Delhi: IMD - Moneycontrol.com",
-        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWXR5cEJTQlJQXzN2TVdtYUp0bmFkSzFYZkt1LU9IV0NpaGI1QmlTRVBNUWF5WXhNS3BkZ1BBRC1uMkhpbWczVUhzc0R0LUQzdG51U0czdEJ3M2h4QUNlSmNtQXdCa2djc25WRGJZeFZtQm9tcndERW5ORjNKajNfWWRPQUkzeDg1OWRlN0k2a2tFMWxLSGx5WlVKMXlPT1hrOVNIM3E1aVlCOEUxOGQ0cHc4Q2doMHhPb0IxRkIzcjM5d3VFVV9IZHRNZTU5TS1ReGtMVkppMGViZ9IB3wFBVV95cUxONGI4dlY5STNVUEUwQXlCZXVQSDl0ZzAzX2FaUXBPbzFRYkZVMEV4ZmZvS2dxdnVSdG5TY3JSV2xjVFpEMUtnOGFMSVBQOEVwdWNrYURUcTVrOVcxa0NBVy14ekJVSEhaeUNYX05YdHVzRDR4VTEtU3RiYm5LbHNvRElwcWxUQW5XOFhpVC1XZzJlR3B4clZlT2dkNnZnQWctOE9fcnhaUTZnYS1qTG1zalhWdzEtQklVMGNvZkxDT0NJX1ZDWGZtSHNDakpmODdmYXplS3BrSnFVWloza2N3?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 07:43:07 GMT",
-        "source": "Moneycontrol.com",
-        "description": "Fresh western disturbance to bring snowfall in Himalayas, dense fog likely in Delhi: IMD &nbsp;&nbsp; Moneycontrol.com"
+        "title": "India: World Bank Approves Support to Help Himachal Pradesh Manage Extreme Weather Events, Benefiting 2.3 million People - World Bank Group",
+        "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPNUxXWUE0WW9JSXFpWUJDQlhPdHM4SC1Tekc5N2RsSGZZS09lblZYODRYbk9NSkFVb3dpWGZadnNBdk9vb3VqTDY3NVFmSGVvMUNnSEVuYlA4XzFBcDlybWM2M3dJS2RfWlRnbjRnanEySkM0a0psU3I5MVBsMzYtU1ZodU91VjhsUVRNZUxBTURkOHZGN0pmbUVBcWJqblYtZktYOEgycG5kbHY2ODFUbXpWNmJLcXBDSGYzZkJqaFZQeG1zNmliSlBfVE9oelYycHFBdmV1SnJyQkZVc2hraDVIaWp5bERLaFl6eHBlNVdUYVE2bmY0ZzJ0YWhOT1NwM01aY2xqQ0w?oc=5",
+        "pubDate": "Wed, 11 Feb 2026 08:00:00 GMT",
+        "source": "World Bank Group",
+        "description": "India: World Bank Approves Support to Help Himachal Pradesh Manage Extreme Weather Events, Benefiting 2.3 million People &nbsp;&nbsp; World Bank Group"
       },
       {
-        "title": "Rain, snow to turn up winter chill in Himachal - The Tribune",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTE5RVVNWTnl6aHUwOEtqWW1HejB4TzNQbC13VlFnbVJ3VkttZHM2M3J6ZGppSzFzZnhaaXNXX1V2LW1heGhYVWRRb1VkeWJrZzNobEpwdko3SEIzYlVnOTE1dEw1NzR1U2RHMmVmNFludXJpMFN1bkY4amF3OU9oeXlGcnNLaUZ0d05pWFpIeEhmNEnSAZcBQVVfeXFMT2hJZndpN29ZNzVxTmFPbHFZcjR0bFVrWlRSZURPN3ZEa1JKWFJrUlkzU1dqLWozN0hIaDNUa0dJd043UHoyYnFiQUk0RXU0MjIzaXZjSTVtU0RvQnBDM3lVSVBBbV9XQURCRVpsM3BSeS01cXprTUlqQW9obVA1N3dIRFZrWW5Bc3pMX1VvWGRiV2lxUUFYaw?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 19:40:58 GMT",
-        "source": "The Tribune",
-        "description": "Rain, snow to turn up winter chill in Himachal &nbsp;&nbsp; The Tribune"
+        "title": "High reaches wraps fresh blanket of snow after prolonged dry spell - Himachal Scape",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdzFDRy1fUGRzRWFKemNpMGhYMlQxNHo2dWNVZ2Y3SHlCSGpjZ1NLVE9HM3pkMVpkQkdKNW5BTWY1X0JaRl9YSl9vRnhnVlctdEFuQnF3dDFLcVVWelFBQnVqdXJheDN5ZzhaUEo2d2kyZWhzZG1oRXVoTl9GaGVxZHFQV3hxOEE0T0tlU1ZfQnk0M01Nd1RkSnNCOEZfV2c3dDBxNlg3bw?oc=5",
+        "pubDate": "Sat, 05 Dec 2026 02:44:30 GMT",
+        "source": "Himachal Scape",
+        "description": "High reaches wraps fresh blanket of snow after prolonged dry spell &nbsp;&nbsp; Himachal Scape"
+      },
+      {
+        "title": "Rohtang, Shinku La Receive Fresh Snowfall; Temperatures Plunge Across Himachal - The News Himachal",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOM3I2RC1iZzR5bmR6N2tZVEdCNUdTZ2phQXF0Yno2cWVHaWNLaG5WU1BSSWlDekNlMzhnZXd2cGNOb1RZcGJMb2hCcTRPWHQ1NHFEM29hbWNPVy1QNGZURllhZzcwWUtFQUQyUEd6bnVUQ3RpOTZsOE0yNTRYMG9NWnI2ODFocUp3THFHWGNUNXYzYnpnMXBTOWpJdG54NldDRFF6Y0oxMzk4Ry1GZ3V5WHIwdw?oc=5",
+        "pubDate": "Fri, 04 Dec 2026 11:43:56 GMT",
+        "source": "The News Himachal",
+        "description": "Rohtang, Shinku La Receive Fresh Snowfall; Temperatures Plunge Across Himachal &nbsp;&nbsp; The News Himachal"
+      },
+      {
+        "title": "IMD issues Red Alert for very heavy rainfall over Himachal Pradesh, Uttarakhand and Jammu & Kashmir - News On AIR",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNT0hqdVBzeXRIQ1NvVEtsY2RZRF96U2xaOHBCY0drd0lzRS14QVUxc1VKQ3BxQ2hCaERERnZ1WGZDNl9jYVN0MTJldlkxZW55WEg1S2pHVW1lRnp1cWszZm1NRjFtU0ZORVpFdVVIZ0p1ZVcwYkNCUXlTWDVEMGM1RzZBc3YxMHdxMkxoZGlZMkpCTFpnSEx1M1hyLXIxUUJJYXM4ZEtMV0xzRjYydTJpTmJnVC1EZGFOUlN4MDZmTQ?oc=5",
+        "pubDate": "Mon, 20 Jul 2026 07:00:00 GMT",
+        "source": "News On AIR",
+        "description": "IMD issues Red Alert for very heavy rainfall over Himachal Pradesh, Uttarakhand and Jammu & Kashmir &nbsp;&nbsp; News On AIR"
+      },
+      {
+        "title": "IMD warns of heavy to very heavy rain in four Himachal districts, issues public advisory - DD News",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeElRby1lYTNYXzdOUkNobnVWRTNVRTRBZUt6TVVyR1hnZl90NFZ5WEtXcEZraFFlQTZ2b1dWbC1wdjNubmdycTlVWW5Eb3ZTLTgzb0pVQUFjS01nbmFhRUpIbFBZd19RY1dPMTVWY2VnZ092dVlacUVFNW0xbXllWmRQaDEydWcyR0M2Q2o1TnJyckVrMDdvNWVOX0Z5Y1l5TVVmVzZ4Y1duRFFsV0VYbjYwbw?oc=5",
+        "pubDate": "Tue, 07 Jul 2026 07:00:00 GMT",
+        "source": "DD News",
+        "description": "IMD warns of heavy to very heavy rain in four Himachal districts, issues public advisory &nbsp;&nbsp; DD News"
       },
       {
         "title": "Atal Tunnel, Rohtang receive fresh snowfall; Himachal shivers in falling temperatures - Punjab Newsline",
@@ -539,37 +425,16 @@
         "pubDate": "Fri, 04 Dec 2026 10:40:13 GMT",
         "source": "Punjab Newsline",
         "description": "Atal Tunnel, Rohtang receive fresh snowfall; Himachal shivers in falling temperatures &nbsp;&nbsp; Punjab Newsline"
-      },
-      {
-        "title": "Fresh western disturbance expected to cause rain, snowfall in Himachal - The News Mill",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeGtxZ1F0UmY5MjBpR2FhWUg1SElMQUZWaHF6bXVYNGRDaVlGeTdZeEJHcmpFRHBGWTlVYVpaQWtrbDJzSlVHdVg3R0YwazZ2TkN5LVpHMnQ4MlB1TWNiVklKZlpHVEhvY0Yta1ctRjJqZEZjYTI0TjVnSEtpalF2OUIzbWFmWlowdThSTTR4eUNkc2NLS21oeGM2Y0pDUjN3eFRwVA?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 08:13:02 GMT",
-        "source": "The News Mill",
-        "description": "Fresh western disturbance expected to cause rain, snowfall in Himachal &nbsp;&nbsp; The News Mill"
-      },
-      {
-        "title": "Weather alert: Himachal to witness rain, snow till December 7; temperatures set to plunge - The Tribune",
-        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQm85R3pOei1CR05mYjhwSGh6ZEdyNDNTRnhBVDdiUG5ac0RjN2hKYXVBWjlfc2YyM1pNa19LSVQ5YVZzakR6eGU4NVRLVUZ5Y3lkc19WT0RSbTlRazRKeGpFMHFOWjVXZDl4aHRkdklncE82TVhGZGg3SEd4OEF2em1QUEF3R0pDaXNrdV9Bakx6V0lVWEcyaHR3akVZTl9iZ0VOMjh6a2xweTk3bGQwMk1VbUNnaERuTy03T3p0b0VSWFVMMFJZMHRB0gHOAUFVX3lxTE5NMUZHLWhLMjNmS3BPYjF5amJtNDRaSUhXQ0M5VHo2R0RRSnBzUkFWYmxEQkZCQjZLUDNmeTlOSWVMVUIwUmJHOFZCdEYyNnRZRkMyRDJlSHh5ZzR1a3RSaHl3QXkwNjZDZHNzRm56TGxlX21XbFhCcXYtWVl0dm5EV1I4OUtSMW1ydU1uOGhhRzQ5WHd1UHQwVTVLVHBOYW1pcEw5bzRIMnhfdDAtTTdrMEZ0UW1XYVpSV0xwY1dwQ0lPUTVTLWs4ZFNEX1hn?oc=5",
-        "pubDate": "Wed, 02 Dec 2026 13:48:15 GMT",
-        "source": "The Tribune",
-        "description": "Weather alert: Himachal to witness rain, snow till December 7; temperatures set to plunge &nbsp;&nbsp; The Tribune"
-      },
-      {
-        "title": "Snowfall shuts key routes in Himachals Lahaul-Spiti - The Tribune",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQjJ2X1h0V0k5bFZvX3AyUXNXSGpqWlZ4THVrQllqYS1SazVrSW55cDFraUdKWkxGN3ZQcjBoaU53cThtN014cGpDLWpqdzFVcUR5SGRUa1lSTW93SXJTRTQzRDNzbG1tMDA1eWtZMmlDUmFNRFhNUFBFdUZBTGZYY3gxbGlualNKUzA2cWRrT0NkQUM3d3doV2Fpb9IBnwFBVV95cUxOeGNxYUhHRno0ekxPXzZHUTFyU2JhZVU2UFNwNUIyYzBVSlU5bkFJNy1ocExpazZUU0tfbWNUSWlRQzZPZ2xuRWEyYm9XdkxOYUo3N3U1czB0Sm42dXNFQUxFaXZhWGRkVnpmWXpKcEM2djNDUldLeThRa2ZhdkxVaVBLcTJPX1A1czB4V3RnM2s4QzBJd3Z5V1dYLVVNUVE?oc=5",
-        "pubDate": "Fri, 04 Dec 2026 19:56:18 GMT",
-        "source": "The Tribune",
-        "description": "Snowfall shuts key routes in Himachals Lahaul-Spiti &nbsp;&nbsp; The Tribune"
-      },
-      {
-        "title": "Himachal to witness snow, rain today; yellow alerts issued for eight districts - The Tribune",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSjlaY2doSENMS1llcjg3SVVsQUdpb1N3eTVfRXZ2cEs2Z0FMZTdmLXVaZHpabTVieTE0M0NTa1NHQXRXQlBkcXk1R3VVZ2NScklkRzRMaVQwWmpmWFF6MDhwRUo0eXR2WTFnelUzNk5SbFlZM2tFZFBxeEc2eldpY1dtLUl0NDQ0RERNaWhKSDJLZ0FpWUdNYkpjdjVaYTZsSEYtTFVIdFBMRjMyYUpvWG5FcEtGY1FiSmFvetIBwAFBVV95cUxOVjBfSE1hU0xfWE10Q2xzazZQdEtEM2NYVVN1TDdpd0hBOXpRWldRZi1EY091SVhFU09STmh5QjdnOGhrdUZmV2hQOUM2SE9odEJjYXFaSXMyWXFGMFhlWkxlUm9xeXkxdTBfdVFVb0xCVUtkdTBaSlNlbEFoaWR6OXAyNzZrQmFkSWVoZkdoOVFTd3dlbzdIWUc0Ym00Z1h3RU1GMnhzaWRfX0FRSXBPandrRFkxZEZWeVFST3F1Zl8?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 05:13:06 GMT",
-        "source": "The Tribune",
-        "description": "Himachal to witness snow, rain today; yellow alerts issued for eight districts &nbsp;&nbsp; The Tribune"
       }
     ],
     "tourism": [
+      {
+        "title": "Stuck near Himachal tunnel amid snowfall, tourists rescued after night-long operation - The Indian Express",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZ2xOZ3BlRkxlaXA5UTV1ZXNQSWs5ZW1FMkRrRHZ1VEJDMFpnWDlaQnJtX2RNTEwyYnRkeWtpd2pES29xVlgxWE1Ga3pMLWxfcTY4Z3hUTzNvWE5GN2pxN3FvYVMzUTNrV092R1FyZ1hCalZ2VTJyRmZIeDhEMHVWV0U0eENoTWhlcGJUbE4xV2M2eTlPVjBhVFJ1cUFIamxMNDZDRTFEcGpRMnBPV0p6c3pnazBNRlZIYWNYR1BfWWJNVGFhdzFVRtIBzwFBVV95cUxOTTd2QWloUE45UVJYWUVsc1F0bXljWGZndV81XzN4TGFYV2M4TEh1Sll0am9OX0RRRkEyX1VuNFRqUG5Hc2hDeEgyaHlUa0dPdHJQdTRfYko5OTNnSjhBb3BYSHhEdi12NUtWUlA1QmZtczR0ZFJ0UmFNYWZTMFJtcXAybmt4UXhHQWtuVGwybU1MMG9DY0pBaUt2YXV4bXp4QUFjT2FndGlRQjRVclgzd3BBQTZzQmJXRDJOMjBWM1NMZHJhWWUxUFI5bGNiQkU?oc=5",
+        "pubDate": "Sat, 05 Dec 2026 04:46:25 GMT",
+        "source": "The Indian Express",
+        "description": "Stuck near Himachal tunnel amid snowfall, tourists rescued after night-long operation &nbsp;&nbsp; The Indian Express"
+      },
       {
         "title": "Himachal Pradesh to Develop Two Tourism Projects in Bilaspur - Construction World",
         "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdFN1MmlUa19yOFVYVUl4VDJqbVlsLUtDaGc5ZlplZFlnLS15N0hqbzh6eEZ2QWZuZDdtcDlmTkdiQ1U1NmVvMVI3YU5lM3JrQVFRa0llWk5HRThTWEF1OGdUWFU0NDRBWXFJOFdrcEJPeDI3RFV5YUxfVlA1MFpZc044ZVROWGcwWmdPRFBEWmNBUWY0Y3NFbkthSTlsQVljSEw2ZGVUdEtXbERnbVF4eVg3WEdnU3RsdkhocEFibjJ4ZmR5cmVUb1BDV0kzQQ?oc=5",
@@ -585,13 +450,6 @@
         "description": "Himachal Pradesh: Tourists, locals gather at Shimla's historic Ridge to witness Kartik Purnima full moon &nbsp;&nbsp; ANI News"
       },
       {
-        "title": "Clean Air, Dirty Streets – Manali Drowning In Garbage - Hill Post",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMl9td21ZaHcxMGFrNGJOaGExVXBjUGFjanRYX19MYi00VHNzbW5kbzdxd3JGLUdZQWpnYlhNamlfMDZRZ0FDUVJ4YWJBeEk1VmhCSkUtNE5TeXlLc3hVTUozMEp6bTZCZHRMb0x2NXgtX0lSLUdYTVNRbHdDTGl3R3oxeGpob01maHF4TEU1dw?oc=5",
-        "pubDate": "Fri, 04 Dec 2026 04:44:33 GMT",
-        "source": "Hill Post",
-        "description": "Clean Air, Dirty Streets – Manali Drowning In Garbage &nbsp;&nbsp; Hill Post"
-      },
-      {
         "title": "Himachal Pradesh: Tourists, locals gather at Shimla's historic Ridge to witness Kartik Purnima full moon - Devdiscourse",
         "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNb2NBVkVLLUFBdVF6cXhxOWhJdTlKQURrUnB4ZXhwazlCTzY0anczRG5RbFM4U2V1Zk1MZlEwMFh2anhaMWs3S1BPRmo3aEdDZ1E1ZGRQcjJVRmQwYlUxSWh2MWVGbFFpcVZNZ000ZzhMYlNCcGt6Z0lNVWpITnQ5V21KVnFqakVoNDNYLTlCcTJTWVNkMTJ2THZVZ2IxaDVXc09OVDBScFVKR204ZU5lY3lGdE5Qb1NpNHI4UFlGbWhrWi1CYWxVMzdja3dieEViRkhNMjNHTl9fU2w4a1RmTml2Qk5PWmVzaEd6b0F2NFFuQdIB8gFBVV95cUxNb2NBVkVLLUFBdVF6cXhxOWhJdTlKQURrUnB4ZXhwazlCTzY0anczRG5RbFM4U2V1Zk1MZlEwMFh2anhaMWs3S1BPRmo3aEdDZ1E1ZGRQcjJVRmQwYlUxSWh2MWVGbFFpcVZNZ000ZzhMYlNCcGt6Z0lNVWpITnQ5V21KVnFqakVoNDNYLTlCcTJTWVNkMTJ2THZVZ2IxaDVXc09OVDBScFVKR204ZU5lY3lGdE5Qb1NpNHI4UFlGbWhrWi1CYWxVMzdja3dieEViRkhNMjNHTl9fU2w4a1RmTml2Qk5PWmVzaEd6b0F2NFFuQQ?oc=5",
         "pubDate": "Tue, 24 Nov 2026 15:01:32 GMT",
@@ -599,11 +457,11 @@
         "description": "Himachal Pradesh: Tourists, locals gather at Shimla's historic Ridge to witness Kartik Purnima full moon &nbsp;&nbsp; Devdiscourse"
       },
       {
-        "title": "Click, not queue: Himachal travel agents seek online permits for foreign tourists - The Tribune",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaV94OFFtcmlWbmI0VFZaZHRuWWtOeEtOWFhzYVVPWGdudElpQnFpbi1sYUZyR055VFpYanZIeUJUSjJqMmtmTzdiZElxX05wOHRDa2RvVDdqNnhqYlhKLVlKcVhmOEdhRGFaQ0dVaWlxLXJleGR0RFh1RmtCdG5iRGl6T0pVRVl0ZHpfVVNsTEFHSTdIbE9ScVZRSHhqU3FLeUhwcndkdGxlU0tVWEJRQmFFZ2PSAbgBQVVfeXFMTUs4WU9yaUNHYlV4cTlsc1lCUUNVX2VUazlPWmVhV1VNWGlRN3ZmMllldTNlcGt6b1ZXQUJZOUI3LVlzc292YVFLRHAxUXhQRkw4LUVGYlhBenlMdEVOSktkR3N4SElkTFZnTjBJNm5kYzZrdWwwbFM5X0ZBanNLVDZ3VmtrMW9sVlllaFU0X1BzSWdYUjhBWENyakt0S0psTXdwNmU3RmtKcktoSERfbTNJbG1pdThkNQ?oc=5",
-        "pubDate": "Thu, 26 Nov 2026 19:48:40 GMT",
-        "source": "The Tribune",
-        "description": "Click, not queue: Himachal travel agents seek online permits for foreign tourists &nbsp;&nbsp; The Tribune"
+        "title": "Snowfall Triggers Cold Wave Across Himachal Pradesh and North India - Demokratis.co.id",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBSVzRBdS10em1tR251ak4zdU5EM09oc09BeUhwbWgtQXRnc0dPWTBBNmIwc2plazE1Vm40c210bGRXbjBXMVN1Y0JHbE9ZT1dQc2kyWVloYk9yVVRVRWJVOXpqMWF3a0VDQnN3YVlNbVZkSGU3ZVE?oc=5",
+        "pubDate": "Sat, 05 Dec 2026 06:07:49 GMT",
+        "source": "Demokratis.co.id",
+        "description": "Snowfall Triggers Cold Wave Across Himachal Pradesh and North India &nbsp;&nbsp; Demokratis.co.id"
       },
       {
         "title": "Fresh snowfall shuts three key mountain passes in Himachal Pradesh, disrupts road connectivity - The New Indian Express",
@@ -627,11 +485,11 @@
         "description": "Shimla Tourism Boosted by Cleaner Air After Diwali Pollution &nbsp;&nbsp; The Chenab Times"
       },
       {
-        "title": "CM invites hospitality, tourism industry to explore Himachal's emerging destinations - ET TravelWorld",
-        "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQV0pUWTZ5eEJjZ3ViV2NBWFVzYVItVW1jbUxBVlNXTUM4cHp2Mi1XWEdUdTl5UExqV3M3c0FmQTJqVTF6ZWJaaFNwaUxsQUhhTFVlaDFqdTBHaXlWempJQnR0Mk85S25lcWU4WTVPcUFSQm5fZGJ3VmV0UGxyN1R0eFM1Z3lJUmJKSmtfTmNOdE1Fbm5lLUFmVGE3a2k2YUVUczFKUDY1OVkxb05wM1d1cWN6cFhnamhONmZWV0xMZEFiNXhCMDltTXZ0Rl9YTEYyaTh6WEJGQlBUT0Utb2VKZGllVi1UNlVmWFhfcUNlZl9wd9IB9wFBVV95cUxNUzhSenpidVZGN3k2VUxvODVhSURpT1J0Z3ZPay1CTE9yWjlCOFI3ckFkTVpTRlBIN3VERnZjOG5JRVNYRlZvUVdFNkFkTjhtN3lZcU96elRGVTBPYkJFQU1KOXBmNExJd21JU09qdmk3NXlPaS1LWTl5VFkxdWFQbjRHWFl4LWNmU2JGNUIxbE1IUDFaNXBxLThZTkRqRjYxVVJDamhhTkVVdXpRekZUNlFfOGVyRmoxSl9aRnpWaDFiOWFQZTZ2YVcwYm1xNGtON0kwQi1ncUwtYThpbXNJUUg1U1dSMUZseGw0Q2RsWFo3Y3RKdG9R?oc=5",
-        "pubDate": "Wed, 26 Aug 2026 07:00:00 GMT",
-        "source": "ET TravelWorld",
-        "description": "CM invites hospitality, tourism industry to explore Himachal's emerging destinations &nbsp;&nbsp; ET TravelWorld"
+        "title": "26-year-old tourist from Greater Noida dies after falling during paragliding flight in Himachal's Bir-Billing - https://www.indiagazette.com/",
+        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPd3BLZGVXemhQLTQ1Qy1xb3BodGdnZ0FfM2JpVDJXZnZqc3U4UHZxdjVGT1pGSzhqQlFNTkNOOGkzakNscHJkTU1ROWpEekxOOXJxZGh4MjZIRWJlUTlTV3BVSkVaZFZ3akcwaXNVbjkxaFYwOHVIUHdpNHVDVVZYWG5xVXN4WmV6V0wyN0JidjIxdTVjT0Q2WWsxazNKbS11dllEbGVRR01rV09DTVlHYy01YnBibFZ1aC1MMjBYQ0R3UDFkaDdhQ1Rra0dPekVRdTVjNHdFMUNDMW9EUjREbVFObF9rZw?oc=5",
+        "pubDate": "Wed, 11 Nov 2026 16:33:00 GMT",
+        "source": "https://www.indiagazette.com/",
+        "description": "26-year-old tourist from Greater Noida dies after falling during paragliding flight in Himachal's Bir-Billing &nbsp;&nbsp; https://www.indiagazette.com/"
       },
       {
         "title": "Will Himachal Pradesh cap number of tourists? Here's what Supreme Court-appointed panel found - CNBC TV18",
@@ -641,11 +499,11 @@
         "description": "Will Himachal Pradesh cap number of tourists? Here's what Supreme Court-appointed panel found &nbsp;&nbsp; CNBC TV18"
       },
       {
-        "title": "26-year-old tourist from Greater Noida dies after falling during paragliding flight in Himachal's Bir-Billing - https://www.indiagazette.com/",
-        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPd3BLZGVXemhQLTQ1Qy1xb3BodGdnZ0FfM2JpVDJXZnZqc3U4UHZxdjVGT1pGSzhqQlFNTkNOOGkzakNscHJkTU1ROWpEekxOOXJxZGh4MjZIRWJlUTlTV3BVSkVaZFZ3akcwaXNVbjkxaFYwOHVIUHdpNHVDVVZYWG5xVXN4WmV6V0wyN0JidjIxdTVjT0Q2WWsxazNKbS11dllEbGVRR01rV09DTVlHYy01YnBibFZ1aC1MMjBYQ0R3UDFkaDdhQ1Rra0dPekVRdTVjNHdFMUNDMW9EUjREbVFObF9rZw?oc=5",
-        "pubDate": "Wed, 11 Nov 2026 16:33:00 GMT",
-        "source": "https://www.indiagazette.com/",
-        "description": "26-year-old tourist from Greater Noida dies after falling during paragliding flight in Himachal's Bir-Billing &nbsp;&nbsp; https://www.indiagazette.com/"
+        "title": "India on e-Wheels: Himachal’s EV push turns to tourists as it builds charging corridors through the hills - Down To Earth",
+        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOejhYTEQyZ0ljaEVKbXk2MExPdUc3aTcyT1RkbXZLcGdfUGdVNWtaNmdoNjdhcHR5X1JkVGMxWmM2eVFlLVc0Ty1mR2hOWVg2ZExQUkFsOS1jUjF5ejFRZFhNTVlsVmRBYS1xV3hqRGlXZldzc3VaSzk4MV8zYmhwR3JwYUNQQ1l6TVplRG9XX3U4U1RFZmVHZGNySUowWVFrMEJuZnNXV1lBQUZLMWM1Q1hjQ0lMcUVKa0FxTUlQb09hSGsyVUhJME8xRlo1N0dUejU5ddIB4gFBVV95cUxPV3E4TDA3WmJNSGhsMkZNUE9hYzJPaHZXZlY3RzJZeUl6ZUZhMk81aXhkTEQ3UFdUMjJmLVAyMU1MWTlpVXhsQldqeEZhWmZRYV91bzZmWTJxdE9KNkxUekpaY2QwRlZTLTJCek9WTktQanpQeTJ3eVNCWGZaSkItNW1wa3lGTE14aVZkU3ktcXNjQWE0QW8xdndCd1liS2xiMU8wb256SnpSVWdzTktyalpCYVlDOHNvaDV4VndmaUZQUEFROU1WY0ZlcmlXbjhiWGotMlphamxNbGJsNVdZTDJn?oc=5",
+        "pubDate": "Mon, 10 Aug 2026 07:00:00 GMT",
+        "source": "Down To Earth",
+        "description": "India on e-Wheels: Himachal’s EV push turns to tourists as it builds charging corridors through the hills &nbsp;&nbsp; Down To Earth"
       },
       {
         "title": "Tourism Boom Turns Himachal Roads into Parking Lots, Exposes Limits of Hill Infrastructure - The News Himachal",
@@ -655,11 +513,11 @@
         "description": "Tourism Boom Turns Himachal Roads into Parking Lots, Exposes Limits of Hill Infrastructure &nbsp;&nbsp; The News Himachal"
       },
       {
-        "title": "India on e-Wheels: Himachal’s EV push turns to tourists as it builds charging corridors through the hills - Down To Earth",
-        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOejhYTEQyZ0ljaEVKbXk2MExPdUc3aTcyT1RkbXZLcGdfUGdVNWtaNmdoNjdhcHR5X1JkVGMxWmM2eVFlLVc0Ty1mR2hOWVg2ZExQUkFsOS1jUjF5ejFRZFhNTVlsVmRBYS1xV3hqRGlXZldzc3VaSzk4MV8zYmhwR3JwYUNQQ1l6TVplRG9XX3U4U1RFZmVHZGNySUowWVFrMEJuZnNXV1lBQUZLMWM1Q1hjQ0lMcUVKa0FxTUlQb09hSGsyVUhJME8xRlo1N0dUejU5ddIB4gFBVV95cUxPV3E4TDA3WmJNSGhsMkZNUE9hYzJPaHZXZlY3RzJZeUl6ZUZhMk81aXhkTEQ3UFdUMjJmLVAyMU1MWTlpVXhsQldqeEZhWmZRYV91bzZmWTJxdE9KNkxUekpaY2QwRlZTLTJCek9WTktQanpQeTJ3eVNCWGZaSkItNW1wa3lGTE14aVZkU3ktcXNjQWE0QW8xdndCd1liS2xiMU8wb256SnpSVWdzTktyalpCYVlDOHNvaDV4VndmaUZQUEFROU1WY0ZlcmlXbjhiWGotMlphamxNbGJsNVdZTDJn?oc=5",
-        "pubDate": "Mon, 10 Aug 2026 07:00:00 GMT",
-        "source": "Down To Earth",
-        "description": "India on e-Wheels: Himachal’s EV push turns to tourists as it builds charging corridors through the hills &nbsp;&nbsp; Down To Earth"
+        "title": "CM invites hospitality, tourism industry to explore Himachal's emerging destinations - ET TravelWorld",
+        "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQV0pUWTZ5eEJjZ3ViV2NBWFVzYVItVW1jbUxBVlNXTUM4cHp2Mi1XWEdUdTl5UExqV3M3c0FmQTJqVTF6ZWJaaFNwaUxsQUhhTFVlaDFqdTBHaXlWempJQnR0Mk85S25lcWU4WTVPcUFSQm5fZGJ3VmV0UGxyN1R0eFM1Z3lJUmJKSmtfTmNOdE1Fbm5lLUFmVGE3a2k2YUVUczFKUDY1OVkxb05wM1d1cWN6cFhnamhONmZWV0xMZEFiNXhCMDltTXZ0Rl9YTEYyaTh6WEJGQlBUT0Utb2VKZGllVi1UNlVmWFhfcUNlZl9wd9IB9wFBVV95cUxNUzhSenpidVZGN3k2VUxvODVhSURpT1J0Z3ZPay1CTE9yWjlCOFI3ckFkTVpTRlBIN3VERnZjOG5JRVNYRlZvUVdFNkFkTjhtN3lZcU96elRGVTBPYkJFQU1KOXBmNExJd21JU09qdmk3NXlPaS1LWTl5VFkxdWFQbjRHWFl4LWNmU2JGNUIxbE1IUDFaNXBxLThZTkRqRjYxVVJDamhhTkVVdXpRekZUNlFfOGVyRmoxSl9aRnpWaDFiOWFQZTZ2YVcwYm1xNGtON0kwQi1ncUwtYThpbXNJUUg1U1dSMUZseGw0Q2RsWFo3Y3RKdG9R?oc=5",
+        "pubDate": "Tue, 25 Aug 2026 07:00:00 GMT",
+        "source": "ET TravelWorld",
+        "description": "CM invites hospitality, tourism industry to explore Himachal's emerging destinations &nbsp;&nbsp; ET TravelWorld"
       },
       {
         "title": "Long weekend rush chokes Himachal, Uttarakhand roads with hours-long jams - India Today",
@@ -676,13 +534,6 @@
         "description": "Himachal: Tourist footfall rises in Shimla over long weekend as rainy season ends; travel industry expects good festive season &nbsp;&nbsp; ANI News"
       },
       {
-        "title": "Heavy tourist rush triggers massive traffic jams in Himachals Shimla, Manali, Dharamsala - The Tribune",
-        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObnA0bjdKaEpuamdmZFZnZ0lRVWt2Z1BhTEFzQnNzOFBCanpyWTdxU2FfbWIxUXBlYUxKZkF5VjctRXVBNmktVzhhT1NVVXpnX2RyQ2ZBQ0t2ZEJoX2xqbkZFS3hKOXEwaVp2WDBzTkUtQWZWTGZTdjZyb29GV3QzZlRZeWhwcVN5Y2RkZmFGV3FoQ0I5SU1sckQwa0UtU2E4M2IzWm11YnRuV0hURTNQcGFkUTh2Um54TFM1Zy01ckQ1XzVnWjRxTUVn0gHOAUFVX3lxTE9Md3pfRERheGtyTm0yWk1iZ1RqM1JyU3pHSlJ2VG5lQ1BpMlR4X0NrY1NjWG1sT3UtRndrZjlBaUtxY3hUWWFURGg2Uy02STRQVFBuWUcwZ284RVpLV0ZZTEcybDBva3VkNnNNN2F2TzkwcEZwX1FPa0RQSnpmV1FHR0NHLXJrbjdHOE5Kb1Y2SXdBZ3VXejBUQ2MyVFlKYll3UWhaTDlETk5pc0tjb2IyaWVqTDk0cFJOVFZrWV9vX2JTSVRQZHc2TWZuTjZB?oc=5",
-        "pubDate": "Sat, 03 Oct 2026 07:00:00 GMT",
-        "source": "The Tribune",
-        "description": "Heavy tourist rush triggers massive traffic jams in Himachals Shimla, Manali, Dharamsala &nbsp;&nbsp; The Tribune"
-      },
-      {
         "title": "Heavy snowfall strands tourists in Himachal’s Lahaul-Spiti, several roads closed - The New Indian Express",
         "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaXNCbWtEd3ptdi1kVjhMdFVlVjhZYmNuMm56Y0JkNkotaVpUWXZvdFRQWFFSbUtuMHlLenMtcUR3ajY1WmJwUFNXUlBrM1NTWEZ1SS1XdVNWUEppNDJpMVNPRHZMOWMtT1NSa001b2VOWFVXS0VDY0xZY3hLdkI0ckQwazh1akpTM2F6cjAxUy1hZ01idEtHZl9XaG1HckJzd0I1Ry0zMTdyYXJFc1dGVUtsanVpcmltTmhGc1MzbzA5SnlKT2l4bdIB1gFBVV95cUxNb0FLT0JOVWtXQWhkaHNwNWQzWWJMWk44eHdpY2NfMXZiTHJDRVVWYUdKWEFKRGJjNDAxdGdIOEZTVlk3U3h3czhOV3NsSUJlQXV4eTM5TXQ0WFEzWEhLZ2RPVDROTjFGd0tWd3FKTGxRMnFpRFZFQlR4X0c2d1JrbWY2MzJJSl9oNjhoeW1CNXN1UGhCOU1yNXV0WC1IWGQ3WDVBb0gzeHNVYU9JcmVpZDduUy1Ob1hIQlBxQ2NJR3R2eWxkX0pCZm9hS1A2cGcwLU9kTnN3?oc=5",
         "pubDate": "Thu, 15 Oct 2026 07:00:00 GMT",
@@ -690,11 +541,18 @@
         "description": "Heavy snowfall strands tourists in Himachal’s Lahaul-Spiti, several roads closed &nbsp;&nbsp; The New Indian Express"
       },
       {
-        "title": "Tourists flock to Shimla to escape hazardous air pollution in Delhi, Punjab, Haryana - The Tribune",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOelpLbkxrMnU5RFlIeHZES2N2SHgtWFdpZHZaZ3hvckd0TGhXOWZYbWp3Tzk4cWN0SV9uVEE4ZW1YcnFwTHRjMVlpUUt4dUVfODJObFE3cF9JUE9MbTdHRGlVZHNETUpzVXJmT1lrYnBuWU9lcnZUSVhqd3Nsd0FsQ0ZHcmZpU1Zma1VtaWpqcVRTVmJtNU1PLXI2UFo1enItdUd1NllkRXJlSHJnWGhIaG9JMzhhbkhreV8xWjRBdnlOZTQw0gHIAUFVX3lxTE5ULXVGR0V5TWZ5NEFjdWJGOGMwY3pmZGZQUUk4S21TaDZBcE5rN1BiaklJLUo2Y1dFT1VJQW9WcE9kTU1fd1JVOHVLYzA2cW1hQXcxUWFiYlV6SzgxMWhHMnA1T1RpbG83WEg4R1pFenR1WmhuMjIydXRPaGR3SHptck9JS1l1Y3h5TU5hUHBaWUt1QXNOSThDeFZqWE1sUUVxUTRZUjBSMndTM25jdUxKNkREclZMQWxJeDZVMHI5Nm9OMUFHTDhf?oc=5",
-        "pubDate": "Wed, 11 Nov 2026 08:00:00 GMT",
-        "source": "The Tribune",
-        "description": "Tourists flock to Shimla to escape hazardous air pollution in Delhi, Punjab, Haryana &nbsp;&nbsp; The Tribune"
+        "title": "Himachal Pradesh: Amritsar Tourist Fined Rs 5,000 for Public Intoxication and Nuisance in McLeodganj - The Chenab Times",
+        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdFF4M3pQdlBlZmtsZ0FncUJBa0NwLWgwbHgtcjZKYlZGZElPa0NDZlFJNzNyUmV6Tk9VME5NOUN0elB4YWdnMVVtTm56M0pWUVdfeUpGd2RJV3NLeE5FUWl5aHNVdGhUWm9SdllNTTZDZUplNjA1UUJkOG1idGtaRUJZT3dwR210Q1QySHFjMk5SR25UUjdSNWQyMk1ob1o0Q1pEbHNpbVFSbm45RUVOS0U4a0JfT0JvMWkyenBVdmFFaUZlQVpfc1BHMDBwT0FnUlBF?oc=5",
+        "pubDate": "Mon, 16 Nov 2026 08:00:00 GMT",
+        "source": "The Chenab Times",
+        "description": "Himachal Pradesh: Amritsar Tourist Fined Rs 5,000 for Public Intoxication and Nuisance in McLeodganj &nbsp;&nbsp; The Chenab Times"
+      },
+      {
+        "title": "‘Destroying our hills’: Manali traffic jam during long weekend sparks debate online - The Indian Express",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOY1ZlMmwzQUZrTk1SMVB1bFpIR2E2R0NhakpTZXVoMmRYTy1GTl9acUM1VjJ3eUtkUlhRQ3Z1cFFmRVJNdlNTTnpyb3MzeUtKY2dwd0lRT01YOThLT0FNT2ZneU4tVjlpUFhpQkk4TkNqRm4ydnlrekIwdWk2d0pPdHRCMV9VRjhWa1VlczVURDZZSW0ycXlSa0lrSk1PUUQ5SXJXM0hlRWhVd1p2RFk0anBSOHpUQdIBvAFBVV95cUxQc1hMUUdCYi03ckltLVdmVXRTc1VHRmRkM3c3VmFJSEpOS3ZLV3pGVjVmUzBXTWtJeHBrWFFLdWtFWVRiOUJROWZINHg4ZG1lSDZXWXVUZ29YRy03OE9nOUNhMFFpcmZwRmZuQk5sNmMtUXp4emVqam5ZSVMwMGQ3NU5oMElUSVRnTnpkM3VUcW9OMVVhZFdIMC1WaWdUVVhYdkN5QmNFdHdCcG5HYnBfMlljLXA3MmYzTXB3RA?oc=5",
+        "pubDate": "Sat, 03 Oct 2026 07:00:00 GMT",
+        "source": "The Indian Express",
+        "description": "‘Destroying our hills’: Manali traffic jam during long weekend sparks debate online &nbsp;&nbsp; The Indian Express"
       },
       {
         "title": "Shimla hit by afternoon rain, tourists enjoy the weather while locals worry over disrupted daily life - ANI News",
