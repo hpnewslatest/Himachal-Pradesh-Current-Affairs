@@ -1,69 +1,13 @@
 {
-  "updated": "2026-12-26T12:09:20.990Z",
+  "updated": "2026-12-26T21:14:07.727Z",
   "categories": {
     "all": [
       {
-        "title": "IMD weather update: Heavy rain, snowfall likely in Himachal, J&K; rain forecast for Delhi on December 26 - CNBC TV18",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTTVYYndPazdaeFZaTU9OeTUxY0psQkJxR2hHdjVCT21qSGFNdU9FOVNlSHBiM3VuZEtjNlcxV0Y1UEhNTWh3aE93dWtUSUxUU05VZVNYcHlBcXBkajBGdlZ2cm9ZajRKOXJwLS04OXRVSFZzV1Mza2FZWGNTTEdUTTUzM1NaWGZmdTEwRWxVMGVoSlY4cUxYY0Y3dUt2U016cjNkb3VUSzVLMTRFRzRDWkQ5LUNxa1JsUTdxTDFB0gHDAUFVX3lxTFBQNnpPMk90T1lJSFZ5d09iYkY4NTJVc0ozOThiTUdkRTYtUFlLZ3hEcWs2d2hzYTQ2NUlNb1N0bWZqUk5LSkRHTkdMMGJhR1cxTlBvMFdnenlJS0FfdG41aHRLZDdMVk5zUDVTS09jR1M4Q2xuRll4dGd4VUJGT2VaREFrZ1FJYk5Ld3VtNkxmcjZMU1JuLU5QQlJSUk1PR3VZMHNFaFltMG5kQUZja0JmZWdEY0YtRndGOThnZWFiLVlsaw?oc=5",
-        "pubDate": "Fri, 25 Dec 2026 23:30:20 GMT",
-        "source": "CNBC TV18",
-        "description": "IMD weather update: Heavy rain, snowfall likely in Himachal, J&K; rain forecast for Delhi on December 26 &nbsp;&nbsp; CNBC TV18"
-      },
-      {
-        "title": "5 snow-covered villages in Kashmir and Himachal Pradesh for a quiet winter escape - The Indian Express",
-        "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNS1B3dXFEXzRFQ0hmYWlnT0RzZmhULW5GZ25VbjJJNVVPQWN5VmRxLWFZbmhpUVlGZVhrR1ZZYWNKcjQtakxKN1lrUWJSTFZpNmZsYlJuV1U3R1dBOTBOVGpRZ1lHWDRFZnZhR3RTTTVXdlYyV0VYOVZyRVYxNkcyRjVCdWZWZk9GRnhhaE1iVFFEN2dBQnNrNFE0RTY2VUQ5bFNld09GcUpKd2RCTXdWa29fMC1OZ1R3dDFDM25ZQWZna3Z0NThfMU9wb1dId2c1U2FKV2FfSnhZTWJKbDlVdEtSTlBUMGFOWHl3eTZDLTfSAfcBQVVfeXFMTm9Fc1lSNHh1V01nVkxWdFBxLVM5Wm0yU3QzMUtudi11Y1VkMWdSeG9rc1pwMkhaRkdXbHlxOGtiUXFyQWFGR1BQYzZhZV81M3prOENpd1pqZDdNUGRJaHNRa28xcmlIME4yOUoxMEZLWlJzS1NJN292M2FweUlRM2VMVzZHSVFtbmd4THdoZTlTQzkzcUZFYlpqMmRpTFNzLUhvRXFySGhvMmY4YXU1aWljZlVzdnpzbXBMamZscDNfeTlaak5mZHBFM2szTzZPczlDMWdlWUdDRWhGbVZiTFlTUnpNNzNwUU1wT3pyaDU3Z185c2l3OA?oc=5",
-        "pubDate": "Fri, 25 Dec 2026 16:30:33 GMT",
-        "source": "The Indian Express",
-        "description": "5 snow-covered villages in Kashmir and Himachal Pradesh for a quiet winter escape &nbsp;&nbsp; The Indian Express"
-      },
-      {
-        "title": "Is it safe to visit Shimla, Srinagar for New Year? Check out IMD's latest fog, snowfall forecast for Uttarakhand-Jammu & Kashmir-Himachal belt here - The Week",
-        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNFdUVDVZT05tVGlTX3ZORmpCc1VCMENyRTg1UzF0anRkRmFoV0lEbTMxc1M2V21ESVdDd2VSQnBNS192WjNCRnJKWlFxdlNnUkNEQ1ljZHF3NkxaNEVfcWwyVW43S0FmU0c1WEtYei14REE0bzBTdHRSZ3I2WmVJZlAwOTRvc3o0NHVFY0tyZTh0bjhlcFlRMUplX01vTjdCSUtyY0I5VXJIRlQ3YkdxbXQxbHhySzVMZjZ2Q2RRckMzb0doVmxxT2ZyaHM2X29YRDdOQi1ONlnSAd4BQVVfeXFMTndBUFNuX1NyRFNxQ1BaVlVLa05NZ2RmOFJjM1pOX1Uwcm9VRjBXLWtjRWlrTE5NWDFybTQ0MUpIR1phZUZvd29iRlUzYjlYTk1tTFNjdVoxYk1ZUDVSRW1fY3hRQ0thRGdzanRJQVd0MkgtXzVIcE9BT1psQ3ZkbGlDRG95OEdxekVhV0VwQmh5aHh1dTdJd0dnMUpUNnNtSkNMcmFJclFPQVJLUXJMRmI3Vk9qZHo5UkxKa1FPcWhzX2hnYjVhaTN3Y1N0ZUhFTWFrQ2MxVnlteUxqM2F3?oc=5",
-        "pubDate": "Sat, 26 Dec 2026 10:25:30 GMT",
-        "source": "The Week",
-        "description": "Is it safe to visit Shimla, Srinagar for New Year? Check out IMD's latest fog, snowfall forecast for Uttarakhand-Jammu & Kashmir-Himachal belt here &nbsp;&nbsp; The Week"
-      },
-      {
-        "title": "Convent school principals meet Himachal CM Sukhu, greet him on Christmas - ANI News",
-        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZlRHSWNORDBZMjNNN0hhMFBSYXYxNElDZDFfcUYzVk9RLWhNNVZoVHV5R0psUHFsU0h0RkdlUlVqb0VjdzEtVkN6UERRRU5tTkhzQ2l2cTZtUmVzOUU1WjEzVUt0YmZXdG80a01paHgxb0J2ZV90R3p1NE4wc2UtUU8teldabzBnei1rYm9JNnl3Ml9qTlFLaXVwMFFnLUxITDRPcTN4TmtZRllTbk0yRkQ2dU9yS296OHZXOU0tUVVlX0x3dVpzendEUUFlSVQxSUE?oc=5",
-        "pubDate": "Fri, 25 Dec 2026 10:33:00 GMT",
-        "source": "ANI News",
-        "description": "Convent school principals meet Himachal CM Sukhu, greet him on Christmas &nbsp;&nbsp; ANI News"
-      },
-      {
-        "title": "Convent school principals meet Himachal CM on Christmas | Tap to know more | Inshorts - Inshorts",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbnRPNDdPNlVKVDJTR29NQzlnc2VBTHdFRlcyZExsZGt3UkVNZ0tPWmhRdXhscjR6dFVDdk9QNGhNMEMxTWg3UnpBQmJNNjhkUVpZOEFkRi15TXdEOXhJdGxlenE5TmZsSkk2WFUtbGVnSm91N1VTWExlZkpYay1MY2EwY01FcXFSTFJ5enhkbVZqS2h3TW9nZ1oyWXVJeTjSAaQBQVVfeXFMT3FWaVZncjNQc3RSUk44a2NQalJ5aGxLYTFqZHVVa1VNYWFKQzR0UjJWYkdsTjhZWVpSUlFzWHpUNmpvdTBGZUJTZGtYV2R0Z18xNlVMeXppWjNfUXJfX3c0Z1lKdXZ3ckZGSm03Um5MeXM3NlFMZnBpSlc2VGtNc0FoWmdFcVpNYkFLWnRjTmRJLVhJZ3ZRYjdqS3ZEdW1PWUFTUDY?oc=5",
-        "pubDate": "Sat, 26 Dec 2026 10:36:04 GMT",
-        "source": "Inshorts",
-        "description": "Convent school principals meet Himachal CM on Christmas | Tap to know more | Inshorts &nbsp;&nbsp; Inshorts"
-      },
-      {
-        "title": "CM Sukhu assures consideration of restoration of student union elections in Himachal Pradesh - The Hans India",
-        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOejA5b0tKaUl1SmZyakZNWTNhdVdDOUkxUm9DYzNrRmZyT3VjVnRPWnhnS3R4SC1HWHZ0bWxmdEFCMzU2OUpsMUp6dlUzejFJdE9NTEdmVk0wUGRtVTZNdXdVMHJhek1jOWNBSjQ0c0JqWXVOOUgwM29HcjZVTmF5U3ZxMmZTUEowUmZHRHdNUmgwd01NM2VVR1A5aHYtcXY2R2FIY1l5QTQ1aVVReFBBUDNOUG1adGhDQThUaXRlZE9DX3R5cFdZOUdzcUpKLURPYmVqcmMzNHJ5bFXSAeABQVVfeXFMT2lIQl8xSUlUY29vZURZYTVjalNNRGstQW8wVjJPaFYzcEl5TElGS1cyVlFveklXTmtHMExVXy1JbnI4b3lwLTNJUW9JZlVqbkF5UmM1Rjl4NDhEZmtBOURIa2hXZWRtdzVodmRSWklxbjRMUF9POElHaDcyZUNEWEIwWkZkZG1fSVl2RDdxdjh5Vnp1cHA0c3A2Q3V4UjhzV292a3hBdV9wZ3ItQXJ2TE9EcGROV0pvblVMaVNOMFZlSk9RVWNPVGtGSk1jM0NuNDlqTjdHMnJlSWpRallURG8?oc=5",
-        "pubDate": "Sat, 26 Dec 2026 11:41:12 GMT",
-        "source": "The Hans India",
-        "description": "CM Sukhu assures consideration of restoration of student union elections in Himachal Pradesh &nbsp;&nbsp; The Hans India"
-      },
-      {
-        "title": "4.8 magnitude earthquake hits Himachal's Kangra district; no casualties reported - The Hindu",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOb0ktb2tQbDYzaVZWanp2T1hsUlNQUUVLQ2Z4UWtJVWJHd0dRV0RjbmI2LTZjNjBrWmVRbU9EY2JvNFA2MDVrdm9SNEdVblBDeS0wT0huVkN5aWhrZjlPUkRNdk1jblNZaTYwbnliUVVfSlkzc0hQVlFiV1Bnd0Q1STl6U2ltTG1oaXozRjcwWU5GXzh0RjZTdWhHRGVOMmlBYkp0Y0ZHd1VfUlIyNXVFU2xiQVVuR3Z5a3g4X0ZrTzlScXfSAcoBQVVfeXFMTmUyam02WjRKcWg2T1U5T191MU5yLXhhQXJQUno1cXQyYmtDc2k4QkF1M19aLXowOXlVSDB5VUgyZDByMEI2TzNsamlLNDlQM2E4M0hnOW1uUzZTOGNxWVpDczJyQTk1X24tNVFrQ3EwYkVSMmxCSHdQdkw1aVVZcWlRU2pTYlZlTkZqdDdUbnlfZ2dUNEYzT3dhWkR2ZE5tWnJOX2JxdWUtT2huVFh0U0RrN1lpaEQ0Y2pEM3o4QVRxeVZlUU9TdzF6dw?oc=5",
-        "pubDate": "Fri, 25 Dec 2026 02:44:26 GMT",
-        "source": "The Hindu",
-        "description": "4.8 magnitude earthquake hits Himachal's Kangra district; no casualties reported &nbsp;&nbsp; The Hindu"
-      },
-      {
-        "title": "4.8-magnitude earthquake hits Himachal Pradesh’s Kangra, tremors felt in Punjab, Haryana - CNBC TV18",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNDZjQktUMkpvT25EZ1p3LXJESWhnT25hY1J3QzFwTzg5aDhaRF8xS2xmazdMdklTS3IySVNueHZRcTNkRVRtSUZqclBqQmlyU3l5V3Y5S1JCaDJ1MVZLTW1HbVM4ZHlkWDBRRnhDWmdRRURpZGNnbDdsZmJWUmV1Ny1BV1k4VzhqcUp5OE5XOURfaWdURi00cjZqLWt6cWNtTm0yTk9SYUlVVlhnMkhySUVvQkRITDjSAbwBQVVfeXFMTnV6T0dkTGEtVDFBSTNsMUo2eDVDTWdDb0RqUU1Ldk1CZy05bkl3NzQ3Nzg3QnFRUkNweUVaTV9pZEc4MFdxT2lMZVo3T1ZvdERTVFRLd1hObksyRTVnRjdXcE9CVW1IY20yZGo0N3F5SlB6ZC1KcnJZSjlKVGdrdXpaWVlMaDRpYXRtQ2FvaGMyVDdWb0xmN1VqX3QtZ1FWb1dZS0c3YWJXSjJiUmx3Tk11UWV6OENPdV8tRmk?oc=5",
-        "pubDate": "Thu, 24 Dec 2026 17:09:27 GMT",
-        "source": "CNBC TV18",
-        "description": "4.8-magnitude earthquake hits Himachal Pradesh’s Kangra, tremors felt in Punjab, Haryana &nbsp;&nbsp; CNBC TV18"
-      },
-      {
-        "title": "Magnitude 4.8 earthquake hits Himachal Pradesh's Kangra - The Times of India",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTS00cHZNV0phTUFfbFBTNVN4UnRxVl9zS2x6Tzhaa2o0dURQZWk0ZnBQcTJfcFBXYUpqLVVoWG1CU3BrM180ODdkZ0t5dXpraGVCcHJENDAtajUxV2luZlJMTzNXcWFYVzZFdWVCdGk0dmJEM1NVZzNXOUV2U2VrR0trMTlsV01LNDZuMktGaHdqaHc5OVg0VDBqZl80eFI1cERUa0RoWW02THF4anZ4a3E4Vm9jcjJXXzBtOWVuQdIBxAFBVV95cUxOX2dOT2dtZlYzOV82WnlSNzczeFhIalpkYlE4anZBNWZEd1REcGlWa2VBc1VNV3RmMGp1Mzh6MlZWZUNOUG5PUE9vMTl2UzJnc25ZanVxcTJMNkVzQlcxeWNUSjVfMldSOW1tWWNuY1pIX2ljNXQ4OVJXS091RWdhWEYzMmJEZ1JiZjZzZVFqeEZvZzBuaG4wcVVGYVZpa3d0TnVJbExoSGpTYnJYSjJEdHBrWWNUVl9GTDlBWm1EUXZXaVEy?oc=5",
-        "pubDate": "Thu, 24 Dec 2026 16:44:00 GMT",
-        "source": "The Times of India",
-        "description": "Magnitude 4.8 earthquake hits Himachal Pradesh's Kangra &nbsp;&nbsp; The Times of India"
+        "title": "Himachal sees Christmas tourist rush, hotels record up to 90 per cent occupancy - The New Indian Express",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORVJucXRfSFVpZWFJNUNnWjB0VXBxbmJMUW0tNENEcW9UQU16U3dzcUtSZXRzaEZWRm9USi1nV3dPU0tVX1poYVhGNWx6ZXEyY3ZTLVZjOElibWUyX0l2d3JpVjlrRjJ4eUlGVUhJRVhWekVVbzA4WXdCNUd5OGdDUGxHUUphWXJ6d0F4MHZVc0RBNXpkTVVGNk5wN0tFTlpKLXBQZVEydUk2c3VtZjl1UGh2QVFBM213NkwwMXNLdVZaRmVpb0VIddIB1gFBVV95cUxQTUlBa1dWNDg5WHZ0SlI1bjBhbnM4eWZLWWZjcEllOGlyZzJ2MlowWXlUT1c0WmY1VnFhVl95TVZneXd0aDNqRWxfdmxPT0FCaTg2Q1Z1YS1GbEhYbEJXM0ptdHNPUVczNFVHd1hTUThsSzNEc243cFVQQS03d1JTNU9QWUFPOVh2d2NOTFlUSERZajFIMldwNWVWRnIwZkRyWFVhTDF1aGsybXhJbHM0YnctaWpJQ3RhS3ZGSDRtcjFIS1ozZEhVVzg4amkwRXhhLUZRXzhn?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 14:03:33 GMT",
+        "source": "The New Indian Express",
+        "description": "Himachal sees Christmas tourist rush, hotels record up to 90 per cent occupancy &nbsp;&nbsp; The New Indian Express"
       },
       {
         "title": "Shimla records 40,000 vehicle movements in two days; 300 police personnel deployed for festive tourist rush - ANI News",
@@ -73,25 +17,81 @@
         "description": "Shimla records 40,000 vehicle movements in two days; 300 police personnel deployed for festive tourist rush &nbsp;&nbsp; ANI News"
       },
       {
-        "title": "4.8-Magnitude Earthquake Hits Himachal, Tremors Felt From Dharamshala To Chandigarh - NDTV",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUC1BaWJXdXQ4TTNJVkoxUWR6Ym03NHNqV2k1S0lKZ2k1OGZSOHdqSWFxTTdueF9taG9rdjJycmVkSzdoZTVLbHUzdFF4ZHpmZzcxMmtpaldBT3Q0Q0tQRl9vTGhjeVZxTVphQ3VSUGJmWlcwZkNzeVliTW1YaUhvRzIzZzA2eWNwdl9sZ2FDM1h3UmE1RGV5bE1aNkpwblYxQVJTYXg0YlFGT0VFQ0lTOFNuM2dWbGExUUJWcV94a0NmR2xS0gHMAUFVX3lxTFBCYVRacnRqMEkzLVBkNVB4RU9pelRRQ3RDQVctT1hxVXZ4LW1zbGxSSjYzRmNIR0diU190YmhZZEUtdFhFNmdudV9KS0JLVk41b0lZWlFsb2x2LXk1TUNpU2ExY1dGRmZKeGlIUzlqc3pTemRzaWxGc2F6aUlRSDJZSGo1MldEVWFLa2ZJR0tVa3EzaVJKajA1TllLYWpBQVZMWjd6M25GbElGSUo2VDdPQklia3Q2bmdKWlJPRTQ3UmU4ZWpPRnE3clRZUA?oc=5",
-        "pubDate": "Thu, 24 Dec 2026 16:51:17 GMT",
-        "source": "NDTV",
-        "description": "4.8-Magnitude Earthquake Hits Himachal, Tremors Felt From Dharamshala To Chandigarh &nbsp;&nbsp; NDTV"
+        "title": "Convent school principals meet Himachal CM on Christmas | Tap to know more | Inshorts - Inshorts",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbnRPNDdPNlVKVDJTR29NQzlnc2VBTHdFRlcyZExsZGt3UkVNZ0tPWmhRdXhscjR6dFVDdk9QNGhNMEMxTWg3UnpBQmJNNjhkUVpZOEFkRi15TXdEOXhJdGxlenE5TmZsSkk2WFUtbGVnSm91N1VTWExlZkpYay1MY2EwY01FcXFSTFJ5enhkbVZqS2h3TW9nZ1oyWXVJeTjSAaQBQVVfeXFMT3FWaVZncjNQc3RSUk44a2NQalJ5aGxLYTFqZHVVa1VNYWFKQzR0UjJWYkdsTjhZWVpSUlFzWHpUNmpvdTBGZUJTZGtYV2R0Z18xNlVMeXppWjNfUXJfX3c0Z1lKdXZ3ckZGSm03Um5MeXM3NlFMZnBpSlc2VGtNc0FoWmdFcVpNYkFLWnRjTmRJLVhJZ3ZRYjdqS3ZEdW1PWUFTUDY?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 10:36:04 GMT",
+        "source": "Inshorts",
+        "description": "Convent school principals meet Himachal CM on Christmas | Tap to know more | Inshorts &nbsp;&nbsp; Inshorts"
       },
       {
-        "title": "Himachal Pradesh vs Rajasthan at Ahmedabad, Vijay Hazare Trophy Elite, 24 Dec 2026 - BCCI",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeDhXNXp6Y3JNQnF2dmRCWTlwcTBXLV9BZ2NtU09BbjZRYXNXam9jSDcwUndIenJQSFhjZDBGYTZpYTFHV1VyXzJLM2k2Z0FGM05VNGhJUHJtSFlyaTNHTlBXOFdIMkxCQUlhd2NabVBDZ2FLRVJWMXBGNXBGYWd3aWZ3NkhkMEx3MHRsbWFrc0V5d05YaEJaaU9faENDWjdnN2EybkFpa2w?oc=5",
-        "pubDate": "Wed, 23 Dec 2026 14:00:00 GMT",
-        "source": "BCCI",
-        "description": "Himachal Pradesh vs Rajasthan at Ahmedabad, Vijay Hazare Trophy Elite, 24 Dec 2026 &nbsp;&nbsp; BCCI"
+        "title": "Heavy snowfall paralyses Himachal hills, shuts 190 roads as orange alert warns of more snow - Telegraph India",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQ0lGVGttck1BVlVBRld3SUxzLUpiZzRkbHJWR3Z3MjBDZHVMQnYwQmJFd0VIY08yLUY0MngxZVExdTVOQVhJdi1TSHRsN21qbWNxWHc2R0VJRlZfcGs4ZlRfN2FzdEdVSnJjUFJOUVcxenQwTzI0SUhZRE9NTlhCbWRRY2FzR0dWSDNZRUJUUDRHOTc3eTg4Z1lyNmhZOUpGZi0yUkNGVDZoYXJfLUxLNFJUOHJyU0FJYnE3akc1SUZOajdtU2RQVVl5VjBpbHY0TE8yRVln0gHbAUFVX3lxTE03ZU5TQjRmZjJ1U19FNWktNWVTTEdmVTdrN003b0VkODg4LUU0TzZDRFd4OEcyemMwc1FpM1BxemJJMGlBbVNqcm95b243WlV0UkU4cXo4YTc5WWRudjZDN1hrckg5cUNJb0pJWFNJaktESExMSWpUcExGbklWeVhKeFc3TDVvRW92Z21acktxd09zRWhYZVdIUWp5N2xqR1NCd2dzRlR4dklNRHJqd1JpMUhoZHA1enZEc3BuY3hqS29tRklMQ2lVMV9qMlRzcC1CbjhUMVNuOHdjTQ?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 13:55:26 GMT",
+        "source": "Telegraph India",
+        "description": "Heavy snowfall paralyses Himachal hills, shuts 190 roads as orange alert warns of more snow &nbsp;&nbsp; Telegraph India"
       },
       {
-        "title": "Himachal working on integrated early warning system for multiple disasters - ThePrint",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOWMyRG1lU0gwa2h5Q25Fd2JWY2RIT3pfczNodzRwOTA1dWJzSU5HaHM4dVdBaldERTdEUkp1TWVUT2VfamljTy11andIdU1aaW04ckRTNEF1UUNaYzdqbndHbnNNRzBTUnoyemNaeWlpUEVyNllVaXRLMGFBOUwwUjJrb21qbVZHVlkzMmtSYnd5dENQWXdrUFBfTE8wRWtVWHN2d0JJZjEyUFAzVnfSAbMBQVVfeXFMUGtNcmZfT1hteVVCQjBOb2tDVGY2V0pnM1lsU2JBanlSNWhCb1BRRU9acjJOYjFjT0lZNWVIRXBTV1JsZnVVYWkxR0dGX29pZHl4VE9fd2JWZW8yR0FVZHN6Wnpfb2V3QTk0b1g3bGFHOE1Gc1A1c19nSjZSS1VUUHNaU3RCS2lJcGVqRThObTdZa2wxLVBfOGRjcy1sMmkxUFkzNTZjeG9wWFFreEQwbVdUTXM?oc=5",
-        "pubDate": "Fri, 25 Dec 2026 11:47:25 GMT",
+        "title": "IMD weather update: Heavy rain, snowfall likely in Himachal, J&K; rain forecast for Delhi on December 26 - CNBC TV18",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTTVYYndPazdaeFZaTU9OeTUxY0psQkJxR2hHdjVCT21qSGFNdU9FOVNlSHBiM3VuZEtjNlcxV0Y1UEhNTWh3aE93dWtUSUxUU05VZVNYcHlBcXBkajBGdlZ2cm9ZajRKOXJwLS04OXRVSFZzV1Mza2FZWGNTTEdUTTUzM1NaWGZmdTEwRWxVMGVoSlY4cUxYY0Y3dUt2U016cjNkb3VUSzVLMTRFRzRDWkQ5LUNxa1JsUTdxTDFB0gHDAUFVX3lxTFBQNnpPMk90T1lJSFZ5d09iYkY4NTJVc0ozOThiTUdkRTYtUFlLZ3hEcWs2d2hzYTQ2NUlNb1N0bWZqUk5LSkRHTkdMMGJhR1cxTlBvMFdnenlJS0FfdG41aHRLZDdMVk5zUDVTS09jR1M4Q2xuRll4dGd4VUJGT2VaREFrZ1FJYk5Ld3VtNkxmcjZMU1JuLU5QQlJSUk1PR3VZMHNFaFltMG5kQUZja0JmZWdEY0YtRndGOThnZWFiLVlsaw?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 23:30:20 GMT",
+        "source": "CNBC TV18",
+        "description": "IMD weather update: Heavy rain, snowfall likely in Himachal, J&K; rain forecast for Delhi on December 26 &nbsp;&nbsp; CNBC TV18"
+      },
+      {
+        "title": "Is it safe to visit Shimla, Srinagar for New Year? Check out IMD's latest fog, snowfall forecast for Uttarakhand-Jammu & Kashmir-Himachal belt here - The Week",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNFdUVDVZT05tVGlTX3ZORmpCc1VCMENyRTg1UzF0anRkRmFoV0lEbTMxc1M2V21ESVdDd2VSQnBNS192WjNCRnJKWlFxdlNnUkNEQ1ljZHF3NkxaNEVfcWwyVW43S0FmU0c1WEtYei14REE0bzBTdHRSZ3I2WmVJZlAwOTRvc3o0NHVFY0tyZTh0bjhlcFlRMUplX01vTjdCSUtyY0I5VXJIRlQ3YkdxbXQxbHhySzVMZjZ2Q2RRckMzb0doVmxxT2ZyaHM2X29YRDdOQi1ONlnSAd4BQVVfeXFMTndBUFNuX1NyRFNxQ1BaVlVLa05NZ2RmOFJjM1pOX1Uwcm9VRjBXLWtjRWlrTE5NWDFybTQ0MUpIR1phZUZvd29iRlUzYjlYTk1tTFNjdVoxYk1ZUDVSRW1fY3hRQ0thRGdzanRJQVd0MkgtXzVIcE9BT1psQ3ZkbGlDRG95OEdxekVhV0VwQmh5aHh1dTdJd0dnMUpUNnNtSkNMcmFJclFPQVJLUXJMRmI3Vk9qZHo5UkxKa1FPcWhzX2hnYjVhaTN3Y1N0ZUhFTWFrQ2MxVnlteUxqM2F3?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 10:25:30 GMT",
+        "source": "The Week",
+        "description": "Is it safe to visit Shimla, Srinagar for New Year? Check out IMD's latest fog, snowfall forecast for Uttarakhand-Jammu & Kashmir-Himachal belt here &nbsp;&nbsp; The Week"
+      },
+      {
+        "title": "Himachal panchayat secretary’s death: BJP demands CBI probe, Sukhu orders police inquiry - ThePrint",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaFRHby1vT1VRM0FBYmZ4TUY1WDlsSzNNM0V6VVBwQkdvVmdPVFB5SW5XdG1rdWtTd0JraTVDUWJuY0hPWUtxUDVmTHJLMXZVbEIxTjVvT0VCRVNSWG9ReG9fUnRJQmNWcHhrNlptQ2hHVGw0bGl6clByVXhrQ3pNU056VlF0dUNhSTRMclNPbkZGampWYU9Pa3JIWkxxbHpJLVZBMlppaEhyanpTX2RfUXRYVjFtSXN6bVY0eNIBwgFBVV95cUxPQjRzeGJ1RXZWV3JyRkJhUVFEalVNS2dzZXRoQzh5RjIyWkszbUE0X2psTjEwYy1yaWhmay1USzBaTVI5VGYxV2FvX3lSNlJiOUU1OGdGaTljTkhFNDdQTk1PMG1BLVN6dWJkd21sQUo0MlVkOVdtR1dMOGptUUtSTlE0SDYwZ0hkOGxtY1hFb21BZkJhc2ZoVmtrVUlzX3kwUmRvRGJZaklCcFU4NzQ1cDBhTGQ3LXRlSTBRQnp2WVpBdw?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 13:48:28 GMT",
         "source": "ThePrint",
-        "description": "Himachal working on integrated early warning system for multiple disasters &nbsp;&nbsp; ThePrint"
+        "description": "Himachal panchayat secretary’s death: BJP demands CBI probe, Sukhu orders police inquiry &nbsp;&nbsp; ThePrint"
+      },
+      {
+        "title": "Anurag Thakur questions Himachal govt over handling panchayat secretary’s suicide case - The Hans India",
+        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTHFMUTNJTmlWR3UwODBVWjBMWThqcm94S3htQ3AtNkpoVndnTjhjNUdiV2doWFd6ZTJudnlTNWVUU3dCZ2FYZjY4MnhOWk9SQlZnSGxnWGtOUU1WYXB0dmd0Y28zdXJxVE45UzhkNUQ2dktqSFQ2Zlo0V2NkSEhHU3dlX2JCU0RxLVlWSy1GZllLRlpVUm5XeFRWcC1TVDBBbzk2TXJZMWFyX0xsZmVBektGcXpiRmFjWmZiZU1nM1ZGNVFhaGVmQ3JvUHMwT2VDbXfSAdcBQVVfeXFMTXB4SVVicTNacjRjTkMzLXY1Q3NGZl9neEU1T3hXNFdsdmZ4eDFJUkd6R1JaSm9LN3pWSTJVZk94QUlVRFFnUUhFMHZ0VXo0ZDkzRnFaU1MtX0N1cVF3QnZMcC1rb3lRZnB6amJKUVdPdWZuMXVGbW5uSjkta2xpTlR0d1I5b0J6SHlpUjlmZFJzWUlxUzRQZVpVQ0lYWEZfdUpqbTNpSTY2NFhtN0puc2hyS2tqbnV4eDVoUEZ6XzhmY0xnSk9tSzdmVmprNHAwSDNIWkpad0U?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 16:01:59 GMT",
+        "source": "The Hans India",
+        "description": "Anurag Thakur questions Himachal govt over handling panchayat secretary’s suicide case &nbsp;&nbsp; The Hans India"
+      },
+      {
+        "title": "Anurag Thakur says his visits to Himachal have rattled Congress, questions govt on key issues - The Tribune",
+        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbUpDSndyRmtPNUlsd0Q5Y01PYVJJSjlRV0R6MnJkT0F0N3ZuNkc3VjlGcnFiR1lKbW1LSVpZM1V0ZXBXY2s4NTRRRklDVWdaS0NzZXpPYXBrWjRGaVgtVVB6a1E3UEU4NDhNOEJ5MFV6MENxQlMyamp4NHo4ZXZlT01Lc0RwaDVxRGs3QUhOODVFSmhqcW9JOW5YQUpKNkljM3VHU3BJSThSam5aQ2M4ck4zNlNnQi1XNDZIWkZnblJkYldYbE5CaURKWXpTV1gzSkHSAdYBQVVfeXFMUGVSNW0zZXlxb3daTG5LZnFEb2YwYi1mbkZnZ0VHX21leU1HM3phMDR1Q0FpdjhaU0ZFY3FzaFN3ZC04TzhtRkdsUkVtWWJlS1lJa2dxNThjdU1aal9mZHU0MjBMeGRNNkwzekxKTkpvejJ3cjBBOFNwTGM2VkFqTHI5cmJMVjQ5MGIwak1RNzFNZFFubThNUUh2RGFyQkFCSkdKdmNRSlFsbU1YbElhS01ULTh1Mmx5eWlNMzAzalc5cVNJY2ZmckFxSWlyUDUxOUVydmVVdw?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 13:07:10 GMT",
+        "source": "The Tribune",
+        "description": "Anurag Thakur says his visits to Himachal have rattled Congress, questions govt on key issues &nbsp;&nbsp; The Tribune"
+      },
+      {
+        "title": "4.8 magnitude earthquake hits Himachal's Kangra district; no casualties reported - The Hindu",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOb0ktb2tQbDYzaVZWanp2T1hsUlNQUUVLQ2Z4UWtJVWJHd0dRV0RjbmI2LTZjNjBrWmVRbU9EY2JvNFA2MDVrdm9SNEdVblBDeS0wT0huVkN5aWhrZjlPUkRNdk1jblNZaTYwbnliUVVfSlkzc0hQVlFiV1Bnd0Q1STl6U2ltTG1oaXozRjcwWU5GXzh0RjZTdWhHRGVOMmlBYkp0Y0ZHd1VfUlIyNXVFU2xiQVVuR3Z5a3g4X0ZrTzlScXfSAcoBQVVfeXFMTmUyam02WjRKcWg2T1U5T191MU5yLXhhQXJQUno1cXQyYmtDc2k4QkF1M19aLXowOXlVSDB5VUgyZDByMEI2TzNsamlLNDlQM2E4M0hnOW1uUzZTOGNxWVpDczJyQTk1X24tNVFrQ3EwYkVSMmxCSHdQdkw1aVVZcWlRU2pTYlZlTkZqdDdUbnlfZ2dUNEYzT3dhWkR2ZE5tWnJOX2JxdWUtT2huVFh0U0RrN1lpaEQ0Y2pEM3o4QVRxeVZlUU9TdzF6dw?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 02:44:26 GMT",
+        "source": "The Hindu",
+        "description": "4.8 magnitude earthquake hits Himachal's Kangra district; no casualties reported &nbsp;&nbsp; The Hindu"
+      },
+      {
+        "title": "3 earthquakes hit Himachal Pradesh in less than 8 hours | The Shimla earthquake struck at a depth of 10 km | Inshorts - Inshorts",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVWoyWmJFSkVSNVdlUkEzZ1dhVkxxd2VTYUhUNFNQZjlHVTBqZl9tMTNTSTNiSi1pdjFpcE9MdmJJamFXeWNkUXVlSFdaVHZQQzdCNHRuUFNiY1hFdmZ2SEw2WTRnM2tQazBHZE0yWFM4cDFteVVnUHREdXZQdzN5bnB6YmFsMDNsOUV6UllmWVVZczdhdXpOQ1gxMWJYYlnSAaQBQVVfeXFMTnh6bUlLUEtWZFYxeWJMdWVWSDlMQnZnWDJqU0luUU5aRnVLWmszQkpVY0NfZG03b05pRVpGR3pqWVA0ZGhiMlZESUQ0ZG4xa0FEdGFiQmthaFBLcnVSeTVsN0NVSlNGMmtEQmdCc05BdDVjZ2VxSHFIRl9WSjFQRFJrVjlnUEJINUNNb3loWktCYlZtRXp5OEsyWktYbE1wREt0ODc?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 10:11:57 GMT",
+        "source": "Inshorts",
+        "description": "3 earthquakes hit Himachal Pradesh in less than 8 hours | The Shimla earthquake struck at a depth of 10 km | Inshorts &nbsp;&nbsp; Inshorts"
+      },
+      {
+        "title": "Magnitude 4.8 earthquake hits Himachal Pradesh's Kangra - The Times of India",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTS00cHZNV0phTUFfbFBTNVN4UnRxVl9zS2x6Tzhaa2o0dURQZWk0ZnBQcTJfcFBXYUpqLVVoWG1CU3BrM180ODdkZ0t5dXpraGVCcHJENDAtajUxV2luZlJMTzNXcWFYVzZFdWVCdGk0dmJEM1NVZzNXOUV2U2VrR0trMTlsV01LNDZuMktGaHdqaHc5OVg0VDBqZl80eFI1cERUa0RoWW02THF4anZ4a3E4Vm9jcjJXXzBtOWVuQdIBxAFBVV95cUxOX2dOT2dtZlYzOV82WnlSNzczeFhIalpkYlE4anZBNWZEd1REcGlWa2VBc1VNV3RmMGp1Mzh6MlZWZUNOUG5PUE9vMTl2UzJnc25ZanVxcTJMNkVzQlcxeWNUSjVfMldSOW1tWWNuY1pIX2ljNXQ4OVJXS091RWdhWEYzMmJEZ1JiZjZzZVFqeEZvZzBuaG4wcVVGYVZpa3d0TnVJbExoSGpTYnJYSjJEdHBrWWNUVl9GTDlBWm1EUXZXaVEy?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 16:44:00 GMT",
+        "source": "The Times of India",
+        "description": "Magnitude 4.8 earthquake hits Himachal Pradesh's Kangra &nbsp;&nbsp; The Times of India"
+      },
+      {
+        "title": "Himachal RS MP seeks policy to tackle microplastic pollution in rivers | Hindustan Times - Hindustan Times",
+        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSktRVEY2MURXYXRsQnA2dV9nd1BLSS1PTDlJaEJkVkZpTjBiWlhVb1gxb2NlejNiRlVSNHdZbWQxTkpRSkpKY19OSzhXdHN1bnotQnVaMzZmZzFpcGZ4RFlReDFGRXd4OXJFTmRPTXU5RHU2NTZ6VG9rLWl6YWZwempqS25nTVhNcG50Mmo5WmZsMk0wQV9RVVZKSGVTZkd4Y0RBWHEzVm5DNk43dGc4cEJTM29qV3JIN3BtWWVsb0tkNnJZM3R1ZnZrXzdjYzUzWnJYQjlBX2huMFFoakHSAeMBQVVfeXFMTU5kY0NIeW5oalNuajh2NEVjc1FDdXozU2ZkeFp0c2dRVGxCYzI2ZmNFMl84ZHBHS0l5X2Z1LXUxVnRBNXotNG1EeUhlcHNwc2o5UGVpeG9abzNTZW8tZVFxRTdFS09aVW16N2QzSkhzYTFXLTl1OUZHQ29rZElJZnpYNXpmXzRuNDNfUHRUM0ZpY2hxT3E2NWNmSzRKZUJ3WkFaY3BvRjNJSlVZSllyeFNfeTYxTVM1d1FOVno3c0JkQVhncUVlYnpNNkh5SUlqRVRuakY3bmFua0NneDU5cVg5SVU?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 02:02:00 GMT",
+        "source": "Hindustan Times",
+        "description": "Himachal RS MP seeks policy to tackle microplastic pollution in rivers | Hindustan Times &nbsp;&nbsp; Hindustan Times"
       },
       {
         "title": "Himachal Cabinet approves Rs 10 lakh cashless health cover under new Swasthya Bima Yojana - The New Indian Express",
@@ -101,32 +101,39 @@
         "description": "Himachal Cabinet approves Rs 10 lakh cashless health cover under new Swasthya Bima Yojana &nbsp;&nbsp; The New Indian Express"
       },
       {
-        "title": "Hemkant Katyayan’s legacy celebrated; five achievers honoured in Mandi - Achievements of Atal Medical and Research University",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNTJDT1c4QVZLSFJlWUxDSUhPM3NNRzBZaXFKd28xTVBub3otTHVETWR1akJoYjd4LVVCblVKaDVPckpaWU1XTDdpZlFMMnhMRi1RSjMyMkl5d1hWSGZXUWZOVEVLNC01VldiZHI1U0V3NnZnTzN4cXBobDUwVUN3NEZaSFd3Y2ljcC0xV0tsVHF0WDVadzc5MDJfSi1jSjA2cUVETmtRUXdPdw?oc=5",
-        "pubDate": "Fri, 25 Dec 2026 14:32:05 GMT",
-        "source": "Achievements of Atal Medical and Research University",
-        "description": "Hemkant Katyayan’s legacy celebrated; five achievers honoured in Mandi &nbsp;&nbsp; Achievements of Atal Medical and Research University"
-      },
-      {
-        "title": "Drones to keep watch on Solan’s tourist spots in Himachal Pradesh - The Tribune",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQXzBfb0JONmcteEVqOXlNUWdyR3ctLUNVVldjM1Jtekt5ZXJCTGs3ZGxubGpGVVFNMGdRc0VxZ1J2TUt3eDBLbEplQTFaeUFCU2tTRU1MR25nUmlvMDg4Qm9fV2g3WlFNRVVzZW4xemo0ZEZvUkpndXMxdFN3U3J1UlBIc1lUeFlydFNGTlpGbklPM282eTlsdDdBYzdzQ3duSDVmMjRnM3FEeW5y0gGwAUFVX3lxTE1YSFpvbDlaUGxVM0ZGT1VxTUlOSUFLZHRFdFZVN3c3RGJ5V29fOUhCVjBXbE1pcUtRY01lREJZWEsyVHl6VEZzZXVZenZzWGsyUjM2a3NvaE5NWERoX1Y3bERzYmViWl9fUFM2eElyeF9Yb1NaTzdjMG9vRjVLazZPb3RaSWxKT1psSGtyU0JlZUQ4ZzNRbWFpNVFIMV9aS2IyNnJvMENWN2RiVjlEeGJH?oc=5",
-        "pubDate": "Thu, 24 Dec 2026 08:00:00 GMT",
+        "title": "Himachal Pradeshs Mandi pays tribute to veteran journalist - The Tribune",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQzJ4XzZsVVdWT2FtRTNFTC03c01tb1JrZ2xMX2Q1TmMtdHpUX3JTRGJHUXZ6eWxVRk9QZ2FyV01vME82RE14SEd1R3hxWGQ3N1lmajdiNVd5WnBvdHJNVjI3UXRHNVYwRG1ZbFdxYUhEbG8wbkN1dXQzMTNrRG44OS0yLXUtTGd5bTIwZVhpWTN5Rlk5dzZPdW9KY3VURjljdzQ1S9IBqAFBVV95cUxQSWx5bXlmM210ZTNndXVTaVQ4RlEtUW50azY5LWV3RU5jM3Nuc3pjeG56U2R0aUU3N1p1VDc4aV91TC1GdGw3eGhfbVZ3SC01VjhaTk1KT1hmMXBoSlJmSGZKbGxLUUdDbVRnZmhXcFB1RjZ1YTJEN280cVRrR3NBd01lVV9nOU5qZU9aNzM3N2NXcktiWDN4Y0czUVFmdlAzVUVIME1hSVA?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 19:38:01 GMT",
         "source": "The Tribune",
-        "description": "Drones to keep watch on Solan’s tourist spots in Himachal Pradesh &nbsp;&nbsp; The Tribune"
+        "description": "Himachal Pradeshs Mandi pays tribute to veteran journalist &nbsp;&nbsp; The Tribune"
       },
       {
-        "title": "17 Himachal truck drivers stranded at Zoji La Pass for a month amid heavy snowfall - Telegraph India",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPM2x4Qk9RcGcyVV9xanNwcVU3Ql9nb1k1LWVJT1VqeTJvT2ZTWWtSYk1IRjBSZW1UMkdaSHBFODhabmtMT2huSEJVMzU4cHQyYW9KMDF5LVNyaHFQQXY4a0tSTkRpR00wdVBCbFRVX2RXcnBxYVF1b3hHX2UyWVFvaEt5S2hjX0NLUk9hd2xfcjQydllQa2VvaXpTUWd1WldfNThIUEFXM1FQWFJudDA5alQtRUU2d3V0Yl9OUnlPZnBBLUVsdl9FdHVlONIB0AFBVV95cUxNSUpmakJFRU1lVUxhMloxczM2ZXRWb0NCR3l1MGp0NjBjY3BLTjRfY0NoWVRGa2xIbS1ncXFRT3VJVHFPTnVyMHY1UTdrWHdrZjF2cV91U3Vnb0xfVkcyUXFzZmszZ3kyajJRa1lXMEIxd0JydkhjM1F1RmdBU3lVU3VuZU1uSldmZlN3R1lHLS0zcnZZcFZuTnVFcV9McWM4cTI2RjREc0Jra04wNlVaVzVlaDE3WDVnZHpFN1ZmMlNKSEV4OVFuTnBxVTlNX2RM?oc=5",
-        "pubDate": "Wed, 23 Dec 2026 16:55:54 GMT",
-        "source": "Telegraph India",
-        "description": "17 Himachal truck drivers stranded at Zoji La Pass for a month amid heavy snowfall &nbsp;&nbsp; Telegraph India"
+        "title": "40,000 vehicles enter Shimla for Christmas, Winter Carnival - The Indian Express",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTjVDcHZBVE85ZVB1Q2U0cGV0czJJQWQ3alBFZmlTcnZFcDRJYW9UT2lzVnh5Mzl6dFQyb3NDdG9VRXB4Uzc0MTRWUUtVUTVvY3cyLWlSOC1aZ2pRM2poVjN4WHBrQ3ZSWERqVk1YVGNPaS0ycE1ZR21YYkhndUdjTkdpcGUwM3NTVXVrMzhITk5oS0JHQXBRbUVGMlA0OFR2RTRPLVhIOHFuWUVKWE1XeENCczB3M0FKaXBF0gHCAUFVX3lxTE1RQ2JvaTBqNlpRTFgwTzR3eUwyMHBZd0hMVC1jTnEtdHotSURBVmg2Smc2R1hKZVUwTzEtUTNNVldJTnVwZW5xazBwVENBWXgzZnotdURhSG5BWnE1Qk02eFVxZk9LVGlwdXEyWVNRYXJONlVPTElaZ1hKNk5oUUxOdTlCbU5tZEh6aEVJUXFrZXNQcHFVMGFHTHpsRUZTeVliVUNKNV9TeUJ6eFphNHhXbUJ4Y29pWTUwcWw1SldiMU5B?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 22:54:59 GMT",
+        "source": "The Indian Express",
+        "description": "40,000 vehicles enter Shimla for Christmas, Winter Carnival &nbsp;&nbsp; The Indian Express"
       },
       {
-        "title": "White Christmas In Kashmir, Manali As Snowfall Disrupts Flights, Trains And Road Traffic; 172 Roads Shut In Hi - Times Now",
-        "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPdHdTYno1VlhhSmliWVZzX2xxazkwc1JUbndZRERKakpWUUJPcHNKUExIRWM2VnN6UEp4aTRBdzBoMVJ5TWJXSWZ4c3FKZHlWMnowNWhNc1VzSE1KN3V3QUM3UWtJOVpDNjN1Z2ZTVThicHhFeldpNHpVZGF2RmM2MlJzZ21neExKOW9wekluNXlHbF8wYzczN2ZJdm5lRTVFV29oaXJ6TUtVX3VzVnFLUjVXMUx6Y1IzTmdrUDI0Rzh5SGtvUHJRbERydmlsY1cwN0wtR0RCR2xTLUNucjhNcGx0bXRobXUxQzJYZlI3Sy1HYTZtVUg2NTZB0gH_AUFVX3lxTE9ISThENnJNZU5PS251WFlTODRsMlpEbU5iQzRCY1RaRmZleENVRi1faUJJTzFmN2dGN09IbC1sdjJjSE9WNkhlWVFwM2IzcU1NRnFtd19LZ1o5UFBocGhtMGVJSmZwZVpjcWgzVzE5QVdfNHU5eHQzS2t6eC1POEFtTzFPd2pRWW5ucGFYaW8tS1hSdU1jY3VtbjNzdUhkRGhBbGpQSXR4aElySUJQbncxbEtaNlZoMmFkQUFBUXU3LV9jeEZXbEJlU3F6eE9OZ3lvRUp4OEU2ZkFDVnVSeEdNY2hJaGUwWVpkWWtubWZ1by1IMlBqMnBrMmVlOU9wQQ?oc=5",
-        "pubDate": "Fri, 25 Dec 2026 15:28:40 GMT",
-        "source": "Times Now",
-        "description": "White Christmas In Kashmir, Manali As Snowfall Disrupts Flights, Trains And Road Traffic; 172 Roads Shut In Hi &nbsp;&nbsp; Times Now"
+        "title": "16-year-old Shabd Gautam from Himachal becomes youngest Prime Volleyball League player - The Pioneer",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWjE3WHA0TjJaUnFmdEVnbWI4TlNrbHJFRG1vV0tqZnJIeFBVRm0xanRaWjR4cDlRNEw3MnlXNm1lVVVaWkVYeUZRWE5UUUg5Yk5zVDI0bGNGeFhnZUMyZnp1X0E4X3ZDZEtOZWVCbFJVZ01oSDBlQ0ZiNE9SNktvbTAtZFgzUUZXY21MekZlazlXZmtfbnhpdEpBaS1KYzNGTnZkY25pal9sOE5YWGpWTlkzRmxQT0FJOGfSAccBQVVfeXFMTVFnN2RCZTJUUzFnUmUzT0xIMEUzcU9yRDlGRlVsSVpDZmptNGZxM1lSdG94UXNKcU5EalVjUDJmRkgtQVlZSzdQZHNqLXdXRDBTR2VlbzVZQkJzWmxWVUo0c25aZE1meU9QQVVFSkdwNHRQNXZUYWZLQ2tULVpiR2hEdzF2Zm5TQk9xUkpOMkNtbEM0X2ZoR2ZJMnNfZW95UzltRVNkVnFwcDRkN2xKdXpyUndqa0dSRllDSnc2YXViR3kzengzMA?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 10:38:10 GMT",
+        "source": "The Pioneer",
+        "description": "16-year-old Shabd Gautam from Himachal becomes youngest Prime Volleyball League player &nbsp;&nbsp; The Pioneer"
+      },
+      {
+        "title": "Himachal snowfall alert: IMD warns of intense snow in Lahaul-Spiti, Kinnaur - Moneycontrol.com",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUlgzQm1sVURCN3hGYUFNRDE2V3JMVFY3VUxnQ0Qwb2o0U1NfVHJwZGdSVUExTVBpTXI4NG1HaFh6SnlobWJ1WUswMUcxNndETG54Sk5yTlFIeFNLRHFNdHRUR19mY2JMenlyOHQ2bTBsbk9FTDN2MDJLTjFJSFVfSGZKVFRUVGFOS1FnaG5yNTBXNmd2OEhOYnZYeDg2ejM3ZlhFMzFJemNsRDZwdWNYWFpnUUpyUDhUdXZ2LUR4MG84UjFjb2fSAcsBQVVfeXFMTXEtbkpYV0M3MDZzaVpLeXRMNURQeDhPcEhJYThMeW94RWhVcXdsNUg2Qk15SnJQaHdXemhub2JnU2swQzRDYlV5bklYX2t5M2RuQzcyTm9jMHhpUjVQYzA2NlRhMWFLRFQwWUZ6NVJ3cUtURnp4Z2dNZzE4TWZtLURKdXYxblFacHlqbmpXdEJyQ1ZxR1hhRnBZd05sVG9GdFMzcXNtcHFTZDdYMWw3d0tRZjR0OU1uUUtzNnhEU3p6VkhVaFEwREctQnM?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 20:11:27 GMT",
+        "source": "Moneycontrol.com",
+        "description": "Himachal snowfall alert: IMD warns of intense snow in Lahaul-Spiti, Kinnaur &nbsp;&nbsp; Moneycontrol.com"
+      },
+      {
+        "title": "Govt committed to promote HP's art, culture: CM Sukhu - The Hans India",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObGxyYWsyMXVKdUY5QmpQOTBCb0tfTEJYUFVzdHhmRFZTNnZIVjhuMnRFYnBBVHBaYTVRT0xuTmVsRGRTQUF5T0tETjFmdDlMbXRxa2hMSUFSMlh0VUIxZUJLeGFjNzlscXdJN3JNZUpKQUI4aDNxdENlTU95d09sbElHeFFzUGk4X3p4MTVuclJPNkw0RmJURFBHZ01tSmZMZE9z0gGoAUFVX3lxTE5QNC01ckI3MExuWVZCbDQxakh4UW9UcVZBaUJVbVZQdHpPWDR6dkg2d1RWaVNraXExSF82MHdubGxydjFOR3ZoU2pXdElmcVlhX0RKM2ZsVzJhTmF6YlV2VlJxQWtlbFBtdlBzV1lCOEctNl96TnFDbUJjbGFPQko3Sng0eXFIRFNFMF9pc1ZYWXY4Sk5KTEN6a1JnYWhBbXhlbnBUbjhYYQ?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 10:46:58 GMT",
+        "source": "The Hans India",
+        "description": "Govt committed to promote HP's art, culture: CM Sukhu &nbsp;&nbsp; The Hans India"
       },
       {
         "title": "Orange Alert In J&K, Himachal Amid Rain, Snow Forecast Across 27 Districts | Check Full List - News18",
@@ -134,13 +141,6 @@
         "pubDate": "Sat, 26 Dec 2026 02:51:28 GMT",
         "source": "News18",
         "description": "Orange Alert In J&K, Himachal Amid Rain, Snow Forecast Across 27 Districts | Check Full List &nbsp;&nbsp; News18"
-      },
-      {
-        "title": "Himachal Police Gears Up for Christmas and New Year Tourist Safety - Asianet Newsable",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOLVMwb05oTTlZamxlYVNzZkJCdGZjQ0M1NVNtSDlJVTFXSXJJQUVNQldVTXNNaU5ZN3YwQzhsWVI4QjJUNk03SkVUYVJ0dHdXQUFfVWVxOFVFOGZIU0VDNFp3NjB6VDlWaU8zekd3QlFOT2E5ZVNIUVJNd0M4Y1ZTVC00dHBHT3BLRi13NHlJYmNhSHhvQ0xKamlwYVA2cnltOG5QQXlWWEVzeHhfRHlkQ1MtVmNiUGRLUWQ1VWVUdUZpWVnSAcgBQVVfeXFMT0ZldmlQSnR2RW9PYnVXRnN1bmFaWlJoV3VjUWZCTGQzVHY0ekZXNFdMTkNqd3Y3bnllSG9XWkNROTl2aG1xZFlERmlJSHlCTEdnLUp0SlpDdDN4NFhTS1FDUWdVWl9yYW5FaWthSURFTXNha0M4dWg1ektRUUVicnVrNmxUX1pTdTFLZDZKYnZzMjluMFJIVy1OWWkzNElUMDFGOE9CdHJuVENLV3hQczVPdlFvR2ZHVkU4RnV0MDhLckNfZ0NDdGI?oc=5",
-        "pubDate": "Sat, 26 Dec 2026 07:30:07 GMT",
-        "source": "Asianet Newsable",
-        "description": "Himachal Police Gears Up for Christmas and New Year Tourist Safety &nbsp;&nbsp; Asianet Newsable"
       }
     ],
     "jobs": [
@@ -187,18 +187,25 @@
         "description": "HPRCA PGT Exam Date 2026, Official Schedule Soon for 2423 Teacher Posts &nbsp;&nbsp; Career Power"
       },
       {
-        "title": "HP Assistant Forest Guard Recruitment 2026 Notification Out for 468 AFG Posts, Apply Online - Adda247",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMzBxeWp0NjZyUExXNU1LdndSeE5wMGdxdnNqSE1TTUp3T3Y3eDctWmxmSGpBdDA4MUdXRlBaejVkcmd3aGpRSDNfY0huUkRxZTdVZkpaT3FvZ2tXeEFDTnUtVmhCcTdoYjNSTmNfRFFYclIyWjRiSHdWdlFQZUlJVkc5WlpyazJJa0JCbzhienFucjl5?oc=5",
-        "pubDate": "Sat, 19 Dec 2026 12:16:54 GMT",
-        "source": "Adda247",
-        "description": "HP Assistant Forest Guard Recruitment 2026 Notification Out for 468 AFG Posts, Apply Online &nbsp;&nbsp; Adda247"
-      },
-      {
         "title": "Himachal Assembly Introduces Bill to Bring University Recruitment Under HPPSC, Strengthen Financial Discipline - The News Himachal",
         "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONENEQklnRnRfR1BuVnJ3bU1jczZ0VlFReW1Md0NzV3BhM1BFX0xIS25oX3U3ak03aDJwWmIzNHVOb0RSeEduM0dlck5iUEFsZ2hYUlhDdkN4YTJQVDZNMFJ0OFZiVWlZTHN2U1pDcmtJNHJmTk5mX0lWVzVseXpzRkFzeVN4M1ExU01HRC1xd1M0U1hiOEIwLURTQlBSd0ZzeEJIYjFWZUlFVTNIY2FZLXFpMEpyRldVYnh4RDNudUdqcmhXeE9MV0VfVHdsd3hnWW5LMlYtVGtlWWlLdjBB?oc=5",
         "pubDate": "Wed, 02 Sep 2026 07:00:00 GMT",
         "source": "The News Himachal",
         "description": "Himachal Assembly Introduces Bill to Bring University Recruitment Under HPPSC, Strengthen Financial Discipline &nbsp;&nbsp; The News Himachal"
+      },
+      {
+        "title": "HP Medical Officer Recruitment 2026: 228 Posts, Apply Online By October 16 - NDTV",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWWJaWkxvTHRLMzFzdXZsZS1TNGE2alNHMG9mS1NfeHhwRVpUT0laSWZmNWhBeGdjTDdpMmY2bHlPSFFua2Z1cFFRd2NLcVd2NEdZR3Eta19yQjhrejhpc0E5RmNKM3JhZVNuUVJXd1VRUWI2SmpycHVWUmZINnFyQ296Z1lTYWE4WE04bEpwbGw0VEVURU96UzMyNy0tT1R1Nll2VTlUOGlmN2xPa2xfR3VB0gG6AUFVX3lxTFBUVVJfeUNlWFJFZFN4OF94dWoxZmI0Tkg0WEowUHBVVlhMY3VVMUQ3OVNYVFA5YmVfN1d1aGs4VVBITzktNWxuVDYwODdTamNRQkpjaWlqaWxObDBnWEpwa3hKb2ZDLUJsbkk3VnRVOEY1eFJGM0xZUy1SMHdyTk9IeHloT2lXemdId3JxcGVTZDJkazVhRVF1Ui1BRzNaVkFtZHJHbXd0MmlKWUluenRqQklubjViSzBfQQ?oc=5",
+        "pubDate": "Sun, 20 Sep 2026 07:00:00 GMT",
+        "source": "NDTV",
+        "description": "HP Medical Officer Recruitment 2026: 228 Posts, Apply Online By October 16 &nbsp;&nbsp; NDTV"
+      },
+      {
+        "title": "HPRCA PGT Notification 2026 Out for 2423 Posts, Last Date Today - Adda247",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQTRJVUM2Z1hvMEI3dGVJVGtkMGM0dS1Idk1yX25VX2JQWWlPWmpXRVJZTEZoNDVjZTQxelBESnJvakVubVFZQ3VXYzBNYWRQSThCemMwakNaYjNDeDR4dmRjZVZPM3dYMktsdHVIOWVLY3dWMXY5aHVCYmVLX1JKZVBEZC0?oc=5",
+        "pubDate": "Sat, 05 Dec 2026 08:00:00 GMT",
+        "source": "Adda247",
+        "description": "HPRCA PGT Notification 2026 Out for 2423 Posts, Last Date Today &nbsp;&nbsp; Adda247"
       },
       {
         "title": "HPRCA Teacher Recruitment 2026 Notification OUT For 2423 Posts, Check Eligibility and Other Details - Jagran Josh",
@@ -208,11 +215,11 @@
         "description": "HPRCA Teacher Recruitment 2026 Notification OUT For 2423 Posts, Check Eligibility and Other Details &nbsp;&nbsp; Jagran Josh"
       },
       {
-        "title": "HPRCA PGT Notification 2026 Out for 2423 Posts, Last Date Today - Adda247",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQTRJVUM2Z1hvMEI3dGVJVGtkMGM0dS1Idk1yX25VX2JQWWlPWmpXRVJZTEZoNDVjZTQxelBESnJvakVubVFZQ3VXYzBNYWRQSThCemMwakNaYjNDeDR4dmRjZVZPM3dYMktsdHVIOWVLY3dWMXY5aHVCYmVLX1JKZVBEZC0?oc=5",
-        "pubDate": "Sat, 05 Dec 2026 08:00:00 GMT",
+        "title": "HPPSC HPAS Exam Date 2026 Out at hppsc.gov.in, Check New Exam Schedule Details - Adda247",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQc01QMm5OZmM0Rlppc0tucU9OdEZkNFhuM1YtR2pEYzExTjRZTWhqMlE0Y2w5ZUFKN0JzeUhFTnhQTDR1WUk3Yzg3UDZGMUpKSm1DYTBTQ2JtT3dTQTF1U3VETkptMDBzM3RmUFJyS0VZUWVSMUZHXzhSc1RVUUcwMA?oc=5",
+        "pubDate": "Fri, 25 Sep 2026 07:00:00 GMT",
         "source": "Adda247",
-        "description": "HPRCA PGT Notification 2026 Out for 2423 Posts, Last Date Today &nbsp;&nbsp; Adda247"
+        "description": "HPPSC HPAS Exam Date 2026 Out at hppsc.gov.in, Check New Exam Schedule Details &nbsp;&nbsp; Adda247"
       },
       {
         "title": "HP Police Constable Recruitment 2026 for 734 Posts, Last Date Extended till 21 Aug - Career Power",
@@ -229,20 +236,6 @@
         "description": "HPPSC Medical Officer Recruitment 2026 Notification Out: Apply Online for 228 Vacancies; Check Eligibility & Other Details Here &nbsp;&nbsp; Jagran Josh"
       },
       {
-        "title": "HPPSC HPAS Exam Date 2026 Out at hppsc.gov.in, Check New Exam Schedule Details - Adda247",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQc01QMm5OZmM0Rlppc0tucU9OdEZkNFhuM1YtR2pEYzExTjRZTWhqMlE0Y2w5ZUFKN0JzeUhFTnhQTDR1WUk3Yzg3UDZGMUpKSm1DYTBTQ2JtT3dTQTF1U3VETkptMDBzM3RmUFJyS0VZUWVSMUZHXzhSc1RVUUcwMA?oc=5",
-        "pubDate": "Fri, 25 Sep 2026 07:00:00 GMT",
-        "source": "Adda247",
-        "description": "HPPSC HPAS Exam Date 2026 Out at hppsc.gov.in, Check New Exam Schedule Details &nbsp;&nbsp; Adda247"
-      },
-      {
-        "title": "HPPSC Medical Officer Vacancy 2026: Apply Online Closing Tomorrow for 228 Posts, Check Eligibility Here - Jagran Josh",
-        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPS1JwcWx1ZXprN2pOSkZFeG5VREllamlZY2VlZ3g4RzJlLXZUQW1Sd09XN1BxS1BNamJIOWw1Nm5UaE84bGItRTloc0ZNckFHQ2dSVGNvYUhCNE00QkVVN2c1X1QxaTZRV0dNa3RnRHZUOHNwci1IV1A4X3VDR3ppVzNjY2hpblBTRk5oNUdtV0o5UFVxVW1UZnlnZnhSUmdBdERMNllhLV95OUhHVndjV3Fzd3RBeFBEM0NMeUxFVU1LNWhxVWNfRWRsQVY3bFFodGphbEVjd2JMeUpPN20wTNIB5wFBVV95cUxPMURtRnBZcGpjLTJNcTd5V1dITGFQZGdiTE5PNzBTNWdtQjlTQ0hzZThBMmJuaktkLXFfc0VmQVZBNDZycUxkSTNOR0V3TkZ3MUJCMjkyV3NvcVc2NHEwMmRHbV82RVhqUXZQckU2clVLS3NCby1NTExnSy1BVFZ4UUJmbjVFMTQ2MlhtaTZCNjRNemoxYU9wSGpkSHp6ZHhRaUloRGN5NW5yeUE3NFQ2Vy1lcmRVSC1rLU8wdTlCbE5TdzlsVlliUUJSM0ZLdEhhUlRFNzRzbUVtbjZZSk9iWTNOTlZxc0k?oc=5",
-        "pubDate": "Thu, 15 Oct 2026 07:00:00 GMT",
-        "source": "Jagran Josh",
-        "description": "HPPSC Medical Officer Vacancy 2026: Apply Online Closing Tomorrow for 228 Posts, Check Eligibility Here &nbsp;&nbsp; Jagran Josh"
-      },
-      {
         "title": "HPPSC ADO Recruitment 2026 Notification Out For 23 Posts, Apply Online - Adda247",
         "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5LeHNfYUtWTFFPcTZCUzJuUUhaVzJ6dXJhMU5WZGUtSmQta0VBajNvTDlFZjNoSmtKeUh4SzVmMUFBZ1Z0Z05LaWZJcnBUdUhfTjJ4NG1yNmhLdXk3OUFMVnBrM1RmMXo0N2dEd1RFeXJiUzY5bG1WWA?oc=5",
         "pubDate": "Wed, 30 Sep 2026 07:00:00 GMT",
@@ -250,11 +243,11 @@
         "description": "HPPSC ADO Recruitment 2026 Notification Out For 23 Posts, Apply Online &nbsp;&nbsp; Adda247"
       },
       {
-        "title": "HPPSC HPAS Recruitment 2026: Apply Online For BDO, Tehsildar And Others, Check Eligibility And Others - Jagran Josh",
-        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZ1FvRmV6aGIyeTBnazlkWVl4SWZLQkxlNDkwN2xGZjNRMzllMnhIWTNvWlBtNkl4cVlwSUhjakhfMXljNVRyX1JmRnBuNkdIMUZIbkhfemRmdmhOQmV2WnMtTF9DNV81QURqUG92V01sM2RaR3Q1UzY4cDZwYVlIb2RKcENwSV9nSl9CRERPU2VwTEMwRG9HZTNiM1VZTW03bFBCb1U1bnpUUHpFTkl2dFVvd2lScDQyN0NKNzNDaHlYTGd4ZUlwcldOMWIwX0c2UG1pQmVMRlRDcVdOQk11VtIB5wFBVV95cUxNdnRJbGpyQWMwX09WalZITWNaQmg0TFdpa1gxTS1YcGZsc0ZVeUtwX3JNUXctSkI2WHo3NEdxQkdXOHhJeGxmcG5XYlBBQUFFU09DWEJBZ1NyNHJteWhOVVB1UGs1NVR1TXpLU0dwdkdQRUVUWXk0OWp4OWJZRFVmaDVRMkYwTFVqbEM0MGdISnhfeHZacjRsQVMyYzlOQkx0S1hEaVRwZ3QzeWkwTlhTc2UwNlhuTlpCZTd4bjlNaGs4ckdzZkF3M0I0NzNsNDZKMjVscUtwNldFRG90X0pNUkJSYVBWNlU?oc=5",
-        "pubDate": "Wed, 26 Aug 2026 07:00:00 GMT",
+        "title": "HPPSC Medical Officer Vacancy 2026: Apply Online Closing Tomorrow for 228 Posts, Check Eligibility Here - Jagran Josh",
+        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPS1JwcWx1ZXprN2pOSkZFeG5VREllamlZY2VlZ3g4RzJlLXZUQW1Sd09XN1BxS1BNamJIOWw1Nm5UaE84bGItRTloc0ZNckFHQ2dSVGNvYUhCNE00QkVVN2c1X1QxaTZRV0dNa3RnRHZUOHNwci1IV1A4X3VDR3ppVzNjY2hpblBTRk5oNUdtV0o5UFVxVW1UZnlnZnhSUmdBdERMNllhLV95OUhHVndjV3Fzd3RBeFBEM0NMeUxFVU1LNWhxVWNfRWRsQVY3bFFodGphbEVjd2JMeUpPN20wTNIB5wFBVV95cUxPMURtRnBZcGpjLTJNcTd5V1dITGFQZGdiTE5PNzBTNWdtQjlTQ0hzZThBMmJuaktkLXFfc0VmQVZBNDZycUxkSTNOR0V3TkZ3MUJCMjkyV3NvcVc2NHEwMmRHbV82RVhqUXZQckU2clVLS3NCby1NTExnSy1BVFZ4UUJmbjVFMTQ2MlhtaTZCNjRNemoxYU9wSGpkSHp6ZHhRaUloRGN5NW5yeUE3NFQ2Vy1lcmRVSC1rLU8wdTlCbE5TdzlsVlliUUJSM0ZLdEhhUlRFNzRzbUVtbjZZSk9iWTNOTlZxc0k?oc=5",
+        "pubDate": "Thu, 15 Oct 2026 07:00:00 GMT",
         "source": "Jagran Josh",
-        "description": "HPPSC HPAS Recruitment 2026: Apply Online For BDO, Tehsildar And Others, Check Eligibility And Others &nbsp;&nbsp; Jagran Josh"
+        "description": "HPPSC Medical Officer Vacancy 2026: Apply Online Closing Tomorrow for 228 Posts, Check Eligibility Here &nbsp;&nbsp; Jagran Josh"
       },
       {
         "title": "HPPSC Medical Officer Recruitment 2026 Out for 228 Posts, Apply Online at hppsc.hp.gov.in - Adda247",
@@ -278,6 +271,13 @@
         "description": "HP Police Constable Recruitment 2026 Notification Out: Check Extended Dates and Updates &nbsp;&nbsp; Adda247"
       },
       {
+        "title": "HPPSC HPAS Recruitment 2026: Apply Online For BDO, Tehsildar And Others, Check Eligibility And Others - Jagran Josh",
+        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZ1FvRmV6aGIyeTBnazlkWVl4SWZLQkxlNDkwN2xGZjNRMzllMnhIWTNvWlBtNkl4cVlwSUhjakhfMXljNVRyX1JmRnBuNkdIMUZIbkhfemRmdmhOQmV2WnMtTF9DNV81QURqUG92V01sM2RaR3Q1UzY4cDZwYVlIb2RKcENwSV9nSl9CRERPU2VwTEMwRG9HZTNiM1VZTW03bFBCb1U1bnpUUHpFTkl2dFVvd2lScDQyN0NKNzNDaHlYTGd4ZUlwcldOMWIwX0c2UG1pQmVMRlRDcVdOQk11VtIB5wFBVV95cUxNdnRJbGpyQWMwX09WalZITWNaQmg0TFdpa1gxTS1YcGZsc0ZVeUtwX3JNUXctSkI2WHo3NEdxQkdXOHhJeGxmcG5XYlBBQUFFU09DWEJBZ1NyNHJteWhOVVB1UGs1NVR1TXpLU0dwdkdQRUVUWXk0OWp4OWJZRFVmaDVRMkYwTFVqbEM0MGdISnhfeHZacjRsQVMyYzlOQkx0S1hEaVRwZ3QzeWkwTlhTc2UwNlhuTlpCZTd4bjlNaGs4ckdzZkF3M0I0NzNsNDZKMjVscUtwNldFRG90X0pNUkJSYVBWNlU?oc=5",
+        "pubDate": "Wed, 26 Aug 2026 07:00:00 GMT",
+        "source": "Jagran Josh",
+        "description": "HPPSC HPAS Recruitment 2026: Apply Online For BDO, Tehsildar And Others, Check Eligibility And Others &nbsp;&nbsp; Jagran Josh"
+      },
+      {
         "title": "HPRCA Recruitment 2026: Commission Withdraw 1533 Various Posts Released Earlier, Check Complete List Here - Jagran Josh",
         "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSmRGMkpyV3BMNjB2NEhPQTJwMXlDYkpSQXJuWUZoWDBmVEFfSm04MlozcmNlSEk2VVhPRzFEWVF6RHZ2SDloZDVESGVVVTVxUnR5QXdFYi1iT0NTQ0ZXVjg3bVZ3RFFzTVMySmtSRExZV3ZnNllPRWctaEE0cTVxZW9ZZUFNVTluLVNXZ19kWEhsbVVLTndKNnJodlFqZVBNclNEalhSdGE1MGZQU0wyWWJrMHRJbDkzbkdNQi1zdVp5dkFoZ1F4RmZB0gHQAUFVX3lxTE5NX0pTNEpfc1VnbF9fTUlvUFRDNHVPUFk3djFhdTJOVURiRlhvWHBtd1RjSWhUMHNtbVAwV1VkWWo1UHA4NGxEZkUtd01sSDBrNm9oSnZiZl95VXZuWUpMeDIwS2duUDdoX0RsWC1YWjdRSTVNbzUzZzd4S2xTMlhRb05HZ3ptai1zWVd2bmFUY0p0RFhqYV91SFk0SnVGbGtsWnNIb0VZem44Ulk2OGEtNVJfLVM1OWtLcXpQR0cyRzRJbnBWTWpmSjdOczlSREc?oc=5",
         "pubDate": "Fri, 16 Oct 2026 07:00:00 GMT",
@@ -295,8 +295,8 @@
       },
       {
         "title": "Himachal Pradesh cabinet approves filling over 2,000 posts, bans new construction in Shimla's green, core ar.. - ET Government",
-        "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNRnBnNmZkQWFzeXVVT0Q1M0xrZkdIdHlKc0Z4bTR2Z0FKVnBXSnJkUjJiWVA3NUxXaUczWGFBbEo1LXV6VDRWQW5NX2QtQzZ0WUpVZnEtYUFjcGdIWHJOVFlGQWRDVGtHbElWZzJ2R3VXV1VwenctR3lRaW03eGlibjQwZ3UtazVHR3ZFanFWTkxxYXVnODFCMTFqQW5OY211QkhvUjhHZ3N4XzU1TUstRzRCTjl0MjItZkdZOWJERWM1NzBwT2dGdUhxTm5Kb1ZqdXZmZUdsWUF5Wk82cDNHcE0wcE52ZEE5bGloZWMzZnNlZnZsNGE2eXZYZXVJVmJFTjF4blhLRDNFMFZLTXfSAZMCQVVfeXFMT2ozcFR2ZlFtWlFRWThFb3M3SUx3cFJ6eW5GM05NbVhzcmlXNU13WWRuZC1PS2pSSk9MSU1aeDM4WHl5SUpLamtDbWhoWFI5SEtHYXJLWjBJaF9td05EbXpGN2t1eHFpWHpqMXdRSjVsQjZHdFZHWDRodUdteTdsVUVMYkRBSHh5SkhJQlF6aDhJV2hyaUxlV184UDdHT05rNHNYMnRFbklRV0FKZ3dvX2szUkVPZXc1bEl5NHNrVmZCOHBYcGl0QkhKeWlURTY3OHpkMlE1U2pZSm1qaUpsV3VMeGUzWjU3ajZ4VUNxcG1BOWR4TENMRi1PX0NBN01BWUEtanV3OVdZV0ZZUndGYi1tTnc?oc=5",
-        "pubDate": "Thu, 24 Dec 2026 16:04:12 GMT",
+        "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPajNwVHZmUW1aUVFZOEVvczdJTHdwUnp5bkYzTk1tWHNyaVc1TXdZZG5kLU9LalJKT0xJTVp4MzhYeXlJSktqa0NtaGhYUjlIS0dhcktaMEloX213TkRtekY3a3V4cWlYemoxd1FKNWxCNkd0VkdYNGh1R215N2xVRUxiREFIeHlKSElCUXpoOElXaHJpTGVXXzhQN0dPTms0c1gydEVuSVFXQUpnd29fazNSRU9ldzVsSXk0c2tWZkI4cFhwaXRCSEp5aVRFNjc4emQyUTVTallKbWppSmxXdUx4ZTNaNTdqNnhVQ3FwbUE5ZHhMQ0xGLU9fQ0E3TUFZQS1qdXc5V1lXRllSd0ZiLW1Od9IBkwJBVV95cUxPajNwVHZmUW1aUVFZOEVvczdJTHdwUnp5bkYzTk1tWHNyaVc1TXdZZG5kLU9LalJKT0xJTVp4MzhYeXlJSktqa0NtaGhYUjlIS0dhcktaMEloX213TkRtekY3a3V4cWlYemoxd1FKNWxCNkd0VkdYNGh1R215N2xVRUxiREFIeHlKSElCUXpoOElXaHJpTGVXXzhQN0dPTms0c1gydEVuSVFXQUpnd29fazNSRU9ldzVsSXk0c2tWZkI4cFhwaXRCSEp5aVRFNjc4emQyUTVTallKbWppSmxXdUx4ZTNaNTdqNnhVQ3FwbUE5ZHhMQ0xGLU9fQ0E3TUFZQS1qdXc5V1lXRllSd0ZiLW1Odw?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 15:01:51 GMT",
         "source": "ET Government",
         "description": "Himachal Pradesh cabinet approves filling over 2,000 posts, bans new construction in Shimla's green, core ar.. &nbsp;&nbsp; ET Government"
       },
@@ -308,25 +308,18 @@
         "description": "Himachal Pradesh Clears 4,377 Teacher Posts Amid School Staff Shortage &nbsp;&nbsp; BW Education"
       },
       {
-        "title": "Himachal Pradesh cabinet approves 259 NHM posts, 100 MBBS seats - Medical Dialogues",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVm91R0JHLS1fNUJ1NFpRbFIwanl5YmY2TWVCN3hFbE5TZjAySUY1S2R6ejRuLV84QVBRR1BsQnNKeFpld0JobXFJTnhzdEZaNTFjNHFSVFVmbG05US1yal9aTXFrak1IVjAwMWpoQmxZUFFDaG1nY0s1NmJDWUY4U19XRVp0STJ3OVdqaGV6SnRlYWxQaGQtcURSWFV5UUdDM3pFdm11VVNhZjM2akxiWHBsLW9sOUJUbFBJR1dMY2JUSlHSAcgBQVVfeXFMTmtuOVlDNldIZXRKOVd0dUVLVmxiZVAtbU1JWm1za0pqT21zN1U1ZU5SVHNfVHNBU2lMZExveWkxc2J0SndQYTdNWmxVcXc4NDVLeWI3VV83OWZqclJyYzNHdGNVcEc1ZUFUR2tkaERNWjZ3bUVlQVZyYkU1ZG5tVVBvU3ZSUXY3TVZZNmVaNlljNWFQMGVXWkRwQjd5cGlyQXl0NjNhSk9jRldmOFBUSG9BX2lMRV94aTZlWmtaUW9QUm5JWFJKUDc?oc=5",
-        "pubDate": "Fri, 25 Dec 2026 06:22:31 GMT",
-        "source": "Medical Dialogues",
-        "description": "Himachal Pradesh cabinet approves 259 NHM posts, 100 MBBS seats &nbsp;&nbsp; Medical Dialogues"
+        "title": "HP Cabinet approves complete ban on construction in Green belt of Shimla - Achievements of Atal Medical and Research University",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPR0pZN1FRNXdmbGY2RXZyZDg3MXQyMWFuOVZOWXd4eGtyTU1kaWtRWVF1aU9oMDhaZHVVNkg2V0VsVHBMa0dmY09MejVjeUd3QjVib1RIT1BXQ08tZUZvbG5lN2dWQXVNbWRPMjdxb1hiTFRDSHFIOXAxMUJkYndNaXdPVEx5bmNXUlBNVF9mTVExeVBIQ1VVenhOM2ZZb1dwMW41QkdTekJsUENvTW5Z?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 15:16:00 GMT",
+        "source": "Achievements of Atal Medical and Research University",
+        "description": "HP Cabinet approves complete ban on construction in Green belt of Shimla &nbsp;&nbsp; Achievements of Atal Medical and Research University"
       },
       {
-        "title": "Himachal Cabinet approves Underground Utility Duct Policy 2026, bans valley-side construction above road level on key Shimla roads - PropNewsTime",
-        "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNcjV6bDBucE5zZGxDcS13RTgyNXBobjlwWVh5c0xSV1NkU3VNU01mQVRlMzlpNTBhNDZXOFREZjVlVEpjMTlRY2t5T2h4VG9yMUVpYnJqa3owVmJqamtTaVowTENqUS1zWW1BajRUQnhvS2haamtWNWRBLU9MSlRxNXp6a0pFd2ptd19wUl95cUt5TmU0bmczU01iUm9rR0NrdEN6RnIxM2xSOGpKRFlWYnVMb1NJWTdzY2c2Q3ZZejBoRk1QX2EzZHJUQUlsUzdKOEFoU0NHYTRFQmRScC13SV9zNDloTFlJTGh0ZHVTaTAtMnZodGhvSGlhdGtvM0RTRjFZczBmbmtzUzFvY1E?oc=5",
-        "pubDate": "Sat, 26 Dec 2026 07:15:00 GMT",
-        "source": "PropNewsTime",
-        "description": "Himachal Cabinet approves Underground Utility Duct Policy 2026, bans valley-side construction above road level on key Shimla roads &nbsp;&nbsp; PropNewsTime"
-      },
-      {
-        "title": "Himachal Cabinet approves Rs 10 lakh cashless health cover under new Swasthya Bima Yojana - The New Indian Express",
-        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOd080bVRNcXhnc3BodUVxQ0FTYzc1ZFVJYkF2TkpTYjdGbE5sbnZtUW51WEVaUjNUU1ItcmI0UVRHY3Z1RXdkeUF4V3UzTWxzWGd2X1J0ZVdUZjllUjd0NEYxODhfMGpKU2hTWlJaNHJsODdjbkFCNmI1VlJuSFQ4SDUxQ3RzR0h5UzNoSHBFa0hDV05NTEs1OHQ1UlJReW5oOXBGR2lmUGkxa3JUajhlVHBjNlQ5NmNLOVNHaC1TNC0xaHpCQllMZWJUTWxMaWY0WVNXRjFXSdIB5AFBVV95cUxNSGNWaFAtb3c0dk9JazJ6TnNidGcxQ2szQmhaMzBiLUw4LUpRUDR1YVpRSWtwUEhaOWtGVTJhcVVZWmpjRmpWQzU0ckJPX0R5Y05YZjNMeEE3dW8wNXZhTHRzWDRHbTNOOW56WlRpNXlfR19BTmoxT1RuR3FCSkRKZE9ucEFPT3AzWVUyVUVMaDYxRjRMWklNZHMxY1ZRNUxWMUowTkZ3WEU4ZHZZNzZuV3VxSVNfcFY1TmFHU3JKbnlXR1VTcjZ6Mi12TnB5Ym0yNmlfX052VDN6Szg5cUMyWUdRMVc?oc=5",
-        "pubDate": "Thu, 24 Dec 2026 11:37:11 GMT",
-        "source": "The New Indian Express",
-        "description": "Himachal Cabinet approves Rs 10 lakh cashless health cover under new Swasthya Bima Yojana &nbsp;&nbsp; The New Indian Express"
+        "title": "BJP Govt’s fulfilling promises to women, Himachal ignoring them: Jai Ram Thakur - ANI News",
+        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYy1ZLTNQcWRWX0pCT1ZSTjd0R05mYWwta01lTEhBNGdfWWJrVnAtcGVYM0tzS3Z6UWJHRXloNXJYV29QdlJUeGc0S3VaU1RBMUtUa0h4OXdKQlRpMGdPNEtSeWg0QnhMS0FOMUFYT0JMaEpGcndfZTloaklzSUxadVEzVEN4Q05rSWJNdGVXSjRWZ1NaVktQa2NLdng3S29Gb0I2eVgyaE5kT1pDMThBcWlsZkZSWlZ3Z3pYRTNfY0JXLUdDajFBVnVzTkJSX1MxazRsMTJFQ25rR045b1E?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 09:07:00 GMT",
+        "source": "ANI News",
+        "description": "BJP Govt’s fulfilling promises to women, Himachal ignoring them: Jai Ram Thakur &nbsp;&nbsp; ANI News"
       },
       {
         "title": "Himachal Adds 220 MBBS Seats, Total Strength Rises to 1,091 - The News Himachal",
@@ -336,25 +329,18 @@
         "description": "Himachal Adds 220 MBBS Seats, Total Strength Rises to 1,091 &nbsp;&nbsp; The News Himachal"
       },
       {
-        "title": "HP Cabinet approves complete ban on construction in Green belt of Shimla - Achievements of Atal Medical and Research University",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPR0pZN1FRNXdmbGY2RXZyZDg3MXQyMWFuOVZOWXd4eGtyTU1kaWtRWVF1aU9oMDhaZHVVNkg2V0VsVHBMa0dmY09MejVjeUd3QjVib1RIT1BXQ08tZUZvbG5lN2dWQXVNbWRPMjdxb1hiTFRDSHFIOXAxMUJkYndNaXdPVEx5bmNXUlBNVF9mTVExeVBIQ1VVenhOM2ZZb1dwMW41QkdTekJsUENvTW5Z?oc=5",
-        "pubDate": "Thu, 24 Dec 2026 15:16:00 GMT",
-        "source": "Achievements of Atal Medical and Research University",
-        "description": "HP Cabinet approves complete ban on construction in Green belt of Shimla &nbsp;&nbsp; Achievements of Atal Medical and Research University"
+        "title": "Back-to-back orders, CM’s salvos—In Himachal, friction is brewing between HC & Sukhu govt - ThePrint",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNzMwNi1PUW0xWFhDR3V5V3dENzRLSmlxTGxXMzhIZXBCWVQ1ZFl3WlhxZjFLZTZlUTlhX2NJWDJZU1h3TE1Jelk2X3NrRGk4TVlZeEg1Nlhzd1Z0anVyUjZJWGNpeHBtRTNBY3UyN3N0V29QdzhwUkpsZldVNGdVV2F3TklnMGlxZ0tpb24wRUc3QmktLWllRmVua2x1R0tPeUZwZFI2MnA5S283VkNEVlNXZUVFdUEzZ1NIRnBkVi3SAcYBQVVfeXFMTXpsSnpkQkVuc0RaN2dNUEt1SmFmYnEzTGNTekpzcUl3QXl2a2t1WDQxSHlSWDhBNE04dWYyS0tnUTZlU21VRk4wZHpyYnlpQ0gybEtKTGVmWDRVZjFXOWhWOHN5M1BLVHNhVFpGYno3QWNSOFQ4cUJvTWh4d2drbG53eHB3WUJDbzJjeUVORmJqOVpxdDg0SzdmMWxxdElNWEZKbGtBSVg3TTRpMWEyRFhHUU5BMXREenQxbjJEMmNqbGtZQ3NB?oc=5",
+        "pubDate": "Wed, 23 Dec 2026 03:30:05 GMT",
+        "source": "ThePrint",
+        "description": "Back-to-back orders, CM’s salvos—In Himachal, friction is brewing between HC & Sukhu govt &nbsp;&nbsp; ThePrint"
       },
       {
-        "title": "Himachal Govt announces fresh pension arrears for retirees; payments to begin with January 2027 pension - ANI News",
-        "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxObXVINXlQVUtOdW5BSzN1Smg4RHdyWjlCMW45NG9tYlNHMThEVnFWSkdJVnNNd251Z01qLVU5RGZpa25kd0NfTFpZM0RTc2hhNkNTRFo0RHk5UlNwOWlEaEJZM1dQcEVwd1dieXpyVmdVZFJsc1VxVlFJemV1Q2tmY081MV9PZElHTkFEbmVlX3RnUDNPZ1FNZFRGNFdfUTFUenNDM3ZrdFhYUVB1dWZ5ZTNsQWlIbDE0MjhqY0hoTGQ2VzZHUDhwS3BuRE91RWlheUZ1dUJKZWJuUFEzUW5HWEFBNENHN0Y4QURMd0d5NGZsQVhxcUxpMDVWcw?oc=5",
-        "pubDate": "Tue, 22 Dec 2026 09:50:00 GMT",
-        "source": "ANI News",
-        "description": "Himachal Govt announces fresh pension arrears for retirees; payments to begin with January 2027 pension &nbsp;&nbsp; ANI News"
-      },
-      {
-        "title": "CM Sukhu assures consideration of restoration of student union elections in Himachal Pradesh - The Hans India",
-        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOejA5b0tKaUl1SmZyakZNWTNhdVdDOUkxUm9DYzNrRmZyT3VjVnRPWnhnS3R4SC1HWHZ0bWxmdEFCMzU2OUpsMUp6dlUzejFJdE9NTEdmVk0wUGRtVTZNdXdVMHJhek1jOWNBSjQ0c0JqWXVOOUgwM29HcjZVTmF5U3ZxMmZTUEowUmZHRHdNUmgwd01NM2VVR1A5aHYtcXY2R2FIY1l5QTQ1aVVReFBBUDNOUG1adGhDQThUaXRlZE9DX3R5cFdZOUdzcUpKLURPYmVqcmMzNHJ5bFXSAeABQVVfeXFMT2lIQl8xSUlUY29vZURZYTVjalNNRGstQW8wVjJPaFYzcEl5TElGS1cyVlFveklXTmtHMExVXy1JbnI4b3lwLTNJUW9JZlVqbkF5UmM1Rjl4NDhEZmtBOURIa2hXZWRtdzVodmRSWklxbjRMUF9POElHaDcyZUNEWEIwWkZkZG1fSVl2RDdxdjh5Vnp1cHA0c3A2Q3V4UjhzV292a3hBdV9wZ3ItQXJ2TE9EcGROV0pvblVMaVNOMFZlSk9RVWNPVGtGSk1jM0NuNDlqTjdHMnJlSWpRallURG8?oc=5",
-        "pubDate": "Sat, 26 Dec 2026 11:41:12 GMT",
-        "source": "The Hans India",
-        "description": "CM Sukhu assures consideration of restoration of student union elections in Himachal Pradesh &nbsp;&nbsp; The Hans India"
+        "title": "Himachal Cabinet approves over 2,000 posts, 100 MBBS seats at IGMC; New Industrial policy gets nod in principle - https://www.indiagazette.com/",
+        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNM2pJbWswSFlhNkVfaDBOX0dKQ1RfZUVsdEk0dTBzeS1WRnBPal9obkMxNmtFcWxkNVBmSFpORXFmVkdhVzM4S2RXSUZIVGNkN2dzekJNMm50SWtoLXFmLWZId1BnTGQxM0pSbHRQbGh5Q2dHRm9ORFZ0YmxyOUJCQlhqN295YnBsdUJkb1JvdTZSQ1RaWVJRVVkxQnBDa0NHN3hCR3BEcl9YN1ZHZFF4SjNNaTNnby1FbFh5SmlfbzFTWlFsOXlRNlk5LWY5SnEyUkh5cXpsLWMwSml0MUgtMHZfZFZMbVU?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 06:10:00 GMT",
+        "source": "https://www.indiagazette.com/",
+        "description": "Himachal Cabinet approves over 2,000 posts, 100 MBBS seats at IGMC; New Industrial policy gets nod in principle &nbsp;&nbsp; https://www.indiagazette.com/"
       },
       {
         "title": "Himachal Cabinet clears 4,377 teacher posts; 562 govt schools face staff shortage - ET Education",
@@ -364,6 +350,13 @@
         "description": "Himachal Cabinet clears 4,377 teacher posts; 562 govt schools face staff shortage &nbsp;&nbsp; ET Education"
       },
       {
+        "title": "Himachal Cabinet approves Underground Utility Duct Policy 2026, bans valley-side construction above road level on key Shimla roads - PropNewsTime",
+        "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNcjV6bDBucE5zZGxDcS13RTgyNXBobjlwWVh5c0xSV1NkU3VNU01mQVRlMzlpNTBhNDZXOFREZjVlVEpjMTlRY2t5T2h4VG9yMUVpYnJqa3owVmJqamtTaVowTENqUS1zWW1BajRUQnhvS2haamtWNWRBLU9MSlRxNXp6a0pFd2ptd19wUl95cUt5TmU0bmczU01iUm9rR0NrdEN6RnIxM2xSOGpKRFlWYnVMb1NJWTdzY2c2Q3ZZejBoRk1QX2EzZHJUQUlsUzdKOEFoU0NHYTRFQmRScC13SV9zNDloTFlJTGh0ZHVTaTAtMnZodGhvSGlhdGtvM0RTRjFZczBmbmtzUzFvY1E?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 18:30:00 GMT",
+        "source": "PropNewsTime",
+        "description": "Himachal Cabinet approves Underground Utility Duct Policy 2026, bans valley-side construction above road level on key Shimla roads &nbsp;&nbsp; PropNewsTime"
+      },
+      {
         "title": "Himachal Pradesh Government - himachalpr.gov.in",
         "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE92RXlYTjRVQ2p3eFpocXE1a2JBVGwyTG14LV9ldmJvajdUbXVJVW5GcmZTWTJlUzRpZFdLS1dwV3VPNWI1bmR0R3hsRXNWT2xnb21rbEVNMW9JLWc1a1gtZ3BjV3ZGYzNaekk1V3J3M0JZdW8?oc=5",
         "pubDate": "Fri, 04 Dec 2026 11:11:18 GMT",
@@ -371,18 +364,18 @@
         "description": "Himachal Pradesh Government &nbsp;&nbsp; himachalpr.gov.in"
       },
       {
-        "title": "Himachal Offers 20–50% Grants for Milk Processing and Cooling Projects - The News Himachal",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZklhY1JEcEQwMEtpWkRDMGlDVGFON2V5YjhxblJWdTUtT25GRjZrY2p3SG9ZWFhzeEdfZTh4MFRYOW45UExrTS03TGpNVG1RM0dMQTByTVB3Yk1NWXQzS0tJWWxqVENXQl8xWWhBRkhmZjRvQXBINlJrSjd4dTFTV1NyU0YwYThCaUlWOXhFdzZyUHpjTW1UV2VEYklHU0NhSmVibnB0Z19WUQ?oc=5",
-        "pubDate": "Sat, 26 Dec 2026 09:06:16 GMT",
+        "title": "Himachal Government Employees May Get Option to Join Sukh Swasthya Bima Yojana - The News Himachal",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVlF3MndjSzRBVFc0Q244QXVkS1JRdW1Dc25maWJfQTZ3eXlBRHhJal93aFpYMEJoRkVYMXd1VE93X21BaENyMXZNNXZMYkZ3LUc0MzBDS3F0Uk5zZUpBSlJJQm1sbGxMd2dQUXZoMFlWQ0xpaVNqc21NU1haRUNYQjc5RUhOdlJ2YVZWN0Y5QnoyU2RQQW00dVVRWUdkd1FqT0g3WnFjbFFKTmk4empjekQycVlHUQ?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 04:24:48 GMT",
         "source": "The News Himachal",
-        "description": "Himachal Offers 20–50% Grants for Milk Processing and Cooling Projects &nbsp;&nbsp; The News Himachal"
+        "description": "Himachal Government Employees May Get Option to Join Sukh Swasthya Bima Yojana &nbsp;&nbsp; The News Himachal"
       },
       {
-        "title": "BJP Govt’s fulfilling promises to women, Himachal ignoring them: Jai Ram Thakur - ANI News",
-        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYy1ZLTNQcWRWX0pCT1ZSTjd0R05mYWwta01lTEhBNGdfWWJrVnAtcGVYM0tzS3Z6UWJHRXloNXJYV29QdlJUeGc0S3VaU1RBMUtUa0h4OXdKQlRpMGdPNEtSeWg0QnhMS0FOMUFYT0JMaEpGcndfZTloaklzSUxadVEzVEN4Q05rSWJNdGVXSjRWZ1NaVktQa2NLdng3S29Gb0I2eVgyaE5kT1pDMThBcWlsZkZSWlZ3Z3pYRTNfY0JXLUdDajFBVnVzTkJSX1MxazRsMTJFQ25rR045b1E?oc=5",
-        "pubDate": "Thu, 24 Dec 2026 09:07:00 GMT",
+        "title": "BJP's Jai Ram Thakur seeks CBI probe into Hamirpur panchayat secretary's death, questions Himachal govt's replacement of Himcare scheme - ANI News",
+        "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPc09hMEJoVHBudnQ0V0NheFIyLWRWc2pGZjVnTExZYjFraV9hOXFDQnZZQ3B0a2FnaklUTEZOS3Fhb3gyVEFuSFRzRlpLNWF0bEd2NDU1cGpCNVJPUWN6ZjNyS0hMVFF5YUpqMmU5aTY1MC1VVlowZnlCVW13eVI1RDNTT1VraWFtV1ZWTGtZc3RKZWU1bmJqU0VEQ3VDUjNHSkVjOHdFSF9XdkRwUG1YcG5CRWcwSHR5dzNYZS1scmhFWGY4eGx0NjdEYnJPOGF0eU5fbjVIVlk0SXZBeDVoVVRqTHBFd3RCdTBZN1p1ZnFWa2dmczdWWi02UWY1dTVVNWhtUXpZNTVoT0dBYTk2SDd5dkZybG8xd3BVSg?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 08:44:00 GMT",
         "source": "ANI News",
-        "description": "BJP Govt’s fulfilling promises to women, Himachal ignoring them: Jai Ram Thakur &nbsp;&nbsp; ANI News"
+        "description": "BJP's Jai Ram Thakur seeks CBI probe into Hamirpur panchayat secretary's death, questions Himachal govt's replacement of Himcare scheme &nbsp;&nbsp; ANI News"
       },
       {
         "title": "Himachal Pradesh plans to add 229 MBBS seats across 6 govt medical colleges - Medical Dialogues",
@@ -399,18 +392,18 @@
         "description": "Himachal Pradesh cabinet bans new construction in Shimla's green, core areas &nbsp;&nbsp; ET Realty"
       },
       {
-        "title": "Himachal Government Employees May Get Option to Join Sukh Swasthya Bima Yojana - The News Himachal",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVlF3MndjSzRBVFc0Q244QXVkS1JRdW1Dc25maWJfQTZ3eXlBRHhJal93aFpYMEJoRkVYMXd1VE93X21BaENyMXZNNXZMYkZ3LUc0MzBDS3F0Uk5zZUpBSlJJQm1sbGxMd2dQUXZoMFlWQ0xpaVNqc21NU1haRUNYQjc5RUhOdlJ2YVZWN0Y5QnoyU2RQQW00dVVRWUdkd1FqT0g3WnFjbFFKTmk4empjekQycVlHUQ?oc=5",
-        "pubDate": "Sat, 26 Dec 2026 04:24:48 GMT",
-        "source": "The News Himachal",
-        "description": "Himachal Government Employees May Get Option to Join Sukh Swasthya Bima Yojana &nbsp;&nbsp; The News Himachal"
-      },
-      {
         "title": "Himachal Pradesh moves towards integrated multi-hazard early warning system, experts gather in Shimla - ANI News",
         "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQV01jNEVUc2k2M0d3UG1PNVpjRVQxckZKWjRvU01nbmJxcVVtZlQzS3poblUzbkVtRkFOVmZFQVdQZzB1Q00wWndOUFpBM2ZoLXVpMzBCejR1cUo1OTJRUFFnNWpJVDRUclRTWTVMMjFmTVBaQTlmUE1URkdUUGw2N0NHZERBSDVUbVhHaUI4d09DaGQ4bVJjOHVDbDNlQmRIYkE4a2d1U2tpeEtXQXNtOTRjU2JUbDhWRHl1aURJTkVjeXJCWUZfamRKX3FTT19TWEd5SWl5aVk4R3FlVTVEMWVmSnl6WGN1UTVwelVDR1hCelhJc1dsZA?oc=5",
         "pubDate": "Thu, 24 Dec 2026 14:22:00 GMT",
         "source": "ANI News",
         "description": "Himachal Pradesh moves towards integrated multi-hazard early warning system, experts gather in Shimla &nbsp;&nbsp; ANI News"
+      },
+      {
+        "title": "Himachal Offers 20–50% Grants for Milk Processing and Cooling Projects - The News Himachal",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZklhY1JEcEQwMEtpWkRDMGlDVGFON2V5YjhxblJWdTUtT25GRjZrY2p3SG9ZWFhzeEdfZTh4MFRYOW45UExrTS03TGpNVG1RM0dMQTByTVB3Yk1NWXQzS0tJWWxqVENXQl8xWWhBRkhmZjRvQXBINlJrSjd4dTFTV1NyU0YwYThCaUlWOXhFdzZyUHpjTW1UV2VEYklHU0NhSmVibnB0Z19WUQ?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 09:06:16 GMT",
+        "source": "The News Himachal",
+        "description": "Himachal Offers 20–50% Grants for Milk Processing and Cooling Projects &nbsp;&nbsp; The News Himachal"
       },
       {
         "title": "Himachal CM announces PG classes at Basa College, opening of ITI at Syanj from next academic session - ANI News",
@@ -420,20 +413,55 @@
         "description": "Himachal CM announces PG classes at Basa College, opening of ITI at Syanj from next academic session &nbsp;&nbsp; ANI News"
       },
       {
-        "title": "BJP's Jai Ram Thakur seeks CBI probe into Hamirpur panchayat secretary's death, questions Himachal govt's replacement of Himcare scheme - ANI News",
-        "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPc09hMEJoVHBudnQ0V0NheFIyLWRWc2pGZjVnTExZYjFraV9hOXFDQnZZQ3B0a2FnaklUTEZOS3Fhb3gyVEFuSFRzRlpLNWF0bEd2NDU1cGpCNVJPUWN6ZjNyS0hMVFF5YUpqMmU5aTY1MC1VVlowZnlCVW13eVI1RDNTT1VraWFtV1ZWTGtZc3RKZWU1bmJqU0VEQ3VDUjNHSkVjOHdFSF9XdkRwUG1YcG5CRWcwSHR5dzNYZS1scmhFWGY4eGx0NjdEYnJPOGF0eU5fbjVIVlk0SXZBeDVoVVRqTHBFd3RCdTBZN1p1ZnFWa2dmczdWWi02UWY1dTVVNWhtUXpZNTVoT0dBYTk2SDd5dkZybG8xd3BVSg?oc=5",
-        "pubDate": "Thu, 24 Dec 2026 08:44:00 GMT",
+        "title": "Jairam Thakur alleges government interference in Nadaun panchayat secretary death - ANI News",
+        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPYUFTTjVGc1c4SnZUWWcxN2F1Nl94T0t3eWpuTDI2SHBJOXRnNEtNRnNhdi1KN3dFY2NhQlRhVVVPc0VzOHFQOFBCbEpaa2VzZ3hIYnhaWXo2a3VNV3VVSjlNdlJKX1JQaDFZUVBOMGRhal9KdXo5ZmlrYmg0eVZWRjhsQWJGc203VE9xWG8tRGFoRHVpak1oaXN2S2Z1MmtwcWE0bEFUUHAzTDdoOGJVMXBwdHk5NlNpN3lsNGRNNkJKcFpXREI5N2RaUXFJaXNkbE5KNmRUYlMwbk12NEVV?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 07:56:00 GMT",
         "source": "ANI News",
-        "description": "BJP's Jai Ram Thakur seeks CBI probe into Hamirpur panchayat secretary's death, questions Himachal govt's replacement of Himcare scheme &nbsp;&nbsp; ANI News"
+        "description": "Jairam Thakur alleges government interference in Nadaun panchayat secretary death &nbsp;&nbsp; ANI News"
+      },
+      {
+        "title": "Himachal Pradesh Government - himachalpr.gov.in",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE50Q0Y4aTFqS0NSSXBGMHNYZnNyM2MzY0JxT29fU0FSRkc1Q2xoYWxPcDE3cG9xY1lyaGhXY19oRHFsWEZCZWdiWHo3ZFpOWlZfWVdWOF9xcGpsUE5VMExleXhXb0JDOXhjRzFxdFVtdTVQMG8?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 12:45:02 GMT",
+        "source": "himachalpr.gov.in",
+        "description": "Himachal Pradesh Government &nbsp;&nbsp; himachalpr.gov.in"
       }
     ],
     "weather": [
+      {
+        "title": "Heavy snowfall paralyses Himachal hills, shuts 190 roads as orange alert warns of more snow - Telegraph India",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQ0lGVGttck1BVlVBRld3SUxzLUpiZzRkbHJWR3Z3MjBDZHVMQnYwQmJFd0VIY08yLUY0MngxZVExdTVOQVhJdi1TSHRsN21qbWNxWHc2R0VJRlZfcGs4ZlRfN2FzdEdVSnJjUFJOUVcxenQwTzI0SUhZRE9NTlhCbWRRY2FzR0dWSDNZRUJUUDRHOTc3eTg4Z1lyNmhZOUpGZi0yUkNGVDZoYXJfLUxLNFJUOHJyU0FJYnE3akc1SUZOajdtU2RQVVl5VjBpbHY0TE8yRVln0gHbAUFVX3lxTE03ZU5TQjRmZjJ1U19FNWktNWVTTEdmVTdrN003b0VkODg4LUU0TzZDRFd4OEcyemMwc1FpM1BxemJJMGlBbVNqcm95b243WlV0UkU4cXo4YTc5WWRudjZDN1hrckg5cUNJb0pJWFNJaktESExMSWpUcExGbklWeVhKeFc3TDVvRW92Z21acktxd09zRWhYZVdIUWp5N2xqR1NCd2dzRlR4dklNRHJqd1JpMUhoZHA1enZEc3BuY3hqS29tRklMQ2lVMV9qMlRzcC1CbjhUMVNuOHdjTQ?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 13:55:26 GMT",
+        "source": "Telegraph India",
+        "description": "Heavy snowfall paralyses Himachal hills, shuts 190 roads as orange alert warns of more snow &nbsp;&nbsp; Telegraph India"
+      },
+      {
+        "title": "Himachal Pradesh traffic alert: 40,000 vehicles enter Shimla in 2 days; check emergency helpline number, p - The Economic Times",
+        "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOc2ZNQnZRZVBlb1NVTFJnT3I4UGhIbHluZzh2OWl2Rko1VFl3Q0hWMllhdGlQRm5vVjJ1TjlwTGJrb3QwMW9lWlBZVUFQR01FV3NNaGxvc3FCSldZMHdDd0NxTmh1WlhzUlNhdndSMkFPVFVrNFNtdjZPRng4ejcwdEkzNF9Ia1BjdllWZFhXYXpiUF9pWEIzMXRPVVJKR3FiOHNIZ1gzTFoyc2ZHUDI5ZExvS1pHcG5jQWhUOG9oNXhaYWJxSHJwNFp0MWQzUWZQNEFhNHNiS05lT2dLMHpMSXViT1JwdEtfaUFtaGFMaEM2dEFBUzlMSFNfdmZ0enZxdllrVDU1amdIRnMzbFl4Q241bFZlRTF0aTlVV3VNRjRqRVk1ZW0wcVRvR3pOWlVXc2Vn0gG4AkFVX3lxTE4zSDZNQ2h6d1VVcnQyMzJaZWo5N09ZYmQ4dEpITVkwMXA0d05OSnh3LUVZT291SXljVWNNei1HVS1fam5PVV94c1IxZ2diQU82RzRGVkxkd0pteFhlWW5uRVd1NVoyY3B5UloxN2ltVVNRWGNrTXpScVBPSzhscXpDNjI0WTdJYzNYMzdwQnRxMERnbzBwclh2YVN2VTVsOWdRaW5Nb1R0LTVFZjNIZzZUTmx5VzdVU1VFNTVyMlpkRjJfNV9fc2V3UDRWQkNEeXhTWTJJbHFOV2pwYWR2TjRVMFJkTExhM3NocmJFczZPVmxuT3ZNNkpwd0FIUlNkRnBEUk96VzJROWhZZjg2SWtYaU1KLTdFME5FWnl1dWxPTHpVYjNSd21IUUhoajJib0pHTGZ5UEpXWg?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 12:02:51 GMT",
+        "source": "The Economic Times",
+        "description": "Himachal Pradesh traffic alert: 40,000 vehicles enter Shimla in 2 days; check emergency helpline number, p &nbsp;&nbsp; The Economic Times"
+      },
       {
         "title": "Red Alert: Heavy Snowfall Likely In Himachal’s Lahaul-Spiti, Kinnaur - NDTV Profit",
         "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSlVUSkdSZ3FiVlNyR2pUNGJTdVBkNHRQc2Y0QnVsS3l3WDd4ZEg2Y1hLNUFNWS12ZTFrZFVHLVRFWjlyMEVsUFV3RDdYaVc1d2RlWFJKNjEtYVV3NWRSbEEtTjZDVlRkY3F5ajdFV3ZPUHNkMjlrV0FRTnRzUHhrVGl3dnpGazUzc3BoZ1lVclhLSFBxZmY5SkxkbDJwN25WcFRyM2hSNUNaOE1j?oc=5",
         "pubDate": "Sat, 26 Dec 2026 05:03:09 GMT",
         "source": "NDTV Profit",
         "description": "Red Alert: Heavy Snowfall Likely In Himachal’s Lahaul-Spiti, Kinnaur &nbsp;&nbsp; NDTV Profit"
+      },
+      {
+        "title": "Alert issued for heavy snowfall in Himachal from Dec 25; state govt releases advisory - DD News",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRWxxeGZHWGFXTHFSUEhpajVCd0paZHFHU3R6UTZpX0IyZU9yUmJ4ajFSTVdaYVFlNjNsSDNtZlJ0ZDdqMEJYMVh6ekNjOGZ3TnZ6RG42VHhvbnFjNDZnTm9BbXNlcjh4UlhXUW0weFVoU0lvam04Yjg2MWNCR2FzUnFEbi1HUlR0cDh0c0JZby0wUXBSYkUtM2RKRGREMk9XSGItYVEtSzJlNjV4UGs0?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 07:29:07 GMT",
+        "source": "DD News",
+        "description": "Alert issued for heavy snowfall in Himachal from Dec 25; state govt releases advisory &nbsp;&nbsp; DD News"
+      },
+      {
+        "title": "IMD issues red colour warning for heavy to very heavy rainfall and snowfall over J&K till tomorrow - News On AIR",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTnZMMlNhSTNiZkxWcm1KVHA1TGZOaENvbXpWVzMyaElQTjdUSG1oS0dEWHhxdlFzMzBZOXVKUlhPQkNpUjgyV25fVTJ3elM2LUd1MlowdkRFV2NKUTBoWU1Xd1BpU1Fja2N1LU54a2ZMX1BiRXNIZHBiYTJIMG8tMXVWTHJrRnpZTXBrc09BN1pjXzNKNkZjV1lkUVRySndLaTZqbWhKV0dHT1pOa1ZhRA?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 08:43:24 GMT",
+        "source": "News On AIR",
+        "description": "IMD issues red colour warning for heavy to very heavy rainfall and snowfall over J&K till tomorrow &nbsp;&nbsp; News On AIR"
       },
       {
         "title": "India Weather Alert: Heavy Snowfall In Himachal, Kashmir; Delhi-NCR Awaits Rain - ETV Bharat",
@@ -450,11 +478,18 @@
         "description": "Snowfall, rain to continue across Himachal; IMD issues orange and yellow alerts for several districts &nbsp;&nbsp; The Tribune"
       },
       {
-        "title": "Alert issued for heavy snowfall in Himachal from Dec 25; state govt releases advisory - DD News",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRWxxeGZHWGFXTHFSUEhpajVCd0paZHFHU3R6UTZpX0IyZU9yUmJ4ajFSTVdaYVFlNjNsSDNtZlJ0ZDdqMEJYMVh6ekNjOGZ3TnZ6RG42VHhvbnFjNDZnTm9BbXNlcjh4UlhXUW0weFVoU0lvam04Yjg2MWNCR2FzUnFEbi1HUlR0cDh0c0JZby0wUXBSYkUtM2RKRGREMk9XSGItYVEtSzJlNjV4UGs0?oc=5",
-        "pubDate": "Thu, 24 Dec 2026 07:29:07 GMT",
-        "source": "DD News",
-        "description": "Alert issued for heavy snowfall in Himachal from Dec 25; state govt releases advisory &nbsp;&nbsp; DD News"
+        "title": "Himachal Pradesh Weather: Snowfall, Rain Continue; IMD Issues Orange and Yellow Alerts - The Chenab Times",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdG1qNEdXcHhranRsblBGQ0lCMURQRzYyUXo0alBDaFZvMnQtS0MtWl9DVFVmckFEdlNQdE9DN05IRFJZeEJrNU5QSDRsTnAzeTNZeFRxMXpOeEhDblFvcnAyNnhvb2NYRm54bzYyeTJTUVBxMjdFX3d4UjRnaEw2b21qdkFEMUx1TVhuWDFuT2ZCWElEblUxUGVUTXg3VkJfRzB3c0d5RUg5WDRtanQzd2ZkZC1ONjdVLS1IZ2dTSQ?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 08:16:22 GMT",
+        "source": "The Chenab Times",
+        "description": "Himachal Pradesh Weather: Snowfall, Rain Continue; IMD Issues Orange and Yellow Alerts &nbsp;&nbsp; The Chenab Times"
+      },
+      {
+        "title": "Himachal Pradesh issues orange alert for heavy rain, snowfall on December 26-27 - Punjab Newsline",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUnBXU0JJbWw0TXBrRXdPckZLVVBDOGc0TnVraklLNzhnWnFydkhrRF9PMDJQVzlzbk1aWGI5MUVQZDh3bDNBcHJaTUwtOUYxRzBySkp2ZXpfMFZUXzRnMkdzVDh3QmhJQTQtRTVlOXdvTU43WUlEbFJMRW5qd2wwWkRYa2ktVjF1RGJpT2ZTaUw1eEwwd1pFYm0zaVBpejNpOFZsTWRCeTlVYXVCRlVj?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 05:32:04 GMT",
+        "source": "Punjab Newsline",
+        "description": "Himachal Pradesh issues orange alert for heavy rain, snowfall on December 26-27 &nbsp;&nbsp; Punjab Newsline"
       },
       {
         "title": "Is it safe to visit Shimla, Srinagar for New Year? Check out IMD's latest fog, snowfall forecast for Uttarakhand-Jammu & Kashmir-Himachal belt here - The Week",
@@ -464,11 +499,11 @@
         "description": "Is it safe to visit Shimla, Srinagar for New Year? Check out IMD's latest fog, snowfall forecast for Uttarakhand-Jammu & Kashmir-Himachal belt here &nbsp;&nbsp; The Week"
       },
       {
-        "title": "Himachal Pradesh Weather: Snowfall, Rain Continue; IMD Issues Orange and Yellow Alerts - The Chenab Times",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdG1qNEdXcHhranRsblBGQ0lCMURQRzYyUXo0alBDaFZvMnQtS0MtWl9DVFVmckFEdlNQdE9DN05IRFJZeEJrNU5QSDRsTnAzeTNZeFRxMXpOeEhDblFvcnAyNnhvb2NYRm54bzYyeTJTUVBxMjdFX3d4UjRnaEw2b21qdkFEMUx1TVhuWDFuT2ZCWElEblUxUGVUTXg3VkJfRzB3c0d5RUg5WDRtanQzd2ZkZC1ONjdVLS1IZ2dTSQ?oc=5",
-        "pubDate": "Sat, 26 Dec 2026 08:16:22 GMT",
-        "source": "The Chenab Times",
-        "description": "Himachal Pradesh Weather: Snowfall, Rain Continue; IMD Issues Orange and Yellow Alerts &nbsp;&nbsp; The Chenab Times"
+        "title": "Himachal Snowfall Alert: Heavy Snow Warning for 5 Districts | Jeevan Utsah News - jeevanutsahnews.in",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYlR3OGJOZDdvanJ6Z21lM3hrdE4wY0MyN25SUE1ONnBFX2VCSWNQVVd1LXVxRnQzZDJhWVl0MENMdk51N1pTVzU5LU5CZXR0c0JSWEEwdTNhdVF4bkdFazl3QXg5RWw0cUl3SDAxeERCN0JhZXVtblExdEZRaFh2WEdyUXpJRjYxeEpmRWptdnJ3UzZFQUlNMjN2SWE4Uy1qMHFKT2dwU1RMdw?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 04:50:01 GMT",
+        "source": "jeevanutsahnews.in",
+        "description": "Himachal Snowfall Alert: Heavy Snow Warning for 5 Districts | Jeevan Utsah News &nbsp;&nbsp; jeevanutsahnews.in"
       },
       {
         "title": "IMD weather update: Heavy rain, snowfall likely in Himachal, J&K; rain forecast for Delhi on December 26 - CNBC TV18",
@@ -476,13 +511,6 @@
         "pubDate": "Fri, 25 Dec 2026 23:30:20 GMT",
         "source": "CNBC TV18",
         "description": "IMD weather update: Heavy rain, snowfall likely in Himachal, J&K; rain forecast for Delhi on December 26 &nbsp;&nbsp; CNBC TV18"
-      },
-      {
-        "title": "Himachal Snowfall Alert: Heavy Snow Warning for 5 Districts - jeevanutsahnews.in",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYlR3OGJOZDdvanJ6Z21lM3hrdE4wY0MyN25SUE1ONnBFX2VCSWNQVVd1LXVxRnQzZDJhWVl0MENMdk51N1pTVzU5LU5CZXR0c0JSWEEwdTNhdVF4bkdFazl3QXg5RWw0cUl3SDAxeERCN0JhZXVtblExdEZRaFh2WEdyUXpJRjYxeEpmRWptdnJ3UzZFQUlNMjN2SWE4Uy1qMHFKT2dwU1RMdw?oc=5",
-        "pubDate": "Sat, 26 Dec 2026 04:50:01 GMT",
-        "source": "jeevanutsahnews.in",
-        "description": "Himachal Snowfall Alert: Heavy Snow Warning for 5 Districts &nbsp;&nbsp; jeevanutsahnews.in"
       },
       {
         "title": "Himachal Police makes special arrangements for Christmas, New Year tourist rush; urges visitors to dial 112 for emergencies - ANI News",
@@ -499,11 +527,11 @@
         "description": "Orange Alert In J&K, Himachal Amid Rain, Snow Forecast Across 27 Districts | Check Full List &nbsp;&nbsp; News18"
       },
       {
-        "title": "Himachal Pradesh issues orange alert for heavy rain, snowfall on December 26-27 - Punjab Newsline",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUnBXU0JJbWw0TXBrRXdPckZLVVBDOGc0TnVraklLNzhnWnFydkhrRF9PMDJQVzlzbk1aWGI5MUVQZDh3bDNBcHJaTUwtOUYxRzBySkp2ZXpfMFZUXzRnMkdzVDh3QmhJQTQtRTVlOXdvTU43WUlEbFJMRW5qd2wwWkRYa2ktVjF1RGJpT2ZTaUw1eEwwd1pFYm0zaVBpejNpOFZsTWRCeTlVYXVCRlVj?oc=5",
-        "pubDate": "Fri, 25 Dec 2026 05:32:04 GMT",
-        "source": "Punjab Newsline",
-        "description": "Himachal Pradesh issues orange alert for heavy rain, snowfall on December 26-27 &nbsp;&nbsp; Punjab Newsline"
+        "title": "4-day orange alert for rain and snowfall in Himachal Pradesh: Cold-day warning in 12 Bihar districts; sever... - Bhaskar English",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUjJ3NnFKT3A0N1Z6amtZRW9YaGlUSVhMdHU5WlNaMFVhcDNTTlJzMktBQnMxRVBnd1UxeEI4QXNlQnJKblotd3dyeGJJQTdOZkF2Q2ZwSEpvNFAyUmYtZjNxeXRFVngxN1ZLVU9fTTNNa2k5SFRIOU9NcFd4czVkNEw2eGtaYXIzRXJjUFJSVHluVjdYNjVERnRBMEc2anNlYUQ1NzdDMnEwV2RoRTZWZUFJT2EyM1U3X2fSAb8BQVVfeXFMUExLVEVBNTY0RUhySFpZemVhUXZWbWZJNVRMQlFKeU5UcUlhSmF6YmI3Qnd5MFZaWEw4VldwQ0xUT0JUQVdBZkVSWVA1bG9VbnEzWjk4TDlHU2x1dkxUT3kwMjNER1J0eFFOUEkxNThVZmE5eHIxd3JyWjRRMjlndkFJa1JwNnpCcXJNRVdWRVZyMU5JRkQ1LWJaazdKemxyVTVmaS1tSGw2NndzUGpwbGxqRm1hQmdYMkloUzg4clE?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 01:03:38 GMT",
+        "source": "Bhaskar English",
+        "description": "4-day orange alert for rain and snowfall in Himachal Pradesh: Cold-day warning in 12 Bihar districts; sever... &nbsp;&nbsp; Bhaskar English"
       },
       {
         "title": "IMD Weather Today, December 26, 2026: Heavy Rain, Snowfall and Hailstorm Alert in Several States; Check State-Wise Forecast - Jagran Josh",
@@ -513,32 +541,11 @@
         "description": "IMD Weather Today, December 26, 2026: Heavy Rain, Snowfall and Hailstorm Alert in Several States; Check State-Wise Forecast &nbsp;&nbsp; Jagran Josh"
       },
       {
-        "title": "Red Alert Issued For Heavy Snowfall In Himachal's Lahaul-Spiti, Kinnaur - NDTV",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZTdPR2Vvby1rWlA2YVJCRlh1OFhodTd0UjVqbjlybHpNRzhXMm9oM2xxT3NrZFQyMVgzeUtvaHlka1hncjZTV3J5bnZIUncxaWE4bnlHekFObmc3bUpWOWg5RlBhQUhSOThKWUlWSVlmR3JETjRMWXgzMEdZcnlZMWQ3OV9ZaDB5ZkFRUmtreEVKNDI1Rl9hYXhNNXc4Ym1pU3NmWFZuX3NlZWlERF9z0gG3AUFVX3lxTE9RQmhfbWdwX01RdG1HeVJkUDlOclJnRC12dXFRYWtFOVNEUkZqdGtfeWtScmdZclhqYkhDWjQxeWpqSU50S2xOa3Q1U3hKVWdVWTZfQVBfWjQtaWVHMDdEMjJrUGpJcksyTDl6WXQtNng2UU5iZjdkd2k3amc3RDEzZXFxX2pyR3poZURvdVczeWpPMUd0LVFkVWU3dnZmZVk5a1lqVEJzaTYwaWJlRUloVDdvcWJNQQ?oc=5",
-        "pubDate": "Fri, 25 Dec 2026 19:24:38 GMT",
-        "source": "NDTV",
-        "description": "Red Alert Issued For Heavy Snowfall In Himachal's Lahaul-Spiti, Kinnaur &nbsp;&nbsp; NDTV"
-      },
-      {
-        "title": "4 dead after stone falls on moving car in J&K: 5 feet of snow accumulates in Sonamarg; 179 roads closed in ... - Bhaskar English",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQzN1TXMtWDRoNndzRHR1d3pQUDhmanljWTdFdkhrT3V1cVQwVjU4ZWZGNnVGaUpaN2RMbGNLMWZRQXFOWFpoQnNWWWpWa2t4MlpQM2hLN0dDeEtwYU1fa1dscXYyYU5IajJoT1BWWng5M0ZvblRVTDBobnNYdkpkUWFiQl9CMndqa3YwbUszSFJMMTRHQXIyY3kxU0oxUXNpUmQ2dkV1V0RtdG8xZmw4M0hiVVB1OElDLTdraU9RYWTSAcYBQVVfeXFMUG5DUEpSN3Y1SFZlRTBYOEhoOGtMUWhfVzBBRzVycnBVT2RoTjNXb2IxSUxNdDZjUnI4QWpQOGRneUtxSUxOdnJpd2ZvbGhFcmgtTzl3QUhNRXlkTDBFYWNqb3JzMmszdU5RTjFlNEZlaFpod0xmd0VwSEt6MWlyMFVPb3RNaUZTVzlFWDZESEhHckN2T2lpa2Y5UVlCaVRYQkVXVEgxZWg1QUpBV1NWMXVOek1hdXpZSnd0RUJwc2UyM3I2dTVn?oc=5",
-        "pubDate": "Sat, 26 Dec 2026 00:49:32 GMT",
-        "source": "Bhaskar English",
-        "description": "4 dead after stone falls on moving car in J&K: 5 feet of snow accumulates in Sonamarg; 179 roads closed in ... &nbsp;&nbsp; Bhaskar English"
-      },
-      {
-        "title": "Winter Shock Ahead! IMD Issues Fresh Warning for Several States - Dynamite News",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdmRDV0JJb2l5cHFUTnFZZnFNTUs2czdtdlNuV2JUai1RLXMxcDMzbWgxWjRkaGFmQlFBcTNPTTFLNlduNzRyX0VzNW1xSEZDNEpyellGS1U2Rm9DQXRSbnVNRU56QnlxekhndjNtMGRIaDdnNk52S2IxckNGMzBwWlE2V1VMYlRZ0gGOAUFVX3lxTE9BdzFOUjM5M1dqSEp4bDItczYxRFJ4STY0NFVGbEJxSGxpWTdpbXozZ3pfbVdjZ0lrLU5vcGVDeWxpWGtuRnBkQ0ZkTHNaWm05amtPREpXeE5pRllFbHdGRjlQa0R0TURFdng3LWFFaEhmX2pMQXRCSXhPWDcxUTJtNkdKOWVteXU2WkFYblE?oc=5",
-        "pubDate": "Sat, 26 Dec 2026 03:06:30 GMT",
-        "source": "Dynamite News",
-        "description": "Winter Shock Ahead! IMD Issues Fresh Warning for Several States &nbsp;&nbsp; Dynamite News"
-      },
-      {
-        "title": "Severe cold, fog to grip parts of North India Christmas weekend; heavy rainfall likely in J&K, Himachal | Full IMD alert - Livemint",
-        "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNbks0OUp3Rkp1VEJYV2Y4TUFvd0VOMWxOZVBNLVktckstUjZnYndwMHdJQ29qbExoSGJoX2JUX0hXTGJpdEZzZ1pjNmk1NDhFRXA2SV93QVRnUFhVMHBENmZiaW8teHB3eC14dzVhbXlZUTdzS252NHFKZzFfVWtQZ0pDaDc4R1ZpbHpuaHNhR1ZIbGZhRlRoWV9DWVkzb2VFczJoaWx5MGdHVzBBVUNsMUNxd2R0RHRBdUltMWVaaGd0RmtqUFl1QzNjSzQtSWxVLVF3MWdkbUJGRnpYNEI1aEpiX1FmME9ralNoVFlGb2U1RU1kV3ctdVl6Y9IBgAJBVV95cUxOY2ZRNXVCQVZ6eElhaUdCd1AtLVhLbGEybXgxVmp0MVU5UDhReEd5d2VjSDNqUmpBMWdZeDJ5a0xJUElOcGxsVWlxaGktN0cwV2taT1IzZDV5cjExdHZMOVd3OFhWa3k2TVE1aV9YVHphMm84OUVpUFdzczhuZmlxNmlGbzA3Qm9BQ2hQMF9pck40Y211WnZKN2NtbTVUXzhjSHVXUjdfV2VJYUtJa3hmTWZfUC1STFRzTVFnN1VEaldYRnpNRnk0Z1MwR1NKekt1cW1vUm10Z2RSYlI1SlYtSUpyX1BmLUdJZmxXTVVaVmZnbmtpZTlmYWhrZlV6R0JG?oc=5",
-        "pubDate": "Fri, 25 Dec 2026 01:37:21 GMT",
-        "source": "Livemint",
-        "description": "Severe cold, fog to grip parts of North India Christmas weekend; heavy rainfall likely in J&K, Himachal | Full IMD alert &nbsp;&nbsp; Livemint"
+        "title": "Rain, Hail And Thick Fog: Check IMD's Weather Forecast For North India Till New Year's Eve - NDTV Profit",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRTlvT29Xa0hlMW5fdlBrVXFhcUIxU0NRSGNBdzI1d1JVTm51MmVpR09tMU9sN1RHX3JOWTJEdXh5OWpfTDZhcVEwVXkxT3VudEExZTVkQ2VKZ21YUWpUZEVmeURrNWF4WjdIcHdpU3RhWlFiNXh2TlVoTXVTamE2eDR0cTc4Z3dmU2NLVU1CTGNUZjVyVG1xWXNhODlMaVVDTUZ5SW1QbGFwOFZMeng3bVFwMUZZWnVycExZbjk1Y2tnMUdtNVJj?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 15:53:56 GMT",
+        "source": "NDTV Profit",
+        "description": "Rain, Hail And Thick Fog: Check IMD's Weather Forecast For North India Till New Year's Eve &nbsp;&nbsp; NDTV Profit"
       },
       {
         "title": "Heavy rain, snowfall likely in Himachal Pradesh over next 4 days; orange alert issued - The Tribune",
@@ -548,18 +555,11 @@
         "description": "Heavy rain, snowfall likely in Himachal Pradesh over next 4 days; orange alert issued &nbsp;&nbsp; The Tribune"
       },
       {
-        "title": "25 Roads Still Blocked in Himachal Pradesh Ahead of Christmas; Snowfall Forecast for Shimla, Manali - Jagran Josh",
-        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQeG91cG5uQTJfMk5YQmtISTR3cVo2NnJrUjhBbWxkM3NQZ3Utc3llRnRZeURvN2xCQkZ2b0dhWkFJQ0ljbEFnVjRtWHB6dE1JS0FxNkxqNmZZM2NYM0Vjd3ZOSXJzd2VZZ3dsQWhQal83b0VLYW5yUHk3QjV6OWJuUHNKRGZyV1MtZEk1UEJoSTF4SzFzZzJhQndnU3J2UE1yMDc5Q1dESlQ1LXM1dzVHNXEwcndlRnNQNUsxa0FHUURRRzJ2cDMxaTdySGRNNGJOM2J1MkswOUsyRW84YU5aRllCWWluVHllT1dr0gHyAUFVX3lxTE9zMGJWN1l1SDFGZERONjh3OWdpVWViMUFnR2YzanI3UjUzNUZlMFRWTFc2Zk9ta29MT0JfNkFPSTNpQklBaWR1c19yU2dET0pMNm5FdGFFTTByR3Qwa1dVdVBpdFJyYldnTDI3RlFaRE1nOVdiakZySHpHV21oNkpUUEYxbmI5XzRjSWJYVENvUVlVcl91aHppOFpTdERMRGJfeDJtVS1xcnBxUmxnMi1ISV9xTjczRUZwZnp4VktlN3ZubmRHR1A3QXZTNjFyTm1OZ1BaOWJGZF9qRlVPVlJtTlJ5amVNSzBXRndXYXdRUWN3?oc=5",
-        "pubDate": "Wed, 23 Dec 2026 06:21:13 GMT",
-        "source": "Jagran Josh",
-        "description": "25 Roads Still Blocked in Himachal Pradesh Ahead of Christmas; Snowfall Forecast for Shimla, Manali &nbsp;&nbsp; Jagran Josh"
-      },
-      {
-        "title": "4-day orange alert for rain and snowfall in Himachal Pradesh: Cold-day warning in 12 Bihar districts; sever... - Bhaskar English",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUjJ3NnFKT3A0N1Z6amtZRW9YaGlUSVhMdHU5WlNaMFVhcDNTTlJzMktBQnMxRVBnd1UxeEI4QXNlQnJKblotd3dyeGJJQTdOZkF2Q2ZwSEpvNFAyUmYtZjNxeXRFVngxN1ZLVU9fTTNNa2k5SFRIOU9NcFd4czVkNEw2eGtaYXIzRXJjUFJSVHluVjdYNjVERnRBMEc2anNlYUQ1NzdDMnEwV2RoRTZWZUFJT2EyM1U3X2fSAb8BQVVfeXFMUExLVEVBNTY0RUhySFpZemVhUXZWbWZJNVRMQlFKeU5UcUlhSmF6YmI3Qnd5MFZaWEw4VldwQ0xUT0JUQVdBZkVSWVA1bG9VbnEzWjk4TDlHU2x1dkxUT3kwMjNER1J0eFFOUEkxNThVZmE5eHIxd3JyWjRRMjlndkFJa1JwNnpCcXJNRVdWRVZyMU5JRkQ1LWJaazdKemxyVTVmaS1tSGw2NndzUGpwbGxqRm1hQmdYMkloUzg4clE?oc=5",
-        "pubDate": "Thu, 24 Dec 2026 01:03:38 GMT",
-        "source": "Bhaskar English",
-        "description": "4-day orange alert for rain and snowfall in Himachal Pradesh: Cold-day warning in 12 Bihar districts; sever... &nbsp;&nbsp; Bhaskar English"
+        "title": "Himachal Police put 7 districts on alert as Shimla sees 95,000 vehicles in 4 days - The Tribune",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUlM2U29SNFJfN2lFbm5oTkVSYnFYZDVWc0NNOWxybE5WNTE2eWlhU0JLRENXT3ZJLXJWUXhPS3JMN0JuMlJzNE9IMThEUjdTWjA1MVg3ODN5bVJCbHkxWGJuVHFWVVNnUUNhR1dlTkMxZWN0WXVrMDZFUU5EMmE2Sk0zd1VkMzI0eWVtOEFMZHFwVlY1cTdwN0NuOFVIT0ZWX2t5X3pmWGR4NFcydHhpUUhDUzIzbUEzbEVoem05SWdyd9IBxgFBVV95cUxOTlM2TGhDcllMaFFNUy1hNGRqc0hnZkNGdWZLTllRZXJwS1BRZUVCb1VxQXFmRFJzaWNzV0ZlWWFzeV8teHROalptU2tPS2xpdUNnX1EzS2JYZ2dCaWstZzNQaU5fb0M1SnNkSElmdXpEZk53ZmEtZW1LbHJFbk8xa3NvS1MwYkVuTDNMVG9UNEtDUEdEMkc1V0l2LS1veDkyQ1BGdGlLRlc3SHNKQlN6cFRqN2VYY1U5eDFpWlFJbXdjMGNVYWc?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 13:09:11 GMT",
+        "source": "The Tribune",
+        "description": "Himachal Police put 7 districts on alert as Shimla sees 95,000 vehicles in 4 days &nbsp;&nbsp; The Tribune"
       },
       {
         "title": "Heavy snowfall likely in Himachal Pradesh, light rain expected in Delhi today - The Indian Express",
@@ -571,11 +571,25 @@
     ],
     "tourism": [
       {
+        "title": "Himachal Pradesh traffic alert: 40,000 vehicles enter Shimla in 2 days; check emergency helpline number, p - The Economic Times",
+        "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOc2ZNQnZRZVBlb1NVTFJnT3I4UGhIbHluZzh2OWl2Rko1VFl3Q0hWMllhdGlQRm5vVjJ1TjlwTGJrb3QwMW9lWlBZVUFQR01FV3NNaGxvc3FCSldZMHdDd0NxTmh1WlhzUlNhdndSMkFPVFVrNFNtdjZPRng4ejcwdEkzNF9Ia1BjdllWZFhXYXpiUF9pWEIzMXRPVVJKR3FiOHNIZ1gzTFoyc2ZHUDI5ZExvS1pHcG5jQWhUOG9oNXhaYWJxSHJwNFp0MWQzUWZQNEFhNHNiS05lT2dLMHpMSXViT1JwdEtfaUFtaGFMaEM2dEFBUzlMSFNfdmZ0enZxdllrVDU1amdIRnMzbFl4Q241bFZlRTF0aTlVV3VNRjRqRVk1ZW0wcVRvR3pOWlVXc2Vn0gG4AkFVX3lxTE4zSDZNQ2h6d1VVcnQyMzJaZWo5N09ZYmQ4dEpITVkwMXA0d05OSnh3LUVZT291SXljVWNNei1HVS1fam5PVV94c1IxZ2diQU82RzRGVkxkd0pteFhlWW5uRVd1NVoyY3B5UloxN2ltVVNRWGNrTXpScVBPSzhscXpDNjI0WTdJYzNYMzdwQnRxMERnbzBwclh2YVN2VTVsOWdRaW5Nb1R0LTVFZjNIZzZUTmx5VzdVU1VFNTVyMlpkRjJfNV9fc2V3UDRWQkNEeXhTWTJJbHFOV2pwYWR2TjRVMFJkTExhM3NocmJFczZPVmxuT3ZNNkpwd0FIUlNkRnBEUk96VzJROWhZZjg2SWtYaU1KLTdFME5FWnl1dWxPTHpVYjNSd21IUUhoajJib0pHTGZ5UEpXWg?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 12:02:51 GMT",
+        "source": "The Economic Times",
+        "description": "Himachal Pradesh traffic alert: 40,000 vehicles enter Shimla in 2 days; check emergency helpline number, p &nbsp;&nbsp; The Economic Times"
+      },
+      {
         "title": "Himachal Pradesh: In Anticipation Of White Christmas, Tourists Paint Shimla Red - ETV Bharat",
         "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOREktS2U2a2gtSHVPOGpMbnBfaWRqMzNXSk9QRE5sVm5XS3doakJ4UWlsWUVoOWZjckNQUUY0dXdSc1pVaDVuZEI0cWp6Z1l4WkNkZjJFMy1nY1dNS0M5OTJzN3ZSa2J2c1JVb0RiV2hhUXJOcUdOUkhTbnRCdmhVNlJKMlJDZmkzSUZtWjZtY0hyZGdfeGx1NGt6c3k5ZWg3Vm1qcHVJSzlXM1Rvd0NoSXg4Unh2Y0RhcVc3YWVIUXFKa0U5bGfSAcsBQVVfeXFMTUVVUWtyY2ppdTY1NDdwU0lUdW5GcVpJU193TTFWSVRVZFV5dGRIaFQtOS1MSW82VTdKb2RaRV9uN3F5OEJ3ejNzU2tBMGtlTExZdDlFT0tuTUdqQ0FFbnVUX0JIUXNwVFpEYjRMeFRjcmZKUmY4WnJ6R0RrX0EyZW1hMHlxSl9jdktiZTNRcE5sSVJTNDZZdzBpR1Q4b3VrNEtBZmV4dUVVRnA3WTMwcHE5UVVSb1RyOEd4ckh6czRRU2M2MHN3QmpfVm8?oc=5",
-        "pubDate": "Fri, 25 Dec 2026 17:53:10 GMT",
+        "pubDate": "Fri, 25 Dec 2026 08:00:00 GMT",
         "source": "ETV Bharat",
         "description": "Himachal Pradesh: In Anticipation Of White Christmas, Tourists Paint Shimla Red &nbsp;&nbsp; ETV Bharat"
+      },
+      {
+        "title": "Shimla records 40,000 vehicle movements in two days; 300 police personnel deployed for festive tourist rush - ANI News",
+        "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOM2ZZRGNjVUdXWl8tdm1qQjEtek03RFNVNi0xTlN6cC01ZWd3V2dRQklzN0QtWXlXYjE4Z1l2QWYzSy1yNnAxQUhTelZna1YwczVnV0RaOGp6dFY4VnZubWdLR3N3all6bW9TMWhNLWI5Q2psaXBDNEVCMElCMWtDZ2dkTkFWdEhNenEtSDFkUkpMdmh3YmtRRE9PRHRWTEtoUEZVakpCZFlOdW9QQkZPRWJBVlAtZWRnRVM0UW5zRzZrVkI2VS02SGdMSkdFMzdJeExhc216TWF2MWtreHVKVzZjdzdYVl8yS21zeFdiNUtFRnRKM1Z4WFJHREd6c2s?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 07:29:00 GMT",
+        "source": "ANI News",
+        "description": "Shimla records 40,000 vehicle movements in two days; 300 police personnel deployed for festive tourist rush &nbsp;&nbsp; ANI News"
       },
       {
         "title": "Himachal sees Christmas tourist rush, hotels record up to 90 per cent occupancy - The New Indian Express",
@@ -585,11 +599,11 @@
         "description": "Himachal sees Christmas tourist rush, hotels record up to 90 per cent occupancy &nbsp;&nbsp; The New Indian Express"
       },
       {
-        "title": "White Christmas in Himachal raises tourism prospects as IMD forecasts fresh snowfall - DD India",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMXNxRFVyelIzcm5Oa2UtaVpQMDZWcV9QVEwtaTMyVmtUSFFkbmhEVEcxN21mVEt6b0tlcGRLeDBtTjhWQ2hzMzZVQWhxVF9PcTdFRE9TSE1qZURlRS1QTHpQTnY5WDdBcUtFNGpLdzREblFNcUNaajFCUllZbU9KYkFoUDA2YU5OZEpveDBUTlAzNEtNOWMzc2owaTMzd3ZzbWM4MWJGWEIwb2lyYTJzNHhqbi03QQ?oc=5",
-        "pubDate": "Fri, 25 Dec 2026 09:18:05 GMT",
-        "source": "DD India",
-        "description": "White Christmas in Himachal raises tourism prospects as IMD forecasts fresh snowfall &nbsp;&nbsp; DD India"
+        "title": "White Christmas in Himachal raises tourism prospects as IMD forecasts fresh snowfall - DD News",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdDZhaU8tby1VV0JkMTRBYmoxOHZhOTZ2UFdWcWw0LTYxdmc1dXdraHJzSGg1bFBvRDBMR3BwVGNuX1ZnZFlfYktBNlJxQjB0ZmlGRjhhM3F4OVZUbklEYm5uZkhSUTRLcHVFdFMtRWNqUWREY3o2dzZxOGdERFpFa2ZMNFd0TElpbElZZkwzcUhXQnFVMDlZWTZFakNkUmxJVHd1MExhMUpRSGoyT1NJ?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 07:47:00 GMT",
+        "source": "DD News",
+        "description": "White Christmas in Himachal raises tourism prospects as IMD forecasts fresh snowfall &nbsp;&nbsp; DD News"
       },
       {
         "title": "Traffic snarls, long waits for tourists going to Kullu, Shimla ahead of Xmas - The Indian Express",
@@ -599,11 +613,11 @@
         "description": "Traffic snarls, long waits for tourists going to Kullu, Shimla ahead of Xmas &nbsp;&nbsp; The Indian Express"
       },
       {
-        "title": "Himachal hopes for white Christmas as snowfall forecast raises tourism prospects - ET TravelWorld",
-        "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPY1B1OUVtUGFvR1o0Zzc5cjVZdlNUUmtTTDZpa2QxTkVrdzdhU0hJZHlSX0hmb256bzJGTmNYS1lyRzJTRHlPeFpJRmZobjZJWnUycTBnLXdaVEl5RUQ1TE9xaFhvZ05NRm03RUgxLUNTN3VwcC1DQXRRXzZvNTh0bUQ0OU8xMlNFS2RYaEhPOGl2SVloNDdETlhrU2NJZXctLTZfWW5WRm1OSWE5am1UaXFEQ01KSXhuX2N0WnZraXNIelFXR3E3Wkdtbi1fUHlQX2M3LXFzZHZBZ284TzVqckVWajZxQjVsc3pPblBOa9IB9AFBVV95cUxORTFINWZybGJGUjluZ05NZ2xpd3ZhWU90dllBS1d1SHFPVXJnMTlkVFV3U25mMzZjbmtzNVM0NUM2cy0xeFA4Qi1PenFTUkI2dUtGUGJldHJ4dk5zUk9aUmdNZ19VUWJzNno4eXZoZDNkQTFmajZXNV9MZWlfVE1PV1JwdjFQRnYtMU9qRzJKQnRWZkNMdDNjQ1VQMkNPVDh0MlN4V1lJMF9XVHRnTzR4SlJ5VmZuVzZ1Z0VXazE4WU8xbkVQVFBwbUVOdHJmSEdtNHFXQ09vcXJlMDE5N1ZuOXV4eUZETllORjZpVzJUQjRHTXVh?oc=5",
-        "pubDate": "Wed, 23 Dec 2026 08:00:00 GMT",
-        "source": "ET TravelWorld",
-        "description": "Himachal hopes for white Christmas as snowfall forecast raises tourism prospects &nbsp;&nbsp; ET TravelWorld"
+        "title": "Watch Shimla in celebration mode as Winter Carnival turns Mall Road, The Ridge into festive hotspots ahea - The Times of India",
+        "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQMUtoTENZdnk5WnJ2WEdRS3lyVE1jdkN5dWVkMnM1Q25hNlo5S2ptLUVuS0FFTzVoWV9JN1JVUmhUaW12ZG92ODB6azdKSGVjcGNxd2pSd1RERnhKQXY2R2luOFpadFliS1JiVjhTNUMwenllZkZLclJMRGF4Y05zem9EOFhYZEVUUDNfVjlQWHVkM19sSnV1VGhfRDI4MmtOOXVOUUlZZVhzRkJKSmxiWmc1X0Vkd0dOamRtSjFpSkdQUHY0MFdSRDctUHBVdWpFZWQ2WlE5NUVUdTZ5MmQ3R3pacjN2REpmLVRBVnYyYlNBOFo0ZFdfYVpkY1VvTVVZandfSm1ENXpBeEpma2NoYmNJMzhObjJTdWJv0gGgAkFVX3lxTE5CSUZTaWc5Q0pjVXBmeFdBR2o5QXlKclN4N0JFTml4MWdBN25CcnF2X2lRRUw1ejZENkt2amRheEVtbFRsT09QWjM1RmZpS2FRNVJWMExIZDZUQ0M5aHRpSERTNTFEOEdGVThvMUQzd2xpSEZOQXhLeU5YWEpTcnJsbG42REhIUC1uMGtxZjBacEFwOGhkREdzMHVOVExZaUhYZmFzdVlsbWFYTVFEYUE3aGZIc3d0VU5tT29ZTzZibW5XTXJxbkYxalhlWHozYzJ6NjZGMll6YUhROTVoeDMzd0pTZEZnaG5oN3lOUGxCdWtxOGctZmZfYnNKVElPc1htZmlCZTVaeDlFRGZUaVBCUHBPY00xZTA3OXNXOVg1bQ?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 16:31:00 GMT",
+        "source": "The Times of India",
+        "description": "Watch Shimla in celebration mode as Winter Carnival turns Mall Road, The Ridge into festive hotspots ahea &nbsp;&nbsp; The Times of India"
       },
       {
         "title": "Hotel operators, tourists hope for white Christmas in Manali - The Tribune",
@@ -611,20 +625,6 @@
         "pubDate": "Wed, 23 Dec 2026 20:24:43 GMT",
         "source": "The Tribune",
         "description": "Hotel operators, tourists hope for white Christmas in Manali &nbsp;&nbsp; The Tribune"
-      },
-      {
-        "title": "White Christmas likely in Himachal tourist hotspots; IMD warns of heavy snowfall from Dec 25 - ANI News",
-        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNTG9zQ1hSUXNTSGV0VjdyLUVJbFhseDFBRDRjenA2c2ZXMzUtSzBsb0FmdzN1RGduRWZ6ZmliMkxyS1h6OFlUdWxXazlfU0E1N3c0enJMR1NKZXdxaUEwWk44d1ZLYmVDcWVHTXE3Tm9aQ1hKRVQ5NTlTU043eDVRdDg0VjRxajc2WXVySGM3VEdfSVQtVG9LOWF4WGdLTWxaUGYxRXZXMXZnVFlzTzE1NG1tOGwtcnZ2bXo2V09peWxqM09qMk1vWUt5OElFUVFrUjkySDB6ZkFwWHROTVJkd1RPb2I3UVB5bmFpVw?oc=5",
-        "pubDate": "Tue, 22 Dec 2026 12:16:00 GMT",
-        "source": "ANI News",
-        "description": "White Christmas likely in Himachal tourist hotspots; IMD warns of heavy snowfall from Dec 25 &nbsp;&nbsp; ANI News"
-      },
-      {
-        "title": "Himachal Snowfall Alert: Heavy Snow Warning for 5 Districts - jeevanutsahnews.in",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYlR3OGJOZDdvanJ6Z21lM3hrdE4wY0MyN25SUE1ONnBFX2VCSWNQVVd1LXVxRnQzZDJhWVl0MENMdk51N1pTVzU5LU5CZXR0c0JSWEEwdTNhdVF4bkdFazl3QXg5RWw0cUl3SDAxeERCN0JhZXVtblExdEZRaFh2WEdyUXpJRjYxeEpmRWptdnJ3UzZFQUlNMjN2SWE4Uy1qMHFKT2dwU1RMdw?oc=5",
-        "pubDate": "Sat, 26 Dec 2026 04:50:01 GMT",
-        "source": "jeevanutsahnews.in",
-        "description": "Himachal Snowfall Alert: Heavy Snow Warning for 5 Districts &nbsp;&nbsp; jeevanutsahnews.in"
       },
       {
         "title": "Snowfall in Himachal Pradesh shuts 172 roads, Manali sees white - Mathrubhumi English",
@@ -639,6 +639,55 @@
         "pubDate": "Fri, 25 Dec 2026 06:32:00 GMT",
         "source": "https://www.indiagazette.com/",
         "description": "Shimla winter carnival kicks off with cultural parade, folk music and festive cheer; Speaker Pathania says event will boost tourism &nbsp;&nbsp; https://www.indiagazette.com/"
+      },
+      {
+        "title": "Himachal Snowfall Alert: Heavy Snow Warning for 5 Districts | Jeevan Utsah News - jeevanutsahnews.in",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYlR3OGJOZDdvanJ6Z21lM3hrdE4wY0MyN25SUE1ONnBFX2VCSWNQVVd1LXVxRnQzZDJhWVl0MENMdk51N1pTVzU5LU5CZXR0c0JSWEEwdTNhdVF4bkdFazl3QXg5RWw0cUl3SDAxeERCN0JhZXVtblExdEZRaFh2WEdyUXpJRjYxeEpmRWptdnJ3UzZFQUlNMjN2SWE4Uy1qMHFKT2dwU1RMdw?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 04:50:01 GMT",
+        "source": "jeevanutsahnews.in",
+        "description": "Himachal Snowfall Alert: Heavy Snow Warning for 5 Districts | Jeevan Utsah News &nbsp;&nbsp; jeevanutsahnews.in"
+      },
+      {
+        "title": "White Christmas hopes lift Himachal tourism, hoteliers expect up to 95% occupancy during holidays | Hindustan Times - Hindustan Times",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTmFBX0w1UURNakQ5aDVIT202QnRsZThraWNlLWNneGg4ekNlY19SQ3VDSG5XdFRRRE11cVZ2WkhzSGZlVXI0UXkxcmdoZlFaQ3VLSzhQS29PWjNfMkRwb3lVa3A3YkdOWV9idkFLZ2taekF4bnRsVjlSbEhlbElEZmlWOHhBY3RPWVNHdmJzTHdJZG51NUdvMUZLdlJ2a0lMQk5tdk5CbXZ6TThJdlBWa09XUGlhbzcxcU5lR193TWYwbi1Lb0JubHh2b2ZJTWfSAdQBQVVfeXFMT3VNUnZVUnFQUFNKMF9mS0pZSWh4WHA0enpfaUJwUTNEQVJZQ3BTQzNQNjhWWXVaamVMWWpiRnBvS0NGazJZMXozdHVWbnFXQUZNTmlITFB0MnhuYWRiQzUyU3RoWVE1cUpNUk1MLVQwc0dsNXFvQ3M2WDVOVzJSRFBqYkUwU3pSaTJrTVVXUVhEcjlVWE05NTRJTTl3cUEzTERaQXVzWDRhRk5oX3UyVHFsLS10NTA4UldYeDItNGY5ZVAzekNmTU9pLXFyUk1mMzJtY1g?oc=5",
+        "pubDate": "Mon, 21 Dec 2026 02:00:00 GMT",
+        "source": "Hindustan Times",
+        "description": "White Christmas hopes lift Himachal tourism, hoteliers expect up to 95% occupancy during holidays | Hindustan Times &nbsp;&nbsp; Hindustan Times"
+      },
+      {
+        "title": "Himachal hopes for white Christmas as snowfall forecast raises tourism prospects - ET TravelWorld",
+        "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPY1B1OUVtUGFvR1o0Zzc5cjVZdlNUUmtTTDZpa2QxTkVrdzdhU0hJZHlSX0hmb256bzJGTmNYS1lyRzJTRHlPeFpJRmZobjZJWnUycTBnLXdaVEl5RUQ1TE9xaFhvZ05NRm03RUgxLUNTN3VwcC1DQXRRXzZvNTh0bUQ0OU8xMlNFS2RYaEhPOGl2SVloNDdETlhrU2NJZXctLTZfWW5WRm1OSWE5am1UaXFEQ01KSXhuX2N0WnZraXNIelFXR3E3Wkdtbi1fUHlQX2M3LXFzZHZBZ284TzVqckVWajZxQjVsc3pPblBOa9IB9AFBVV95cUxORTFINWZybGJGUjluZ05NZ2xpd3ZhWU90dllBS1d1SHFPVXJnMTlkVFV3U25mMzZjbmtzNVM0NUM2cy0xeFA4Qi1PenFTUkI2dUtGUGJldHJ4dk5zUk9aUmdNZ19VUWJzNno4eXZoZDNkQTFmajZXNV9MZWlfVE1PV1JwdjFQRnYtMU9qRzJKQnRWZkNMdDNjQ1VQMkNPVDh0MlN4V1lJMF9XVHRnTzR4SlJ5VmZuVzZ1Z0VXazE4WU8xbkVQVFBwbUVOdHJmSEdtNHFXQ09vcXJlMDE5N1ZuOXV4eUZETllORjZpVzJUQjRHTXVh?oc=5",
+        "pubDate": "Wed, 23 Dec 2026 08:00:00 GMT",
+        "source": "ET TravelWorld",
+        "description": "Himachal hopes for white Christmas as snowfall forecast raises tourism prospects &nbsp;&nbsp; ET TravelWorld"
+      },
+      {
+        "title": "40,000 vehicles enter Shimla for Christmas, Winter Carnival - The Indian Express",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTjVDcHZBVE85ZVB1Q2U0cGV0czJJQWQ3alBFZmlTcnZFcDRJYW9UT2lzVnh5Mzl6dFQyb3NDdG9VRXB4Uzc0MTRWUUtVUTVvY3cyLWlSOC1aZ2pRM2poVjN4WHBrQ3ZSWERqVk1YVGNPaS0ycE1ZR21YYkhndUdjTkdpcGUwM3NTVXVrMzhITk5oS0JHQXBRbUVGMlA0OFR2RTRPLVhIOHFuWUVKWE1XeENCczB3M0FKaXBF0gHCAUFVX3lxTE1RQ2JvaTBqNlpRTFgwTzR3eUwyMHBZd0hMVC1jTnEtdHotSURBVmg2Smc2R1hKZVUwTzEtUTNNVldJTnVwZW5xazBwVENBWXgzZnotdURhSG5BWnE1Qk02eFVxZk9LVGlwdXEyWVNRYXJONlVPTElaZ1hKNk5oUUxOdTlCbU5tZEh6aEVJUXFrZXNQcHFVMGFHTHpsRUZTeVliVUNKNV9TeUJ6eFphNHhXbUJ4Y29pWTUwcWw1SldiMU5B?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 22:54:59 GMT",
+        "source": "The Indian Express",
+        "description": "40,000 vehicles enter Shimla for Christmas, Winter Carnival &nbsp;&nbsp; The Indian Express"
+      },
+      {
+        "title": "White Christmas likely in Himachal tourist hotspots; IMD warns of heavy snowfall from Dec 25 - ANI News",
+        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNTG9zQ1hSUXNTSGV0VjdyLUVJbFhseDFBRDRjenA2c2ZXMzUtSzBsb0FmdzN1RGduRWZ6ZmliMkxyS1h6OFlUdWxXazlfU0E1N3c0enJMR1NKZXdxaUEwWk44d1ZLYmVDcWVHTXE3Tm9aQ1hKRVQ5NTlTU043eDVRdDg0VjRxajc2WXVySGM3VEdfSVQtVG9LOWF4WGdLTWxaUGYxRXZXMXZnVFlzTzE1NG1tOGwtcnZ2bXo2V09peWxqM09qMk1vWUt5OElFUVFrUjkySDB6ZkFwWHROTVJkd1RPb2I3UVB5bmFpVw?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 12:16:00 GMT",
+        "source": "ANI News",
+        "description": "White Christmas likely in Himachal tourist hotspots; IMD warns of heavy snowfall from Dec 25 &nbsp;&nbsp; ANI News"
+      },
+      {
+        "title": "Christmas 2026: Tourists and locals gather at Shimla's Christ Church for special prayers - www.indiagazette.com",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUFVkT2M5SlNsdkNqMW12VmZFVXZtZkhpQ3pPNWFMNE9oSllDQ0t5Rzc3eGdUUnFWV1NrcTlGNnNoSHVFN29kdU5WVGdLZHktRExWc005MjM0ZmExS2ZRRjl0Z2ExcVFPblBuaTBSblZUVmxPX3BoMmtWUzN1cU9mLXdBcjlsR0hXVlBTaGtSS1h4Vjg1ejFOTHBxc1Q2YzJvOFZWaGFpSmJQNTFnSHlKUUpSbEJHWWx2blB2R1otQmVXaTQ4SnI0Ug?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 06:32:00 GMT",
+        "source": "www.indiagazette.com",
+        "description": "Christmas 2026: Tourists and locals gather at Shimla's Christ Church for special prayers &nbsp;&nbsp; www.indiagazette.com"
+      },
+      {
+        "title": "Himachal: 3 police reserves, 140 Home Guard personnel deployed ahead of Christmas, New Year celebrations - ANI News",
+        "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNdzUtcFVPelg3NUlCOS1PbWFnM0xBQjZfRi1qMGdHbFVXSTNwOXpwYlhtekdxazNYYjdoeU9vazQ5V2RZU2hHNDAwWFFndXRma0c3bklid0JldllxNVB4VGRzVEtfSFBoNDdPLWdlU1FDa0FWcTFwd241SjZKNkxSN3BBMG0tRE9OcnRTUTRNazA0UWQ0bWtpazdrX2pWN0lnMm5WU0wwbmRITGJnVC10bl9HWEZhNXpGWjRzVXZzQjh4R25vV21PLURmb2VyaG1OS0otUGxwelg5b0g4TktseEhrWHVDT2t1am9EeGVfb2VjU1JrYmpNZ0xn?oc=5",
+        "pubDate": "Sun, 20 Dec 2026 23:35:00 GMT",
+        "source": "ANI News",
+        "description": "Himachal: 3 police reserves, 140 Home Guard personnel deployed ahead of Christmas, New Year celebrations &nbsp;&nbsp; ANI News"
       },
       {
         "title": "Planning a Christmas long weekend in Himachal? IMD forecasts heavy rain & snowfall across the hill state; - The Economic Times",
@@ -660,55 +709,6 @@
         "pubDate": "Thu, 24 Dec 2026 13:20:52 GMT",
         "source": "The News Himachal",
         "description": "Himachal Police, Hotel Industry Join Hands for Safe Tourism and Drug-Free Himachal &nbsp;&nbsp; The News Himachal"
-      },
-      {
-        "title": "40,000 vehicles enter Shimla for Christmas, Winter Carnival - The Indian Express",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTjVDcHZBVE85ZVB1Q2U0cGV0czJJQWQ3alBFZmlTcnZFcDRJYW9UT2lzVnh5Mzl6dFQyb3NDdG9VRXB4Uzc0MTRWUUtVUTVvY3cyLWlSOC1aZ2pRM2poVjN4WHBrQ3ZSWERqVk1YVGNPaS0ycE1ZR21YYkhndUdjTkdpcGUwM3NTVXVrMzhITk5oS0JHQXBRbUVGMlA0OFR2RTRPLVhIOHFuWUVKWE1XeENCczB3M0FKaXBF0gHCAUFVX3lxTE1RQ2JvaTBqNlpRTFgwTzR3eUwyMHBZd0hMVC1jTnEtdHotSURBVmg2Smc2R1hKZVUwTzEtUTNNVldJTnVwZW5xazBwVENBWXgzZnotdURhSG5BWnE1Qk02eFVxZk9LVGlwdXEyWVNRYXJONlVPTElaZ1hKNk5oUUxOdTlCbU5tZEh6aEVJUXFrZXNQcHFVMGFHTHpsRUZTeVliVUNKNV9TeUJ6eFphNHhXbUJ4Y29pWTUwcWw1SldiMU5B?oc=5",
-        "pubDate": "Fri, 25 Dec 2026 22:54:59 GMT",
-        "source": "The Indian Express",
-        "description": "40,000 vehicles enter Shimla for Christmas, Winter Carnival &nbsp;&nbsp; The Indian Express"
-      },
-      {
-        "title": "Christmas 2026: Tourists and locals gather at Shimla's Christ Church for special prayers - www.indiagazette.com",
-        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUFVkT2M5SlNsdkNqMW12VmZFVXZtZkhpQ3pPNWFMNE9oSllDQ0t5Rzc3eGdUUnFWV1NrcTlGNnNoSHVFN29kdU5WVGdLZHktRExWc005MjM0ZmExS2ZRRjl0Z2ExcVFPblBuaTBSblZUVmxPX3BoMmtWUzN1cU9mLXdBcjlsR0hXVlBTaGtSS1h4Vjg1ejFOTHBxc1Q2YzJvOFZWaGFpSmJQNTFnSHlKUUpSbEJHWWx2blB2R1otQmVXaTQ4SnI0Ug?oc=5",
-        "pubDate": "Fri, 25 Dec 2026 06:32:00 GMT",
-        "source": "www.indiagazette.com",
-        "description": "Christmas 2026: Tourists and locals gather at Shimla's Christ Church for special prayers &nbsp;&nbsp; www.indiagazette.com"
-      },
-      {
-        "title": "Don't visit Kashmir, Himachal or Uttarakhand this Christmas long weekend: Weatherman warns tourists they c - The Economic Times",
-        "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQWUFObVg2Ym1GUTRSdjdZVTdkVFJYMnIycFhQMzNTT2FPM1lYYjQ5YUxtN2JGLUw2N0JibktKSW1MMGtDZGZ4eVExNHM3Z3lkZnJOdG05dU9WdHBSV3NwVlZlUGtHLTBDVlNHdF85RmZOdmdwNU5wLU9oWFRLYTMxb1E2U0YwRDRkVkhFbDNua0s1aHY2aVhkaTN2MDIzaWNPOFBSWlVtNWtFcHBfMDFPOWhtdVhpWWRwR2w3cHVYTGdJNlU1eTN5LVFCZXhyTEN3YkY2bXA2WHlEakxCaGczZ2YtZzUwVnFuUzNwZFA5ek83c0F5UDRLeldfTDAzOFY3WERvNEZHd29idXJ1Rm9ielpleVRHMlB6MVBJ0gGgAkFVX3lxTE0zOENuVUVBS3NMa0YzLWpmQTJXZ2d0Sl90U0RTZmhlV2JEQUJUWUhLQjFLUnlFdzRPdFBQRGYzc3BtMEJNNG5fOWlxeVo1ZmhlNmJUZU1rdXM3bktMQXlGaTFFS01ZNUkwQWVleXRUaEdnR2FRb3lRT25uLUJHUE91cEQ1MkJ5Nm5oYnA2dUZUTnU0ZlRhOHgyWWVpbWNSTDhBbV9TamxuOE5TeFdiY1o5R0JKVGIxUW91V25Ec2xsT1VtdHc3SmJqbU1fWkM1Q0daV1U1djdPTnJodlc0SFpHT25OYnJzSWR4RmVTUV96X3BoZ1VqR3FMTlF3RkI0SzE2eDFnTFlzVW9CTWJobEx6UDRPNWhSUS1oSnV6WUdSTg?oc=5",
-        "pubDate": "Tue, 22 Dec 2026 10:15:20 GMT",
-        "source": "The Economic Times",
-        "description": "Don't visit Kashmir, Himachal or Uttarakhand this Christmas long weekend: Weatherman warns tourists they c &nbsp;&nbsp; The Economic Times"
-      },
-      {
-        "title": "Himachal: Overcharging tourists to invite action in Shimla - The Tribune",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT0R0Zk41TnVlZGFqYk5TLUZET2NtbGxOOHBfdHNNVlRWM3RSZktwMDJWT1h6VmV0VnRmMUsxb2EwbUFwT3gwTUl1cmR3Q2QwQUx1V2hUYzY3WGg4aS1OaHBtcUk1VGpzV3gxM0s1aUotNVFHbXdCOTluNEVDYjgwVldhZi1vR0k2dnRweXViQS0xOENuaGNQdzdZODJJNnhEcGtV0gGnAUFVX3lxTE81Ukc2MkxxQ1dyYVN3SkUyMkRubEQ4eEExbVg1RlU0TW5yUG1UdXBCVDYwamdTRUdMWk5FU2V3VDQ1M1ZpXzlxazhhSDE0LXlXV2dySy0xOFlBYzlSaFBDZm4xWDVFVEFkS1B0ZXdmNWtsLXJMMXh6bmdGRlltVDdnWmNabUlaWnBEbFZSNzA5UnNfcjk0c0xmWkxpaWVOMjR4VHlmVE9V?oc=5",
-        "pubDate": "Sat, 19 Dec 2026 19:54:36 GMT",
-        "source": "The Tribune",
-        "description": "Himachal: Overcharging tourists to invite action in Shimla &nbsp;&nbsp; The Tribune"
-      },
-      {
-        "title": "Himachal: 3 police reserves, 140 Home Guard personnel deployed ahead of Christmas, New Year celebrations - ANI News",
-        "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNdzUtcFVPelg3NUlCOS1PbWFnM0xBQjZfRi1qMGdHbFVXSTNwOXpwYlhtekdxazNYYjdoeU9vazQ5V2RZU2hHNDAwWFFndXRma0c3bklid0JldllxNVB4VGRzVEtfSFBoNDdPLWdlU1FDa0FWcTFwd241SjZKNkxSN3BBMG0tRE9OcnRTUTRNazA0UWQ0bWtpazdrX2pWN0lnMm5WU0wwbmRITGJnVC10bl9HWEZhNXpGWjRzVXZzQjh4R25vV21PLURmb2VyaG1OS0otUGxwelg5b0g4TktseEhrWHVDT2t1am9EeGVfb2VjU1JrYmpNZ0xn?oc=5",
-        "pubDate": "Sun, 20 Dec 2026 23:35:00 GMT",
-        "source": "ANI News",
-        "description": "Himachal: 3 police reserves, 140 Home Guard personnel deployed ahead of Christmas, New Year celebrations &nbsp;&nbsp; ANI News"
-      },
-      {
-        "title": "Planning a Christmas or New Year Trip? Check IMD Forecast These Hill Stations May Receive Fresh Snowfall - Jagran Josh",
-        "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNRUlNWEFLOWg1eklLNTdHcVFiYkV2c3FQbXlCd0Utd09mNUd5QnpaeGtsNG02NHlBeEhTZFRoUFVjR3dTMkM4a25rWG9VVDBIRldlYWdBcGpUejJRV0RENXM1OURqSHV2ZE5IcjNNX2FRaWVKM3NDQmdKNHBWcVVrYWd0M1hxUmRhNFFzeVhYbGhhUE8xSXpfemVxSDVXS1pfRE85a3NZUEVodmY1UEpoYmM0NXJ2a1EyZjR1OHVaNmRodFhESG14QURtcGt1N0xacmdOVnVXOGt4d2ljVlVja24zRzBhc1I5Q3k2a3J4ZFpVLWvSAfoBQVVfeXFMT3JsX2I5LW1DbVh0WkNiZjVhUGhnR2VTZ0J1TnpFRzZuTmlDMDdPS2dxY0tlYUUxNXZzeHctYWZmVElwc1o4VnNwYjUxdE1SazBSaU9CMnEwN29yc2w2TjJHZ1ZfVWZYM0dQVWxiSVRkeXhLZEt5aTZndUY2VHhiOGJtRjFsTlFTeG1pRjdVUGV0UUNZTzJrSlVoeW1lQWdtT2I5RUtlaTUtRm9ObWFDS1dHVnZEdklZNEpMNHUxbzdwT2J2T2F4cnM4YkVBblQ0b1gwd2YyYndEV0ltQmJSVmpEaUtWUzRNNTJoR1VsYlpUZ0hBRTI4cnluZw?oc=5",
-        "pubDate": "Thu, 24 Dec 2026 10:54:23 GMT",
-        "source": "Jagran Josh",
-        "description": "Planning a Christmas or New Year Trip? Check IMD Forecast These Hill Stations May Receive Fresh Snowfall &nbsp;&nbsp; Jagran Josh"
-      },
-      {
-        "title": "Alert issued for heavy snowfall in Himachal from Dec 25; state govt releases advisory - Revoi.in",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQR3JlTTVycUFZUjNDZ0dsMXREQVR6d01FTm1qalRzaDYxTlh2MVRMbDE0ODZhWTlrUXh4cTZMeW8tWjY0ZDcwYkpBRVVXUm1vSnVGNGsydGludXVZRFZRTzJpT05OZWxuZmdrM25YUFVacWtld3BHWGRhYlltTVYwSkMyQWJwNWQtdVpZd2hvaDJKUWtiYzQ4M0NsSjQxNVFDMVlkZUdkdXJIZklXRWFj?oc=5",
-        "pubDate": "Thu, 24 Dec 2026 07:59:25 GMT",
-        "source": "Revoi.in",
-        "description": "Alert issued for heavy snowfall in Himachal from Dec 25; state govt releases advisory &nbsp;&nbsp; Revoi.in"
       }
     ]
   }
